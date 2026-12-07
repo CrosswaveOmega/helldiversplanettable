@@ -5253,7 +5253,15 @@
         },
         "99": {
             "name": "Alderidge Cove",
-            "sector": "Guang",
+            "sector": "Omega",
+            "planet_name_history": [
+                "Alderidge Cove",
+                "Sangis"
+            ],
+            "sector_history": [
+                "Guang",
+                "Omega"
+            ],
             "biome": "deciduous_autumn",
             "environmentals": [
                 "none"
@@ -10137,7 +10145,15 @@
         },
         "273": {
             "name": "Sangis",
-            "sector": "Omega",
+            "sector": "Guang",
+            "planet_name_history": [
+                "Sangis",
+                "Alderidge Cove"
+            ],
+            "sector_history": [
+                "Omega",
+                "Guang"
+            ],
             "biome": "primordial_dead",
             "environmentals": [
                 "none"
