@@ -104,6 +104,7 @@ def extract_sector(text: str) -> Optional[str]:
     """Return the LAST known sector named in the text, e.g. 'Guang' from
     'Sangis of the Omega sector is now part of the Guang sector'.
     The last mention is used because the destination sector comes last."""
+    text = re.sub(r"'{2,}", "", text)  # drop wiki bold/italic markup
     found = None
     patterns = [
         r"\bthe ([\w'’\- ]+?) sector\b",                            # "... the Guang sector"
@@ -710,6 +711,9 @@ def initialize_planets() -> Tuple[Dict[str, Dict[str, Any]], Dict[str, Dict[str,
             }
             per = {
                 "name": p["name"],
+                # Starting sector. Pages that only read galaxystatic
+                # (battle tracker) use this; the maps use PlanetState.sector.
+                "sector": p["sector"],
                 "index": p["index"],
             }
             planets[str(p["index"])] = PlanetStatic(**per)

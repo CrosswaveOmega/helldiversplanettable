@@ -89,6 +89,7 @@ class Position(BaseModel):
 
 class PlanetStatic(BaseModel):
     name: str
+    sector: str
     index: int
 
 
