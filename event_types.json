@@ -163,7 +163,10 @@
         "name": "Biome Set",
         "matchable": ["biome is changed"]
     },
-
+    "PlanetSectorEvent": {
+        "name": "planet sector change",
+        "matchable": ["is now part of the", "sector is changed to"]
+    },
     "Effect": {
         "name": "Currently Unknown Effect",
 

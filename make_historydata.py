@@ -92,6 +92,49 @@ ejson = MyEffects(**check_and_load_json("./myeffects.json"))
 
 extraplanets = defaultdict(list)
 
+# Every sector name a planet has ever belonged to, lowercased -> proper name.
+# Includes "sector_history" so pre-swap sectors (e.g. Omega for Sangis) resolve.
+KNOWN_SECTORS: Dict[str, str] = {}
+for _p in vjson["planets"].values():
+    for _s in [_p["sector"], *_p.get("sector_history", [])]:
+        KNOWN_SECTORS[_s.lower()] = _s
+
+
+def extract_sector(text: str) -> Optional[str]:
+    """Return the LAST known sector named in the text, e.g. 'Guang' from
+    'Sangis of the Omega sector is now part of the Guang sector'.
+    The last mention is used because the destination sector comes last."""
+    found = None
+    patterns = [
+        r"\bthe ([\w'’\- ]+?) sector\b",                            # "... the Guang sector"
+        r"\bsector (?:is changed|changes) to (?:the )?([\w'’\- ]+?)(?: sector)?[.\s]*$",
+    ]
+    for pattern in patterns:
+        for m in re.finditer(pattern, text, re.IGNORECASE):
+            name = m.group(1).strip().lower()
+            if name in KNOWN_SECTORS:
+                found = KNOWN_SECTORS[name]
+    return found
+
+
+def set_planet_sector(
+    event: GameEvent, ind: int, planetclone: Dict[str, PlanetState]
+) -> None:
+    """Move a planet into the sector named in the event text, if any."""
+    new_sector = extract_sector(event.text or "")
+    if not new_sector:
+        return
+    if len(event.planet) != 1:
+        logger.warning(
+            "Sector change in a multi-planet event is ambiguous, skipped: %s",
+            event.text,
+        )
+        return
+    old_sector = planetclone[str(ind)].sector
+    if old_sector != new_sector:
+        planetclone[str(ind)].sector = new_sector
+        logger.info("%s moved from the %s sector to the %s sector", ind, old_sector, new_sector)
+
 is_redirected = not sys.stdout.isatty()
 if is_redirected:
     is_power_shell = len(os.getenv("PSModulePath", "").split(os.pathsep)) >= 3
@@ -662,11 +705,11 @@ def initialize_planets() -> Tuple[Dict[str, Dict[str, Any]], Dict[str, Dict[str,
                 "biome": p.get("biome", "unknown"),
                 "show": True,
                 "hidden":False,
+                "sector": p["sector"],
                 "position": p["position"],
             }
             per = {
                 "name": p["name"],
-                "sector": p["sector"],
                 "index": p["index"],
             }
             planets[str(p["index"])] = PlanetStatic(**per)
@@ -991,6 +1034,14 @@ def update_planet_ownership(
             else:
                 print("No coordinates found")
                 logger.info(f"{event.planet} could not find coordinates in move event.")
+            # A move can also carry the planet into another sector.
+            set_planet_sector(event, ind, planetclone)
+        if event.type == "planet sector change":
+            # e.g. "Sangis of the Omega sector is now part of the Guang sector"
+            if extract_sector(event.text or ""):
+                set_planet_sector(event, ind, planetclone)
+            else:
+                logger.warning("No known sector found in sector change event: %s", event.text)
         ## ASSAULT DIVISION CODE
         if "Assault Division" in event.type:
             site = extract_assault_division(event.text)
