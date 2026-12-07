@@ -17758,7 +17758,7 @@ Assault Division: Spore Burst Strain U1E deploys to *Pherkad Secundus* (2026-08-
 *Hydrobius* liberation campaign ends (2026-08-12 09:30  UTC)<br/>
 Assault Division: APPROPRIATORS U1F leaves *Sangis* (2026-08-12 09:40  UTC)<br/>
 *Sangis* is no longer enveloped by the void. (2026-08-12 09:44  UTC)<br/>
-SANGIS moves to X -0.167 Y -0.756 (2026-08-12 09:49  UTC)<br/>
+*Sangis* moves to X -0.167 Y -0.756 (2026-08-12 09:49  UTC)<br/>
 *Alderidge Cove* moves to X -0.15597135 Y -0.75601083 (2026-08-12 10:20  UTC)<br/>
 *Sangis* moves to X -0.328 Y -0.381 (2026-08-12 10:20  UTC)<br/>
 *Alderidge Cove* of the Guang sector instantly flips to Illuminate control (2026-08-12 10:20  UTC)<br/>
@@ -17770,6 +17770,8 @@ SANGIS moves to X -0.167 Y -0.756 (2026-08-12 09:49  UTC)<br/>
 *Botein* - *Alderidge Cove* warp link is removed (2026-08-12 10:20  UTC)<br/>
 *Karlia* - *Sangis* warp link is removed (2026-08-12 10:20  UTC)<br/>
 *Setia* - *Sangis* warp link is removed (2026-08-12 10:20  UTC)<br/>
+*Sangis* of the Omega sector is now part of the Guang sector (2026-08-12 10:20  UTC)<br/>
+*Alderidge Cove* of the Guang sector is now part of the Omega sector (2026-08-12 10:20  UTC)<br/>
 *Sangis* of the Omega sector's biome is changed from Autumn Forest [Forest] to Deadlands [Primordial] (2026-08-12 10:20  UTC)<br/>
 *Alderidge Cove* of the Guang sector's biome is changed from Deadlands [Primordial] to Autumn Forest [Forest] (2026-08-12 10:20  UTC)<br/>
  Decay: 1.0 on UVP ALPHA (Unused)
@@ -19891,9 +19893,9 @@ Assault Division: MINDLESS MASSES (Enemies) U1Q deploys to *Grafmere* (2026-11-3
 Assault Division: MINDLESS MASSES (Enemies) U1R deploys to *Iro* (2026-11-30 12:23  UTC)<br/>
 Assault Division: MINDLESS MASSES (Enemies) U1S deploys to *Valmox* (2026-11-30 12:23  UTC)<br/>
 Major Order | [A3-11-7](https://helldivers.wiki.gg/wiki/Major_Orders#A3-11-7) MENTAL FORTITUDE-BATTLE STAGING is failed | Objective: Defend *Zea Rugosia*; liberate *Herthon Secundus* and *Heze Bay* (2026-11-30 16:00  UTC)<br/>
-Dispatch: MAJOR ORDER FAILED Despite courageous efforts from Helldivers, the Illuminate undermined the mental wellness of SEAF personnel and held on to key planets. SEAF losses will impact the total forces available for the final push on ALAMAK VII and ALAIRT III. (2026-11-30 16:02  UTC)<br/>
+Dispatch: MAJOR ORDER FAILED. Despite courageous efforts from Helldivers, the Illuminate undermined the mental wellness of SEAF personnel and held on to key planets. SEAF losses will impact the total forces available for the final push on ALAMAK VII and ALAIRT III. (2026-11-30 16:02  UTC)<br/>
 Major Order | [A3-11-8](https://helldivers.wiki.gg/wiki/Major_Orders#A3-11-8) MENTAL FORTITUDE-PLANETFALL is issued | Objective: Liberate *Alamak VII* and *Alairt III* (2026-11-30 16:30  UTC)<br/>
-Dispatch: NEW MAJOR ORDER Helldivers are ordered to liberate ALAMAK VII and ALAIRT III from the Voteless while supporting SEAF. However, early reports suggest the Voteless are quickly swarming key SEAF tactical points. (2026-11-30 16:30  UTC)<br/>
+Dispatch: NEW MAJOR ORDER. Helldivers are ordered to liberate ALAMAK VII and ALAIRT III from the Voteless while supporting SEAF. However, early reports suggest the Voteless are quickly swarming key SEAF tactical points. (2026-11-30 16:30  UTC)<br/>
 Heavy SEAF Presence U7F is deployed to *Alairt III* (2026-11-30 16:31  UTC)<br/>
 *Heze Bay* Region 1 UNISON City has fallen to Human (2026-11-30 22:38  UTC)<br/>
 DSS deploys to *Alairt III* of the Hanzo sector (2026-11-30 22:59  UTC)<br/>
@@ -19923,7 +19925,7 @@ DSS effect ORBITAL BLOCKADE ends (2026-12-02 21:19  UTC)<br/>
 Major Order | [A3-11-8](https://helldivers.wiki.gg/wiki/Major_Orders#A3-11-8) MENTAL FORTITUDE-PLANETFALL is failed | Objective: Liberate *Alamak VII* and *Alairt III* (2026-12-04 16:30  UTC)<br/>
 Dispatch: MAJOR ORDER FAILED Despite the valiant efforts of the Helldivers and SEAF, ALAMAK VII and ALAIRT III remain under Voteless control. Even so, SEAF present on the planets could not recall their concerns from the field, and so morale remains exceptional. However, it was discovered that the active implants emit a signal the Voteless use as a "telepathic homing beacon." Now the Illuminate have turned the signal against us and are directing Voteless toward the SEAF battalions. (2026-12-04 16:33  UTC)<br/>
 Major Order | [A3-12-1](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-1) MENTAL FORTITUDE-RETURN SIGNAL is issued | Objective: Kill 112,500,000 Voteless and 10,000,000 Fleshmobs (2026-12-04 16:45  UTC)<br/>
-Dispatch: NEW MAJOR ORDER High Command made the hard but necessary call to postpone the liberation of the Voteless-dominated planets. Following the battles of ALAMAK VII and ALAIRT III, the Illuminate continue to unlawfully exploit the implant signal to direct Voteless toward SEAF battalions. Implant removal can only be performed at the CMC, and SEAF cannot be withdrawn until the front is stabilized. To sustain the SEAF advance, Helldivers are ordered to kill 112,500,000 Voteless and 10,000,000 Fleshmobs. (2026-12-04 16:45  UTC)<br/>
+Dispatch: NEW MAJOR ORDER. High Command made the hard but necessary call to postpone the liberation of the Voteless-dominated planets. Following the battles of ALAMAK VII and ALAIRT III, the Illuminate continue to unlawfully exploit the implant signal to direct Voteless toward SEAF battalions. Implant removal can only be performed at the CMC, and SEAF cannot be withdrawn until the front is stabilized. To sustain the SEAF advance, Helldivers are ordered to kill 112,500,000 Voteless and 10,000,000 Fleshmobs. (2026-12-04 16:45  UTC)<br/>
 Assault Division: MINDLESS MASSES (Enemies) U1T deploys to *Parsh* (2026-12-04 16:49  UTC)<br/>
 Assault Division: MINDLESS MASSES (Enemies) U1T leaves *Parsh* (2026-12-04 16:49  UTC)<br/>
 Assault Division: MINDLESS MASSES (Enemies) U1T deploys to *Kerth Secundus* (2026-12-04 16:50  UTC)<br/>
