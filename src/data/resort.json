@@ -19306,6 +19306,10 @@
       {
          "pl": "<10",
          "eind": 12629
+      },
+      {
+         "pl": 100,
+         "eind": 12633
       }
    ],
    "1": [
@@ -61441,6 +61445,10 @@
       {
          "pl": 200,
          "eind": 12629
+      },
+      {
+         "pl": 100,
+         "eind": 12633
       }
    ],
    "77": [
@@ -85097,6 +85105,11 @@
          "hp": 1867068,
          "pl": 12200,
          "eind": 12629
+      },
+      {
+         "hp": 1713071,
+         "pl": 12100,
+         "eind": 12633
       }
    ],
    "271": [
@@ -172349,6 +172362,10 @@
       {
          "pl": 700,
          "eind": 12629
+      },
+      {
+         "pl": 600,
+         "eind": 12633
       }
    ],
    "215": [
@@ -186645,6 +186662,27 @@
       {
          "pl": 200,
          "eind": 12629
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99993
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12634
       }
    ],
    "267": [
@@ -394912,6 +394950,24 @@
       {
          "pl": 300,
          "eind": 12629
+      },
+      {
+         "pl": 600,
+         "eind": 12633
+      },
+      {
+         "adiv": "FireBots",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 12635
       }
    ],
    "114": [
@@ -414837,6 +414893,10 @@
       {
          "pl": 200,
          "eind": 12629
+      },
+      {
+         "pl": 100,
+         "eind": 12633
       }
    ],
    "202": [
@@ -421020,6 +421080,10 @@
       {
          "pl": "<10",
          "eind": 12629
+      },
+      {
+         "pl": 100,
+         "eind": 12633
       }
    ],
    "248": [
@@ -451142,6 +451206,10 @@
             }
          ],
          "eind": 12629
+      },
+      {
+         "pl": 400,
+         "eind": 12633
       }
    ],
    "160": [
@@ -609585,6 +609653,10 @@
       {
          "pl": 1700,
          "eind": 12629
+      },
+      {
+         "pl": 1300,
+         "eind": 12633
       }
    ],
    "152": [
@@ -622019,6 +622091,20 @@
       {
          "pl": 200,
          "eind": 12629
+      },
+      {
+         "pl": 500,
+         "eind": 12633
+      },
+      {
+         "adiv": "JetBrigade",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12635
       }
    ],
    "157": [
@@ -637555,6 +637641,10 @@
             }
          ],
          "eind": 12630
+      },
+      {
+         "pl": 600,
+         "eind": 12633
       }
    ],
    "198": [
@@ -683676,6 +683766,60 @@
             }
          },
          "eind": 12629
+      },
+      {
+         "pl": 2800,
+         "regions": {
+            "SONGGUO CUN": {
+               "index": 0,
+               "name": "SONGGUO CUN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 43333
+            },
+            "XIN FUZHOU": {
+               "index": 1,
+               "name": "XIN FUZHOU",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12633
+      },
+      {
+         "adiv": "FireBots",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "regions": {
+            "SONGGUO CUN": {
+               "index": 0,
+               "name": "SONGGUO CUN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 39612
+            },
+            "XIN FUZHOU": {
+               "index": 1,
+               "name": "XIN FUZHOU",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12634
       }
    ],
    "200": [
@@ -728065,6 +728209,10 @@
       {
          "pl": 200,
          "eind": 12629
+      },
+      {
+         "pl": 400,
+         "eind": 12633
       }
    ],
    "240": [
@@ -738136,6 +738284,10 @@
       {
          "pl": 300,
          "eind": 12628
+      },
+      {
+         "pl": 700,
+         "eind": 12633
       }
    ],
    "243": [
@@ -754649,6 +754801,10 @@
             }
          ],
          "eind": 12630
+      },
+      {
+         "pl": 100,
+         "eind": 12633
       }
    ],
    "266": [
@@ -771757,6 +771913,10 @@
       {
          "pl": 700,
          "eind": 12629
+      },
+      {
+         "pl": 500,
+         "eind": 12633
       }
    ],
    "201": [
@@ -945449,6 +945609,11 @@
       {
          "hp": 699541,
          "eind": 12629
+      },
+      {
+         "hp": 690877,
+         "pl": 400,
+         "eind": 12633
       }
    ],
    "141": [
@@ -951337,6 +951502,10 @@
       {
          "hp": 1645200,
          "eind": 12629
+      },
+      {
+         "hp": 1644926,
+         "eind": 12633
       }
    ],
    "186": [
@@ -1148507,6 +1148676,11 @@
          "hp": 854683,
          "pl": 200,
          "eind": 12629
+      },
+      {
+         "hp": 849147,
+         "pl": 300,
+         "eind": 12633
       }
    ],
    "137": [
@@ -1158340,6 +1158514,82 @@
             }
          },
          "eind": 12629
+      },
+      {
+         "hp": 1980090,
+         "pl": 1100,
+         "regions": {
+            "GREATER STOROUSE": {
+               "index": 0,
+               "name": "GREATER STOROUSE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "NEW STOROUSE": {
+               "index": 1,
+               "name": "NEW STOROUSE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SHED": {
+               "index": 2,
+               "name": "SHED",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FREE TRADE": {
+               "index": 3,
+               "name": "FREE TRADE",
+               "desc": "Nothing of note.",
+               "t": 67,
+               "r": 1.6666666,
+               "hp": 570944
+            }
+         },
+         "eind": 12633
+      },
+      {
+         "regions": {
+            "GREATER STOROUSE": {
+               "index": 0,
+               "name": "GREATER STOROUSE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "NEW STOROUSE": {
+               "index": 1,
+               "name": "NEW STOROUSE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SHED": {
+               "index": 2,
+               "name": "SHED",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FREE TRADE": {
+               "index": 3,
+               "name": "FREE TRADE",
+               "desc": "Nothing of note.",
+               "t": 67,
+               "r": 1.6666666,
+               "hp": 575155
+            }
+         },
+         "eind": 12634
       }
    ],
    "139": [
@@ -1177042,6 +1177292,10 @@
       {
          "hp": 1537962,
          "eind": 12629
+      },
+      {
+         "hp": 1600198,
+         "eind": 12633
       }
    ],
    "177": [

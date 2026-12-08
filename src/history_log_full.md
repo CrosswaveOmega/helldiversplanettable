@@ -20022,3 +20022,6 @@ Assault Division: CYBORGS (Enemies) U1H deploys to *K* (2026-12-07 15:16  UTC)<b
 Assault Division: THE INCINERATION CORPS (Enemies) U1G deploys to *Charon Prime* (2026-12-07 15:16  UTC)<br/>
 Assault Division: CYBORGS (Enemies) U1I deploys to *X-45* (2026-12-07 15:17  UTC)<br/>
 Assault Division: THE INCINERATION CORPS (Enemies) U1H deploys to *Mekbuda* (2026-12-07 15:19  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1I deploys to *Martale* (2026-12-07 23:05  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1J deploys to *Menkent* (2026-12-07 23:06  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1F deploys to *Charbal-VII* (2026-12-07 23:06  UTC)<br/>
