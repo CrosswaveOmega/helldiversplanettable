@@ -20025,3 +20025,51 @@ Assault Division: THE INCINERATION CORPS (Enemies) U1H deploys to *Mekbuda* (202
 Assault Division: THE INCINERATION CORPS (Enemies) U1I deploys to *Martale* (2026-12-07 23:05  UTC)<br/>
 Assault Division: THE INCINERATION CORPS (Enemies) U1J deploys to *Menkent* (2026-12-07 23:06  UTC)<br/>
 Assault Division: THE JET BRIGADE (Enemies) U1F deploys to *Charbal-VII* (2026-12-07 23:06  UTC)<br/>
+ Decay: 4.5 on Charon Prime<br/> Decay: 4.0 on Martale, Menkent
+ (2026-12-08 00:00  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1J deploys to *Charbal-VII* (2026-12-08 08:50  UTC)<br/>
+
+### Day: #1035
+Assault Division: CYBORGS (Enemies) U1K deploys to *Menkent* (2026-12-08 09:11  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1L deploys to *Charon Prime* (2026-12-08 09:11  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1K deploys to *Charbal-VII* (2026-12-08 09:12  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1G deploys to *Martale* (2026-12-08 09:12  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1J leaves *Charbal-VII* (2026-12-08 09:55  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1K leaves *Charbal-VII* (2026-12-08 09:56  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1J deploys to *Julheim* (2026-12-08 09:57  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1K deploys to *Julheim* (2026-12-08 09:57  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1K leaves *Menkent* (2026-12-08 09:57  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1L leaves *Charon Prime* (2026-12-08 09:57  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1K deploys to *Bekvam III* (2026-12-08 09:58  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1L deploys to *Bekvam III* (2026-12-08 09:58  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1E leaves *Menkent* (2026-12-08 09:58  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1M deploys to *Vernen Wells* (2026-12-08 09:59  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1E deploys to *Vernen Wells* (2026-12-08 09:59  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1L deploys to *Charbal-VII* (2026-12-08 10:00  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1M deploys to *Bekvam III* (2026-12-08 10:00  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1N deploys to *Marfark* (2026-12-08 10:00  UTC)<br/>
+ Decay: 0.0 on Bekvam III
+ (2026-12-08 10:00  UTC)<br/>
+ Region Decay: 0.2 on Bekvam III's CONVENIENCE region<br/> Region Decay: 0.4 on Bekvam III's FIREFLY MEADOWS region
+ (2026-12-08 10:00  UTC)<br/>
+*Bekvam III* of the Nanos sector is attacked by Automatons (2026-12-08 10:01  UTC)<br/>
+*Bekvam III* Region 1 FIREFLY MEADOWS City is besieged by Human (2026-12-08 10:01  UTC)<br/>
+*Marfark* of the Andromeda sector is attacked by Automatons (2026-12-08 10:02  UTC)<br/>
+*Marfark* Region 1 DOGTOWN MegaCity is besieged by Human (2026-12-08 10:02  UTC)<br/>
+*Vernen Wells* of the Hydra sector is attacked by Automatons (2026-12-08 10:02  UTC)<br/>
+*Vernen Wells* Region 1 BENEVOLENCE Town is besieged by Human (2026-12-08 10:02  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U7Q deploys to *Bekvam III* (2026-12-08 10:03  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U7R deploys to *Marfark* (2026-12-08 10:03  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U7S deploys to *Vernen Wells* (2026-12-08 10:03  UTC)<br/>
+Dispatch: NEW MAJOR ORDER. Three worlds are under attack from Automaton fleets demonstrating new combat capabilities. Saving all three planets from this callous assault will be impossible. Helldivers: secure *Bekvam III*, *Marfark*, or *Vernen Wells*. Through your actions, you must choose which planet to attempt to save. The tragic, unlawful loss of the remaining two must be accepted. Choose judiciously. (2026-12-08 10:05  UTC)<br/>
+Major Order | [A3-12-2](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-2) RESOLUTE SHIELD-STEEL SIEGE is issued | Objective: Liberate (2026-12-08 10:05  UTC)<br/>
+*Martale* Region 0 SONGGUO CUN Settlement has fallen to Human (2026-12-08 10:12  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1D leaves *Martale* (2026-12-08 10:45  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1G leaves *Charon Prime* (2026-12-08 10:45  UTC)<br/>
+ Decay: 0.0 on Vernen Wells, Marfark
+ (2026-12-08 10:45  UTC)<br/>
+ Region Decay: 0.1 on Vernen Wells's BLACKVEIN MINES region<br/> Region Decay: 0.2 on Vernen Wells's BENEVOLENCE region<br/> Region Decay: 0.2 on Vernen Wells's ANNE'S VIGIL region<br/> Region Decay: 1.0 on Marfark's TECHNOLOCKIA ALLATEED region<br/> Region Decay: 0.6 on Marfark's DOGTOWN region
+ (2026-12-08 10:45  UTC)<br/>
+DSS deploys to *Charon Prime* of the Andromeda sector (2026-12-08 11:01  UTC)<br/>
+DSS deploys to *Marfark* of the Andromeda sector (2026-12-08 15:02  UTC)<br/>
+*Vernen Wells* Region 2 ANNE'S VIGIL Town is besieged by Human (2026-12-08 15:48  UTC)<br/>
