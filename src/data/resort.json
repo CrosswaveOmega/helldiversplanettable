@@ -19326,6 +19326,42 @@
       {
          "pl": 300,
          "eind": 12656
+      },
+      {
+         "pl": 200,
+         "eind": 12659
+      },
+      {
+         "pl": 300,
+         "eind": 12660
+      },
+      {
+         "pl": 200,
+         "eind": 12662
+      },
+      {
+         "pl": 100,
+         "eind": 12663
+      },
+      {
+         "pl": 200,
+         "eind": 12666
+      },
+      {
+         "pl": 100,
+         "eind": 12668
+      },
+      {
+         "pl": 200,
+         "eind": 12674
+      },
+      {
+         "pl": 100,
+         "eind": 12676
+      },
+      {
+         "pl": 200,
+         "eind": 12688
       }
    ],
    "1": [
@@ -27801,6 +27837,14 @@
       {
          "pl": "<10",
          "eind": 12584
+      },
+      {
+         "pl": 100,
+         "eind": 12660
+      },
+      {
+         "pl": "<10",
+         "eind": 12661
       }
    ],
    "176": [
@@ -61481,6 +61525,10 @@
       {
          "pl": 100,
          "eind": 12655
+      },
+      {
+         "pl": "<10",
+         "eind": 12662
       }
    ],
    "77": [
@@ -85204,6 +85252,112 @@
          "hp": 1511681,
          "pl": 4400,
          "eind": 12656
+      },
+      {
+         "gls": 3,
+         "eind": 12658
+      },
+      {
+         "hp": 1612246,
+         "pl": 2700,
+         "eind": 12659
+      },
+      {
+         "hp": 1659901,
+         "eind": 12660
+      },
+      {
+         "hp": 1686546,
+         "pl": 3300,
+         "eind": 12661
+      },
+      {
+         "hp": 1712427,
+         "pl": 3500,
+         "eind": 12662
+      },
+      {
+         "hp": 1775776,
+         "pl": 3400,
+         "eind": 12663
+      },
+      {
+         "hp": 1787294,
+         "pl": 3500,
+         "eind": 12664
+      },
+      {
+         "hp": 1790028,
+         "pl": 3300,
+         "eind": 12665
+      },
+      {
+         "hp": 1798574,
+         "pl": 3500,
+         "eind": 12666
+      },
+      {
+         "hp": 1818793,
+         "pl": 4800,
+         "eind": 12667
+      },
+      {
+         "hp": 1845032,
+         "pl": 6200,
+         "eind": 12668
+      },
+      {
+         "hp": 1859346,
+         "pl": 4600,
+         "eind": 12671
+      },
+      {
+         "hp": 1915628,
+         "pl": 3000,
+         "eind": 12672
+      },
+      {
+         "hp": 1963767,
+         "pl": 2800,
+         "eind": 12673
+      },
+      {
+         "hp": 1980209,
+         "pl": 2600,
+         "eind": 12674
+      },
+      {
+         "hp": 2000000,
+         "pl": 3500,
+         "eind": 12675
+      },
+      {
+         "pl": 3200,
+         "eind": 12676
+      },
+      {
+         "pl": 3300,
+         "eind": 12677
+      },
+      {
+         "pl": 4500,
+         "eind": 12685
+      },
+      {
+         "pl": 4700,
+         "eind": 12686
+      },
+      {
+         "pl": 5600,
+         "eind": 12687
+      },
+      {
+         "pl": 5300,
+         "eind": 12688
+      },
+      {
+         "pl": 5000,
+         "eind": 12691
       }
    ],
    "271": [
@@ -115596,6 +115750,50 @@
       {
          "pl": 200,
          "eind": 12656
+      },
+      {
+         "gls": 3,
+         "eind": 12657
+      },
+      {
+         "pl": 100,
+         "eind": 12660
+      },
+      {
+         "pl": 200,
+         "eind": 12661
+      },
+      {
+         "pl": 100,
+         "eind": 12663
+      },
+      {
+         "pl": 200,
+         "eind": 12667
+      },
+      {
+         "pl": 300,
+         "eind": 12668
+      },
+      {
+         "pl": 200,
+         "eind": 12671
+      },
+      {
+         "pl": 100,
+         "eind": 12676
+      },
+      {
+         "pl": 200,
+         "eind": 12685
+      },
+      {
+         "pl": 300,
+         "eind": 12687
+      },
+      {
+         "pl": 200,
+         "eind": 12691
       }
    ],
    "212": [
@@ -157424,6 +157622,284 @@
       {
          "r": 4.1666665,
          "eind": 11806
+      },
+      {
+         "t": 23,
+         "regions": {
+            "FORTITUDE": {
+               "index": 0,
+               "name": "FORTITUDE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FREEDOM'S TORCH": {
+               "index": 1,
+               "name": "FREEDOM'S TORCH",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FEARLESS HOLLOW": {
+               "index": 2,
+               "name": "FEARLESS HOLLOW",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            }
+         },
+         "eind": 12682
+      },
+      {
+         "pl": 1600,
+         "r": 0.0,
+         "regions": {
+            "FORTITUDE": {
+               "index": 0,
+               "name": "FORTITUDE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FREEDOM'S TORCH": {
+               "index": 1,
+               "name": "FREEDOM'S TORCH",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99619
+            },
+            "FEARLESS HOLLOW": {
+               "index": 2,
+               "name": "FEARLESS HOLLOW",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            }
+         },
+         "eind": 12685
+      },
+      {
+         "pl": 2000,
+         "regions": {
+            "FORTITUDE": {
+               "index": 0,
+               "name": "FORTITUDE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FREEDOM'S TORCH": {
+               "index": 1,
+               "name": "FREEDOM'S TORCH",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 98992
+            },
+            "FEARLESS HOLLOW": {
+               "index": 2,
+               "name": "FEARLESS HOLLOW",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            }
+         },
+         "eind": 12686
+      },
+      {
+         "pl": 3300,
+         "regions": {
+            "FORTITUDE": {
+               "index": 0,
+               "name": "FORTITUDE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FREEDOM'S TORCH": {
+               "index": 1,
+               "name": "FREEDOM'S TORCH",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 91970
+            },
+            "FEARLESS HOLLOW": {
+               "index": 2,
+               "name": "FEARLESS HOLLOW",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            }
+         },
+         "eind": 12687
+      },
+      {
+         "pl": 3500,
+         "regions": {
+            "FORTITUDE": {
+               "index": 0,
+               "name": "FORTITUDE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FREEDOM'S TORCH": {
+               "index": 1,
+               "name": "FREEDOM'S TORCH",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 85792
+            },
+            "FEARLESS HOLLOW": {
+               "index": 2,
+               "name": "FEARLESS HOLLOW",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            }
+         },
+         "eind": 12688
+      },
+      {
+         "adiv": "Cyborgs",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12689
+      },
+      {
+         "pl": 3300,
+         "regions": {
+            "FORTITUDE": {
+               "index": 0,
+               "name": "FORTITUDE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FREEDOM'S TORCH": {
+               "index": 1,
+               "name": "FREEDOM'S TORCH",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 85144
+            },
+            "FEARLESS HOLLOW": {
+               "index": 2,
+               "name": "FEARLESS HOLLOW",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            }
+         },
+         "eind": 12691
+      },
+      {
+         "regions": {
+            "FORTITUDE": {
+               "index": 0,
+               "name": "FORTITUDE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FREEDOM'S TORCH": {
+               "index": 1,
+               "name": "FREEDOM'S TORCH",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 79803
+            },
+            "FEARLESS HOLLOW": {
+               "index": 2,
+               "name": "FEARLESS HOLLOW",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            }
+         },
+         "eind": 12695
+      },
+      {
+         "regions": {
+            "FORTITUDE": {
+               "index": 0,
+               "name": "FORTITUDE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FREEDOM'S TORCH": {
+               "index": 1,
+               "name": "FREEDOM'S TORCH",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 79178
+            },
+            "FEARLESS HOLLOW": {
+               "index": 2,
+               "name": "FEARLESS HOLLOW",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            }
+         },
+         "eind": 12696
+      },
+      {
+         "regions": {
+            "FORTITUDE": {
+               "index": 0,
+               "name": "FORTITUDE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "FREEDOM'S TORCH": {
+               "index": 1,
+               "name": "FREEDOM'S TORCH",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 74083
+            },
+            "FEARLESS HOLLOW": {
+               "index": 2,
+               "name": "FEARLESS HOLLOW",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            }
+         },
+         "eind": 12697
       }
    ],
    "50": [
@@ -171541,6 +172017,62 @@
       {
          "pl": 300,
          "eind": 12656
+      },
+      {
+         "pl": 200,
+         "eind": 12659
+      },
+      {
+         "pl": 300,
+         "eind": 12661
+      },
+      {
+         "pl": 200,
+         "eind": 12663
+      },
+      {
+         "pl": 100,
+         "eind": 12665
+      },
+      {
+         "pl": 300,
+         "eind": 12667
+      },
+      {
+         "pl": 400,
+         "eind": 12668
+      },
+      {
+         "pl": 300,
+         "eind": 12672
+      },
+      {
+         "pl": 200,
+         "eind": 12674
+      },
+      {
+         "pl": 300,
+         "eind": 12675
+      },
+      {
+         "pl": 200,
+         "eind": 12676
+      },
+      {
+         "pl": 300,
+         "eind": 12686
+      },
+      {
+         "pl": 400,
+         "eind": 12687
+      },
+      {
+         "pl": 500,
+         "eind": 12688
+      },
+      {
+         "pl": 400,
+         "eind": 12691
       }
    ],
    "213": [
@@ -172516,6 +173048,58 @@
       {
          "pl": 700,
          "eind": 12656
+      },
+      {
+         "pl": 500,
+         "eind": 12659
+      },
+      {
+         "pl": 600,
+         "eind": 12662
+      },
+      {
+         "pl": 400,
+         "eind": 12663
+      },
+      {
+         "pl": 600,
+         "eind": 12667
+      },
+      {
+         "pl": 900,
+         "eind": 12668
+      },
+      {
+         "pl": 600,
+         "eind": 12671
+      },
+      {
+         "pl": 500,
+         "eind": 12673
+      },
+      {
+         "pl": 400,
+         "eind": 12676
+      },
+      {
+         "pl": 500,
+         "eind": 12677
+      },
+      {
+         "pl": 600,
+         "eind": 12685
+      },
+      {
+         "pl": 800,
+         "eind": 12687
+      },
+      {
+         "pl": 1000,
+         "eind": 12688
+      },
+      {
+         "pl": 800,
+         "eind": 12691
       }
    ],
    "215": [
@@ -186990,6 +187574,229 @@
       {
          "pl": 100,
          "eind": 12656
+      },
+      {
+         "pl": 200,
+         "eind": 12661
+      },
+      {
+         "pl": 100,
+         "eind": 12662
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99964
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12664
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12665
+      },
+      {
+         "pl": 200,
+         "eind": 12667
+      },
+      {
+         "pl": 300,
+         "eind": 12668
+      },
+      {
+         "pl": 100,
+         "eind": 12671
+      },
+      {
+         "pl": 200,
+         "eind": 12672
+      },
+      {
+         "pl": 100,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99999
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12673
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12674
+      },
+      {
+         "pl": 200,
+         "eind": 12675
+      },
+      {
+         "pl": 100,
+         "eind": 12676
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99999
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12685
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99992
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12686
+      },
+      {
+         "pl": 200,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12687
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99994
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12696
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12697
       }
    ],
    "267": [
@@ -271816,6 +272623,42 @@
       {
          "pl": 200,
          "eind": 12655
+      },
+      {
+         "gls": 3,
+         "eind": 12657
+      },
+      {
+         "pl": 100,
+         "eind": 12659
+      },
+      {
+         "pl": 200,
+         "eind": 12660
+      },
+      {
+         "pl": 100,
+         "eind": 12663
+      },
+      {
+         "pl": 200,
+         "eind": 12668
+      },
+      {
+         "pl": 100,
+         "eind": 12672
+      },
+      {
+         "pl": 200,
+         "eind": 12674
+      },
+      {
+         "pl": 100,
+         "eind": 12676
+      },
+      {
+         "pl": 200,
+         "eind": 12685
       }
    ],
    "78": [
@@ -366831,6 +367674,742 @@
             }
          },
          "eind": 12656
+      },
+      {
+         "pl": 1900,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 195227
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12659
+      },
+      {
+         "pl": 2200,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 196430
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12660
+      },
+      {
+         "pl": 2500,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99972
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 197626
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12661
+      },
+      {
+         "pl": 2300,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99438
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 199498
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12662
+      },
+      {
+         "pl": 1200,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 97533
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12663
+      },
+      {
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 97357
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12664
+      },
+      {
+         "pl": 1100,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 97292
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12665
+      },
+      {
+         "pl": 2400,
+         "t": 49,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 96940
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12666
+      },
+      {
+         "pl": 4700,
+         "r": 2.7777777,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 196073
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12667
+      },
+      {
+         "pl": 7000,
+         "r": 6.9444447,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 183820
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12668
+      },
+      {
+         "pl": 6200,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 177715
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12671
+      },
+      {
+         "pl": 7100,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 151067
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12672
+      },
+      {
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 127320
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12673
+      },
+      {
+         "pl": 8000,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 119092
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12674
+      },
+      {
+         "pl": 11000,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 104364
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12675
+      },
+      {
+         "pl": 3100,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 38446
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12676
+      },
+      {
+         "pl": 3000,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 34005
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12677
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12683
+      },
+      {
+         "pl": 1600,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 31409
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12685
+      },
+      {
+         "pl": 2100,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 30831
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12686
+      },
+      {
+         "pl": 14100,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 3144
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12687
+      },
+      {
+         "hp": 1221286,
+         "pl": 20300,
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.2777778,
+               "hp": 77172
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12688
+      },
+      {
+         "desc": [
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "eind": 12690
+      },
+      {
+         "hp": 1223802,
+         "pl": 20600,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.2777778,
+               "hp": 71257
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12691
+      },
+      {
+         "adiv": "FireBots",
+         "desc": [
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 12694
+      },
+      {
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12695
       }
    ],
    "113": [
@@ -382564,6 +384143,21 @@
       {
          "r": 8.333333,
          "eind": 11806
+      },
+      {
+         "r": 0.0,
+         "adiv": "JetBrigade",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12691
+      },
+      {
+         "t": 23,
+         "eind": 12692
       }
    ],
    "203": [
@@ -395551,6 +397145,58 @@
       {
          "pl": 200,
          "eind": 12656
+      },
+      {
+         "pl": 100,
+         "eind": 12659
+      },
+      {
+         "pl": 200,
+         "eind": 12661
+      },
+      {
+         "pl": 100,
+         "eind": 12662
+      },
+      {
+         "pl": "<10",
+         "eind": 12663
+      },
+      {
+         "pl": 100,
+         "eind": 12667
+      },
+      {
+         "pl": 200,
+         "eind": 12673
+      },
+      {
+         "pl": 100,
+         "eind": 12674
+      },
+      {
+         "pl": 200,
+         "eind": 12675
+      },
+      {
+         "pl": "<10",
+         "eind": 12676
+      },
+      {
+         "pl": 100,
+         "eind": 12685
+      },
+      {
+         "pl": "<10",
+         "eind": 12686
+      },
+      {
+         "pl": 100,
+         "eind": 12687
+      },
+      {
+         "desc": [],
+         "eind": 12693
       }
    ],
    "114": [
@@ -451833,6 +453479,41 @@
       {
          "pl": 100,
          "eind": 12652
+      },
+      {
+         "pl": "<10",
+         "eind": 12663
+      },
+      {
+         "pl": 100,
+         "eind": 12667
+      },
+      {
+         "pl": 200,
+         "adiv": "",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12668
+      },
+      {
+         "pl": 300,
+         "eind": 12672
+      },
+      {
+         "pl": 200,
+         "eind": 12673
+      },
+      {
+         "pl": 300,
+         "eind": 12674
+      },
+      {
+         "pl": 100,
+         "eind": 12676
       }
    ],
    "160": [
@@ -610308,6 +611989,80 @@
       {
          "pl": 2000,
          "eind": 12656
+      },
+      {
+         "pl": 1200,
+         "eind": 12659
+      },
+      {
+         "pl": 1300,
+         "eind": 12660
+      },
+      {
+         "pl": 1700,
+         "eind": 12661
+      },
+      {
+         "pl": 1400,
+         "eind": 12663
+      },
+      {
+         "pl": 1500,
+         "eind": 12664
+      },
+      {
+         "pl": 1400,
+         "eind": 12665
+      },
+      {
+         "pl": 1500,
+         "eind": 12666
+      },
+      {
+         "pl": 1900,
+         "eind": 12667
+      },
+      {
+         "pl": 2900,
+         "eind": 12668
+      },
+      {
+         "pl": 2000,
+         "eind": 12671
+      },
+      {
+         "pl": 1300,
+         "eind": 12672
+      },
+      {
+         "pl": 1600,
+         "eind": 12675
+      },
+      {
+         "pl": 1200,
+         "eind": 12676
+      },
+      {
+         "pl": 1300,
+         "eind": 12677
+      },
+      {
+         "hp": 1999998,
+         "pl": 1700,
+         "eind": 12685
+      },
+      {
+         "hp": 2000000,
+         "pl": 1800,
+         "eind": 12686
+      },
+      {
+         "pl": 2600,
+         "eind": 12687
+      },
+      {
+         "pl": 2400,
+         "eind": 12691
       }
    ],
    "152": [
@@ -622839,6 +624594,26 @@
       {
          "pl": 100,
          "eind": 12653
+      },
+      {
+         "pl": "<10",
+         "eind": 12663
+      },
+      {
+         "pl": 100,
+         "eind": 12667
+      },
+      {
+         "pl": "<10",
+         "eind": 12673
+      },
+      {
+         "pl": 100,
+         "eind": 12675
+      },
+      {
+         "pl": "<10",
+         "eind": 12676
       }
    ],
    "157": [
@@ -638467,6 +640242,50 @@
       {
          "pl": 700,
          "eind": 12656
+      },
+      {
+         "pl": 300,
+         "eind": 12659
+      },
+      {
+         "pl": 200,
+         "eind": 12662
+      },
+      {
+         "pl": 100,
+         "eind": 12663
+      },
+      {
+         "pl": 300,
+         "eind": 12666
+      },
+      {
+         "pl": 500,
+         "eind": 12668
+      },
+      {
+         "pl": 200,
+         "eind": 12671
+      },
+      {
+         "pl": 300,
+         "eind": 12672
+      },
+      {
+         "pl": 400,
+         "eind": 12675
+      },
+      {
+         "pl": 100,
+         "eind": 12676
+      },
+      {
+         "t": 48,
+         "eind": 12677
+      },
+      {
+         "pl": "<10",
+         "eind": 12685
       }
    ],
    "198": [
@@ -656334,6 +658153,193 @@
             }
          },
          "eind": 12656
+      },
+      {
+         "pl": 39800,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 2.7777777,
+               "hp": 1000000
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 231071
+            }
+         },
+         "eind": 12659
+      },
+      {
+         "pl": 47300,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 2.7777777,
+               "hp": 1000000
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 119914
+            }
+         },
+         "eind": 12660
+      },
+      {
+         "pl": 54900,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 2.7777777,
+               "hp": 1000000
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 56614
+            }
+         },
+         "eind": 12661
+      },
+      {
+         "pl": 49200,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 2.7777777,
+               "hp": 999982
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 12662
+      },
+      {
+         "pl": 22600,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 2.7777777,
+               "hp": 939137
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 12663
+      },
+      {
+         "pl": 20500,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 2.7777777,
+               "hp": 925932
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 12664
+      },
+      {
+         "pl": 19600,
+         "t": 16,
+         "dss": "",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 2.7777777,
+               "hp": 923159
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 12665
+      },
+      {
+         "pl": 6100,
+         "r": 4.1666665,
+         "eind": 12666
+      },
+      {
+         "pl": 1000,
+         "eind": 12667
+      },
+      {
+         "pl": 1100,
+         "eind": 12673
+      },
+      {
+         "pl": 1200,
+         "eind": 12674
+      },
+      {
+         "pl": 100,
+         "eind": 12676
+      },
+      {
+         "pl": 200,
+         "eind": 12685
       }
    ],
    "199": [
@@ -684992,6 +686998,46 @@
       {
          "pl": 400,
          "eind": 12656
+      },
+      {
+         "pl": 500,
+         "eind": 12660
+      },
+      {
+         "pl": 400,
+         "eind": 12662
+      },
+      {
+         "pl": 200,
+         "eind": 12663
+      },
+      {
+         "pl": 300,
+         "eind": 12666
+      },
+      {
+         "pl": 200,
+         "eind": 12667
+      },
+      {
+         "pl": 300,
+         "eind": 12668
+      },
+      {
+         "pl": 200,
+         "eind": 12671
+      },
+      {
+         "pl": 300,
+         "eind": 12672
+      },
+      {
+         "pl": 400,
+         "eind": 12675
+      },
+      {
+         "pl": 100,
+         "eind": 12676
       }
    ],
    "200": [
@@ -703355,6 +705401,392 @@
       {
          "pl": "<10",
          "eind": 12515
+      },
+      {
+         "pl": 100,
+         "eind": 12661
+      },
+      {
+         "pl": "<10",
+         "eind": 12662
+      },
+      {
+         "adiv": "Cyborgs",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12669
+      },
+      {
+         "t": 23,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12670
+      },
+      {
+         "pl": 3100,
+         "r": 0.0,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 199976
+            }
+         },
+         "eind": 12671
+      },
+      {
+         "pl": 4600,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 193528
+            }
+         },
+         "eind": 12672
+      },
+      {
+         "pl": 5700,
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 184307
+            }
+         },
+         "eind": 12673
+      },
+      {
+         "pl": 10800,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 179181
+            }
+         },
+         "eind": 12674
+      },
+      {
+         "pl": 22500,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 398953
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 165149
+            }
+         },
+         "eind": 12675
+      },
+      {
+         "pl": 12000,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 347801
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 99030
+            }
+         },
+         "eind": 12676
+      },
+      {
+         "pl": 11200,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 341819
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 91622
+            }
+         },
+         "eind": 12677
+      },
+      {
+         "pl": 12700,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 336961
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 86605
+            }
+         },
+         "eind": 12685
+      },
+      {
+         "pl": 12800,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 335358
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 85002
+            }
+         },
+         "eind": 12686
+      },
+      {
+         "pl": 11900,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 327879
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 77427
+            }
+         },
+         "eind": 12687
+      },
+      {
+         "pl": 10100,
+         "dss": "",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 326207
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 74161
+            }
+         },
+         "eind": 12688
+      },
+      {
+         "pl": 8400,
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 326288
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 73878
+            }
+         },
+         "eind": 12691
+      },
+      {
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 330898
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 73546
+            }
+         },
+         "eind": 12695
+      },
+      {
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 331674
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 73718
+            }
+         },
+         "eind": 12696
+      },
+      {
+         "regions": {
+            "PARRHESIA": {
+               "index": 0,
+               "name": "PARRHESIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 336904
+            },
+            "ISEGORIA": {
+               "index": 1,
+               "name": "ISEGORIA",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 75075
+            }
+         },
+         "eind": 12697
       }
    ],
    "158": [
@@ -729413,6 +731845,46 @@
       {
          "pl": 100,
          "eind": 12656
+      },
+      {
+         "pl": 200,
+         "eind": 12659
+      },
+      {
+         "pl": 100,
+         "eind": 12663
+      },
+      {
+         "pl": "<10",
+         "eind": 12665
+      },
+      {
+         "pl": 100,
+         "eind": 12666
+      },
+      {
+         "pl": 200,
+         "eind": 12668
+      },
+      {
+         "pl": 100,
+         "eind": 12671
+      },
+      {
+         "pl": 200,
+         "eind": 12672
+      },
+      {
+         "pl": "<10",
+         "eind": 12676
+      },
+      {
+         "pl": 100,
+         "eind": 12685
+      },
+      {
+         "pl": "<10",
+         "eind": 12691
       }
    ],
    "240": [
@@ -739516,6 +741988,58 @@
       {
          "pl": 300,
          "eind": 12654
+      },
+      {
+         "pl": 400,
+         "eind": 12659
+      },
+      {
+         "pl": 300,
+         "eind": 12662
+      },
+      {
+         "pl": 200,
+         "eind": 12663
+      },
+      {
+         "pl": 100,
+         "eind": 12665
+      },
+      {
+         "pl": 200,
+         "eind": 12666
+      },
+      {
+         "pl": 300,
+         "eind": 12667
+      },
+      {
+         "pl": 500,
+         "eind": 12668
+      },
+      {
+         "pl": 400,
+         "eind": 12671
+      },
+      {
+         "pl": 500,
+         "eind": 12672
+      },
+      {
+         "pl": 400,
+         "eind": 12673
+      },
+      {
+         "pl": 500,
+         "eind": 12675
+      },
+      {
+         "pl": 100,
+         "eind": 12676
+      },
+      {
+         "pl": 200,
+         "eind": 12677
       }
    ],
    "243": [
@@ -773177,6 +775701,42 @@
       {
          "pl": 400,
          "eind": 12656
+      },
+      {
+         "pl": 300,
+         "eind": 12659
+      },
+      {
+         "pl": 400,
+         "eind": 12660
+      },
+      {
+         "pl": 300,
+         "eind": 12663
+      },
+      {
+         "pl": 400,
+         "eind": 12667
+      },
+      {
+         "pl": 600,
+         "eind": 12668
+      },
+      {
+         "pl": 400,
+         "eind": 12671
+      },
+      {
+         "pl": 300,
+         "eind": 12676
+      },
+      {
+         "pl": 400,
+         "eind": 12685
+      },
+      {
+         "pl": 500,
+         "eind": 12688
       }
    ],
    "201": [
@@ -891329,6 +893889,30 @@
       {
          "pl": 100,
          "eind": 12654
+      },
+      {
+         "pl": "<10",
+         "eind": 12664
+      },
+      {
+         "pl": 100,
+         "eind": 12667
+      },
+      {
+         "pl": 200,
+         "eind": 12668
+      },
+      {
+         "pl": 100,
+         "eind": 12671
+      },
+      {
+         "pl": "<10",
+         "eind": 12677
+      },
+      {
+         "pl": 100,
+         "eind": 12685
       }
    ],
    "94": [
@@ -907985,6 +910569,18 @@
       {
          "pl": 100,
          "eind": 12652
+      },
+      {
+         "pl": "<10",
+         "eind": 12659
+      },
+      {
+         "pl": 100,
+         "eind": 12660
+      },
+      {
+         "pl": "<10",
+         "eind": 12663
       }
    ],
    "59": [
@@ -947029,6 +949625,98 @@
       {
          "hp": 674375,
          "eind": 12656
+      },
+      {
+         "hp": 672327,
+         "eind": 12659
+      },
+      {
+         "hp": 671419,
+         "eind": 12660
+      },
+      {
+         "hp": 670970,
+         "eind": 12661
+      },
+      {
+         "hp": 670574,
+         "eind": 12662
+      },
+      {
+         "hp": 669686,
+         "pl": "<10",
+         "eind": 12663
+      },
+      {
+         "hp": 669458,
+         "eind": 12664
+      },
+      {
+         "hp": 669402,
+         "eind": 12665
+      },
+      {
+         "hp": 669294,
+         "pl": 100,
+         "eind": 12666
+      },
+      {
+         "hp": 668611,
+         "eind": 12667
+      },
+      {
+         "hp": 667912,
+         "eind": 12668
+      },
+      {
+         "hp": 667516,
+         "eind": 12671
+      },
+      {
+         "hp": 665554,
+         "pl": 200,
+         "eind": 12672
+      },
+      {
+         "hp": 663887,
+         "eind": 12673
+      },
+      {
+         "hp": 663392,
+         "eind": 12674
+      },
+      {
+         "hp": 662685,
+         "eind": 12675
+      },
+      {
+         "hp": 659918,
+         "pl": 100,
+         "eind": 12676
+      },
+      {
+         "hp": 659461,
+         "eind": 12677
+      },
+      {
+         "hp": 659013,
+         "eind": 12685
+      },
+      {
+         "hp": 658906,
+         "eind": 12686
+      },
+      {
+         "hp": 658099,
+         "eind": 12687
+      },
+      {
+         "hp": 657578,
+         "eind": 12688
+      },
+      {
+         "hp": 657514,
+         "eind": 12691
       }
    ],
    "141": [
@@ -952961,6 +955649,90 @@
       {
          "hp": 1644245,
          "eind": 12656
+      },
+      {
+         "hp": 1644102,
+         "eind": 12659
+      },
+      {
+         "hp": 1644057,
+         "eind": 12660
+      },
+      {
+         "hp": 1644045,
+         "eind": 12661
+      },
+      {
+         "hp": 1644002,
+         "eind": 12662
+      },
+      {
+         "hp": 1643919,
+         "eind": 12663
+      },
+      {
+         "hp": 1643906,
+         "eind": 12664
+      },
+      {
+         "hp": 1643900,
+         "eind": 12665
+      },
+      {
+         "hp": 1643881,
+         "eind": 12666
+      },
+      {
+         "hp": 1643859,
+         "eind": 12667
+      },
+      {
+         "hp": 1643831,
+         "eind": 12668
+      },
+      {
+         "hp": 1643805,
+         "eind": 12671
+      },
+      {
+         "hp": 1643703,
+         "eind": 12672
+      },
+      {
+         "hp": 1643622,
+         "eind": 12673
+      },
+      {
+         "hp": 1643586,
+         "eind": 12674
+      },
+      {
+         "hp": 1643538,
+         "eind": 12675
+      },
+      {
+         "hp": 1643372,
+         "eind": 12676
+      },
+      {
+         "hp": 1643366,
+         "eind": 12677
+      },
+      {
+         "hp": 1643354,
+         "eind": 12685
+      },
+      {
+         "hp": 1643346,
+         "eind": 12686
+      },
+      {
+         "hp": 1643294,
+         "eind": 12687
+      },
+      {
+         "hp": 1643257,
+         "eind": 12688
       }
    ],
    "186": [
@@ -1032090,6 +1034862,14 @@
       {
          "pl": "<10",
          "eind": 12625
+      },
+      {
+         "pl": 100,
+         "eind": 12675
+      },
+      {
+         "pl": "<10",
+         "eind": 12676
       }
    ],
    "206": [
@@ -1050429,6 +1053209,14 @@
       {
          "pl": "<10",
          "eind": 12652
+      },
+      {
+         "pl": 100,
+         "eind": 12675
+      },
+      {
+         "pl": "<10",
+         "eind": 12676
       }
    ],
    "252": [
@@ -1073777,6 +1076565,450 @@
             }
          },
          "eind": 12656
+      },
+      {
+         "pl": 2300,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 399999
+            }
+         },
+         "eind": 12659
+      },
+      {
+         "pl": 2600,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 399998
+            }
+         },
+         "eind": 12660
+      },
+      {
+         "pl": 3000,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 399994
+            }
+         },
+         "eind": 12661
+      },
+      {
+         "pl": 2500,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 399988
+            }
+         },
+         "eind": 12662
+      },
+      {
+         "pl": 1500,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12663
+      },
+      {
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 399997
+            }
+         },
+         "eind": 12665
+      },
+      {
+         "pl": 13400,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 398959
+            }
+         },
+         "eind": 12666
+      },
+      {
+         "pl": 24500,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 368901
+            }
+         },
+         "eind": 12667
+      },
+      {
+         "pl": 32200,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 319883
+            }
+         },
+         "eind": 12668
+      },
+      {
+         "pl": 25700,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 297510
+            }
+         },
+         "eind": 12671
+      },
+      {
+         "pl": 22900,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 218915
+            }
+         },
+         "eind": 12672
+      },
+      {
+         "pl": 23300,
+         "dss": "",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 155688
+            }
+         },
+         "eind": 12673
+      },
+      {
+         "pl": 18100,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 136063
+            }
+         },
+         "eind": 12674
+      },
+      {
+         "pl": 13600,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 114760
+            }
+         },
+         "eind": 12675
+      },
+      {
+         "pl": 3200,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 199399
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 102305
+            }
+         },
+         "eind": 12676
+      },
+      {
+         "pl": 3100,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 199900
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 102608
+            }
+         },
+         "eind": 12677
+      },
+      {
+         "t": 49,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 199900
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 102608
+            }
+         },
+         "eind": 12678
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 12683
+      },
+      {
+         "pl": 1800,
+         "r": 1.3888888,
+         "regions": {
+            "CONVENIENCE": {
+               "index": 0,
+               "name": "CONVENIENCE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FIREFLY MEADOWS": {
+               "index": 1,
+               "name": "FIREFLY MEADOWS",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12685
+      },
+      {
+         "pl": 1700,
+         "eind": 12686
+      },
+      {
+         "pl": 1200,
+         "eind": 12687
+      },
+      {
+         "pl": 1000,
+         "eind": 12688
       }
    ],
    "111": [
@@ -1078381,6 +1081613,41 @@
       {
          "r": 4.1666665,
          "eind": 11806
+      },
+      {
+         "t": 23,
+         "eind": 12684
+      },
+      {
+         "pl": 700,
+         "r": 0.0,
+         "eind": 12685
+      },
+      {
+         "pl": 900,
+         "eind": 12686
+      },
+      {
+         "pl": 2100,
+         "eind": 12687
+      },
+      {
+         "pl": 1900,
+         "eind": 12688
+      },
+      {
+         "adiv": "Cyborgs",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12689
+      },
+      {
+         "pl": 1800,
+         "eind": 12691
       }
    ],
    "74": [
@@ -1150393,6 +1153660,96 @@
          "hp": 838543,
          "pl": "<10",
          "eind": 12656
+      },
+      {
+         "hp": 837881,
+         "eind": 12659
+      },
+      {
+         "hp": 837537,
+         "eind": 12660
+      },
+      {
+         "hp": 837366,
+         "pl": 100,
+         "eind": 12661
+      },
+      {
+         "hp": 837206,
+         "eind": 12662
+      },
+      {
+         "hp": 836596,
+         "pl": "<10",
+         "eind": 12663
+      },
+      {
+         "hp": 836439,
+         "eind": 12664
+      },
+      {
+         "hp": 836415,
+         "eind": 12665
+      },
+      {
+         "hp": 836326,
+         "eind": 12666
+      },
+      {
+         "hp": 836123,
+         "eind": 12667
+      },
+      {
+         "hp": 835837,
+         "eind": 12668
+      },
+      {
+         "hp": 835689,
+         "eind": 12671
+      },
+      {
+         "hp": 835309,
+         "eind": 12672
+      },
+      {
+         "hp": 834962,
+         "eind": 12673
+      },
+      {
+         "hp": 834838,
+         "eind": 12674
+      },
+      {
+         "hp": 834676,
+         "eind": 12675
+      },
+      {
+         "hp": 833562,
+         "eind": 12676
+      },
+      {
+         "hp": 833410,
+         "eind": 12677
+      },
+      {
+         "hp": 833220,
+         "eind": 12685
+      },
+      {
+         "hp": 833208,
+         "eind": 12686
+      },
+      {
+         "hp": 833028,
+         "eind": 12687
+      },
+      {
+         "hp": 832948,
+         "eind": 12688
+      },
+      {
+         "hp": 832930,
+         "eind": 12691
       }
    ],
    "137": [
@@ -1160464,6 +1163821,26 @@
       {
          "pl": 300,
          "eind": 12654
+      },
+      {
+         "pl": 400,
+         "eind": 12660
+      },
+      {
+         "pl": 200,
+         "eind": 12662
+      },
+      {
+         "pl": 100,
+         "eind": 12663
+      },
+      {
+         "pl": 200,
+         "eind": 12675
+      },
+      {
+         "pl": "<10",
+         "eind": 12676
       }
    ],
    "139": [
@@ -1179216,6 +1182593,19 @@
       {
          "hp": 1766889,
          "eind": 12656
+      },
+      {
+         "hp": 1800000,
+         "pl": "<10",
+         "eind": 12659
+      },
+      {
+         "pl": 100,
+         "eind": 12660
+      },
+      {
+         "pl": "<10",
+         "eind": 12662
       }
    ],
    "177": [

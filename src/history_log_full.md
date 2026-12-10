@@ -19968,11 +19968,11 @@ Assault Division: MINDLESS MASSES (Enemies) U1V deploys to *Mog* (2026-12-05 07:
 DSS effect EAGLE STORM ends (2026-12-06 05:05  UTC)<br/>
 
 ### Day: #1033
-Heavy SEAF Presence U7E is no longer deployed on *Valmox* (2026-12-06 10:02  UTC)<br/>
-Heavy SEAF Presence U7D is no longer deployed on *Iro* (2026-12-06 10:02  UTC)<br/>
-Heavy SEAF Presence U7C is no longer deployed on *Grafmere* (2026-12-06 10:02  UTC)<br/>
-Heavy SEAF Presence U7B is no longer deployed on *Oasis* (2026-12-06 10:02  UTC)<br/>
-Heavy SEAF Presence U7A is no longer deployed on *Alaraph* (2026-12-06 10:02  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies)  U7E leaves *Valmox* (2026-12-06 10:02  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies)  U7D leaves *Iro* (2026-12-06 10:02  UTC)<br/>
+Assault Division: Heavy SEAF Presence  (Enemies) U7C leaves *Grafmere* (2026-12-06 10:02  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies)  U7B leaves *Oasis* (2026-12-06 10:02  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies)  U7A leaves *Alaraph* (2026-12-06 10:02  UTC)<br/>
 *Marfark* Region 1 DOGTOWN MegaCity is now present (2026-12-06 11:13  UTC)<br/>
 *Marfark*'s max health is changed to 2.6m (2026-12-06 11:13  UTC)<br/>
 Assault Division: CYBORGS (Enemies) U1E deploys to *Mekbuda* (2026-12-06 11:14  UTC)<br/>
@@ -20062,7 +20062,7 @@ Assault Division: BOTNET SQUADRON (Enemies) U7Q deploys to *Bekvam III* (2026-12
 Assault Division: BOTNET SQUADRON (Enemies) U7R deploys to *Marfark* (2026-12-08 10:03  UTC)<br/>
 Assault Division: BOTNET SQUADRON (Enemies) U7S deploys to *Vernen Wells* (2026-12-08 10:03  UTC)<br/>
 Dispatch: NEW MAJOR ORDER. Three worlds are under attack from Automaton fleets demonstrating new combat capabilities. Saving all three planets from this callous assault will be impossible. Helldivers: secure *Bekvam III*, *Marfark*, or *Vernen Wells*. Through your actions, you must choose which planet to attempt to save. The tragic, unlawful loss of the remaining two must be accepted. Choose judiciously. (2026-12-08 10:05  UTC)<br/>
-Major Order | [A3-12-2](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-2) RESOLUTE SHIELD-STEEL SIEGE is issued | Objective: Liberate (2026-12-08 10:05  UTC)<br/>
+Major Order | [A3-12-2](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-2) RESOLUTE SHIELD-STEEL SIEGE is issued | Objective: Defend (2026-12-08 10:05  UTC)<br/>
 *Martale* Region 0 SONGGUO CUN Settlement has fallen to Human (2026-12-08 10:12  UTC)<br/>
 Assault Division: CYBORGS (Enemies) U1D leaves *Martale* (2026-12-08 10:45  UTC)<br/>
 Assault Division: THE INCINERATION CORPS (Enemies) U1G leaves *Charon Prime* (2026-12-08 10:45  UTC)<br/>
@@ -20073,3 +20073,75 @@ Assault Division: THE INCINERATION CORPS (Enemies) U1G leaves *Charon Prime* (20
 DSS deploys to *Charon Prime* of the Andromeda sector (2026-12-08 11:01  UTC)<br/>
 DSS deploys to *Marfark* of the Andromeda sector (2026-12-08 15:02  UTC)<br/>
 *Vernen Wells* Region 2 ANNE'S VIGIL Town is besieged by Human (2026-12-08 15:48  UTC)<br/>
+*Nivel 43* is heavily enveloped by the Gloom (2026-12-08 15:57  UTC)<br/>
+*Bore Rock* is heavily enveloped by the Gloom (2026-12-08 15:57  UTC)<br/>
+*Brilliance* is heavily enveloped by the Gloom (2026-12-08 15:58  UTC)<br/>
+*Vernen Wells* Region 0 BLACKVEIN MINES Settlement is besieged by Human (2026-12-09 00:46  UTC)<br/>
+*Marfark* Region 0 TECHNOLOCKIA ALLATEED Settlement is besieged by Human (2026-12-09 02:22  UTC)<br/>
+*Marfark* Region 1 DOGTOWN MegaCity has fallen to Human (2026-12-09 03:46  UTC)<br/>
+
+### Day: #1036
+*Marfark* defense is won (2026-12-09 09:25  UTC)<br/>
+↳ *Marfark* Region 0 TECHNOLOCKIA ALLATEED Settlement has fallen to Human (2026-12-09 09:25  UTC)<br/>
+DSS deploys to *Bekvam III* of the Nanos sector (2026-12-09 09:25  UTC)<br/>
+*Vernen Wells* defense is failed (2026-12-09 10:03  UTC)<br/>
+↳ *Vernen Wells* liberation campaign starts (2026-12-09 10:03  UTC)<br/>
+↳ *Vernen Wells* Region 0 BLACKVEIN MINES Settlement siege has ended (2026-12-09 10:03  UTC)<br/>
+↳ *Vernen Wells* Region 2 ANNE'S VIGIL Town siege has ended (2026-12-09 10:03  UTC)<br/>
+ Decay: 1.5 on Marfark
+ (2026-12-09 10:03  UTC)<br/>
+ Decay: 1.0 on Vernen Wells
+ (2026-12-09 12:00  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1F leaves *Choohe* (2026-12-09 14:56  UTC)<br/>
+ Decay: 2.5 on Vernen Wells
+ (2026-12-09 14:56  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1D deploys to *Matar Bay* (2026-12-09 14:57  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1A deploys to *Matar Bay* (2026-12-09 14:57  UTC)<br/>
+*Matar Bay* of the Andromeda sector is attacked by Automatons (2026-12-09 14:58  UTC)<br/>
+*Matar Bay* Region 1 ISEGORIA Town is besieged by Human (2026-12-09 14:58  UTC)<br/>
+ Region Decay: 0.4 on Matar Bay's PARRHESIA region<br/> Region Decay: 0.2 on Matar Bay's ISEGORIA region
+ (2026-12-09 16:00  UTC)<br/>
+ Region Decay: 0.4 on Matar Bay's PARRHESIA region<br/> Region Decay: 0.2 on Matar Bay's ISEGORIA region
+ (2026-12-09 16:00  UTC)<br/>
+DSS deploys to *Matar Bay* of the Andromeda sector (2026-12-09 23:02  UTC)<br/>
+*Matar Bay* Region 0 PARRHESIA City is besieged by Human (2026-12-10 00:09  UTC)<br/>
+*Bekvam III* Region 0 CONVENIENCE Town is besieged by Human (2026-12-10 01:31  UTC)<br/>
+
+### Day: #1037
+*Charon Prime* liberation campaign ends (2026-12-10 10:01  UTC)<br/>
+*Bekvam III* defense is failed (2026-12-10 10:02  UTC)<br/>
+↳ *Bekvam III* liberation campaign starts (2026-12-10 10:02  UTC)<br/>
+↳ *Bekvam III* Region 0 CONVENIENCE Town siege has ended (2026-12-10 10:02  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U7R leaves *Marfark* (2026-12-10 10:02  UTC)<br/>
+Major Order | [A3-12-2](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-2) RESOLUTE SHIELD-STEEL SIEGE is won | Objective: ADDME (2026-12-10 10:04  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U7T deploys to *Tarsh* (2026-12-10 10:05  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U7U deploys to *Duma Tyr* (2026-12-10 10:05  UTC)<br/>
+Dispatch: MAJOR ORDER WON. Through resolute discipline, the Helldivers secured MARFARK, repelling the Automaton assault. However, this bittersweet victory has come at a heavy cost—both BEKVAM III and VERNEN WELLS have tragically fallen under socialist occupation. Automaton forces on these stolen worlds are already pushing toward central Federation sectors; Ministry of Defense analysts are working to determine the Automatons' ultimate intended target. (2026-12-10 10:07  UTC)<br/>
+*Tarsh* of the Marspira sector is attacked by Automatons (2026-12-10 10:08  UTC)<br/>
+*Tarsh* Region 1 FREEDOM'S TORCH Settlement is besieged by Human (2026-12-10 10:08  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1K leaves *Bekvam III* (2026-12-10 10:11  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1M leaves *Vernen Wells* (2026-12-10 10:11  UTC)<br/>
+*Duma Tyr* of the Nanos sector is attacked by Automatons (2026-12-10 10:12  UTC)<br/>
+Dispatch: NEW MAJOR ORDER. Automaton fleets are advancing toward *Emeria*, seeking to dismantle its Maximum Security City, New Aspiration. Helldivers are ordered to either hold DUMA TYR or TARSH to impede the Automatons' path to *Emeria* and secure the Eagle Napalm Airstrike Stratagem for 48 hours, or liberate VERNEN WELLS to save surviving citizens from being processed into Cyborg appendages, granting the Hot Dog Stratagem for 48 hours. (2026-12-10 10:54  UTC)<br/>
+Major Order | [A3-12-3](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-3) RESOLUTE SHIELD-ACQUISITION DENIAL is issued | Objective: ADDME (2026-12-10 10:54  UTC)<br/>
+ Decay: 0.0 on Tarsh, Duma Tyr<br/> Decay: 0.5 on Bekvam III
+ (2026-12-10 10:54  UTC)<br/>
+ Region Decay: 0.1 on Tarsh's FORTITUDE region<br/> Region Decay: 0.1 on Tarsh's FREEDOM'S TORCH region<br/> Region Decay: 0.1 on Tarsh's FEARLESS HOLLOW region
+ (2026-12-10 10:54  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U7S leaves *Vernen Wells* (2026-12-10 11:03  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U7Q leaves *Bekvam III* (2026-12-10 11:03  UTC)<br/>
+*Vernen Wells* Region 0 BLACKVEIN MINES Settlement is besieged by Human (2026-12-10 13:11  UTC)<br/>
+*Vernen Wells* Region 1 BENEVOLENCE Town has fallen to Human (2026-12-10 13:11  UTC)<br/>
+DSS deploys to *Vernen Wells* of the Hydra sector (2026-12-10 15:02  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U7V deploys to *Tarsh* (2026-12-10 15:04  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U7W deploys to *Duma Tyr* (2026-12-10 15:04  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1E leaves *Vernen Wells* (2026-12-10 15:14  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1E deploys to *Aesir Pass* (2026-12-10 15:15  UTC)<br/>
+ Decay: 0.0 on Aesir Pass
+ (2026-12-10 15:15  UTC)<br/>
+*Aesir Pass* of the Hydra sector is attacked by Automatons (2026-12-10 15:16  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1J leaves *Menkent* (2026-12-10 15:19  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1G deploys to *Vernen Wells* (2026-12-10 15:20  UTC)<br/>
+*Vernen Wells* Region 0 BLACKVEIN MINES Settlement has fallen to Human (2026-12-10 17:30  UTC)<br/>
+Dispatch: STRATEGIC ADVISORY. All Helldivers should factor the following advisory into their strategic decision-making: Enemy forces stage their attacks on our planets from an originating planet. Liberating the originating planet will end the enemy attack immediately. In the current operational context, liberating VERNEN WELLS would end the current Automaton attacks upon both AESIR PASS and TARSH. (2026-12-10 17:52  UTC)<br/>
+*Tarsh* Region 0 FORTITUDE Settlement is besieged by Human (2026-12-10 19:43  UTC)<br/>
