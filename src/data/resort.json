@@ -85849,6 +85849,82 @@
       {
          "pl": 2700,
          "eind": 12921
+      },
+      {
+         "pl": 2100,
+         "eind": 12923
+      },
+      {
+         "pl": 2200,
+         "eind": 12924
+      },
+      {
+         "pl": 2300,
+         "eind": 12925
+      },
+      {
+         "pl": 2100,
+         "eind": 12927
+      },
+      {
+         "pl": 2200,
+         "eind": 12929
+      },
+      {
+         "pl": 1900,
+         "eind": 12930
+      },
+      {
+         "pl": 2500,
+         "eind": 12931
+      },
+      {
+         "pl": 2000,
+         "eind": 12932
+      },
+      {
+         "pl": 2500,
+         "eind": 12934
+      },
+      {
+         "pl": 4700,
+         "eind": 12935
+      },
+      {
+         "pl": 4500,
+         "eind": 12936
+      },
+      {
+         "pl": 4400,
+         "eind": 12937
+      },
+      {
+         "pl": 4200,
+         "eind": 12943
+      },
+      {
+         "pl": 4000,
+         "eind": 12946
+      },
+      {
+         "pl": 4300,
+         "eind": 12947
+      },
+      {
+         "pl": 5500,
+         "eind": 12948
+      },
+      {
+         "pl": 5400,
+         "eind": 12949
+      },
+      {
+         "pl": 5200,
+         "eind": 12950
+      },
+      {
+         "pl": 4900,
+         "eind": 12951
       }
    ],
    "271": [
@@ -116485,6 +116561,42 @@
       {
          "pl": 300,
          "eind": 12922
+      },
+      {
+         "pl": 200,
+         "eind": 12923
+      },
+      {
+         "pl": 300,
+         "eind": 12931
+      },
+      {
+         "pl": 200,
+         "eind": 12932
+      },
+      {
+         "pl": 400,
+         "eind": 12935
+      },
+      {
+         "pl": 500,
+         "eind": 12937
+      },
+      {
+         "pl": 400,
+         "eind": 12946
+      },
+      {
+         "pl": 500,
+         "eind": 12948
+      },
+      {
+         "pl": 400,
+         "eind": 12949
+      },
+      {
+         "pl": 300,
+         "eind": 12951
       }
    ],
    "212": [
@@ -143250,6 +143362,33 @@
       {
          "pl": 100,
          "eind": 12921
+      },
+      {
+         "adiv": "SEAFPresence",
+         "desc": [
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 12926
+      },
+      {
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12937
+      },
+      {
+         "pl": 100,
+         "eind": 12947
+      },
+      {
+         "pl": "<10",
+         "eind": 12948
       }
    ],
    "67": [
@@ -161123,6 +161262,42 @@
          "pl": 5100,
          "t": 16,
          "eind": 12922
+      },
+      {
+         "hp": 1300000,
+         "pl": 300,
+         "r": 4.1666665,
+         "eind": 12923
+      },
+      {
+         "pl": 200,
+         "adiv": "",
+         "desc": [],
+         "eind": 12925
+      },
+      {
+         "pl": 300,
+         "eind": 12927
+      },
+      {
+         "pl": 200,
+         "eind": 12930
+      },
+      {
+         "pl": 100,
+         "eind": 12932
+      },
+      {
+         "pl": "<10",
+         "eind": 12937
+      },
+      {
+         "pl": 100,
+         "eind": 12943
+      },
+      {
+         "pl": "<10",
+         "eind": 12947
       }
    ],
    "50": [
@@ -161616,6 +161791,11 @@
             }
          ],
          "eind": 12870
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12944
       }
    ],
    "100": [
@@ -175636,6 +175816,118 @@
       {
          "pl": 500,
          "eind": 12921
+      },
+      {
+         "pl": 400,
+         "eind": 12923
+      },
+      {
+         "regions": {
+            "NYA SKELLEFTEA": {
+               "index": 0,
+               "name": "NYA SKELLEFTEA",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "\u00d6DESH\u00d6GRE": {
+               "index": 1,
+               "name": "\u00d6DESH\u00d6GRE",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GOTHENBURG III": {
+               "index": 2,
+               "name": "GOTHENBURG III",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 399999
+            }
+         },
+         "eind": 12925
+      },
+      {
+         "regions": {
+            "NYA SKELLEFTEA": {
+               "index": 0,
+               "name": "NYA SKELLEFTEA",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "\u00d6DESH\u00d6GRE": {
+               "index": 1,
+               "name": "\u00d6DESH\u00d6GRE",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GOTHENBURG III": {
+               "index": 2,
+               "name": "GOTHENBURG III",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12927
+      },
+      {
+         "pl": 300,
+         "eind": 12930
+      },
+      {
+         "pl": 500,
+         "eind": 12931
+      },
+      {
+         "pl": 400,
+         "eind": 12932
+      },
+      {
+         "t": 32,
+         "regions": {
+            "NYA SKELLEFTEA": {
+               "index": 0,
+               "name": "NYA SKELLEFTEA",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "\u00d6DESH\u00d6GRE": {
+               "index": 1,
+               "name": "\u00d6DESH\u00d6GRE",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GOTHENBURG III": {
+               "index": 2,
+               "name": "GOTHENBURG III",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12933
+      },
+      {
+         "pl": 100,
+         "eind": 12934
+      },
+      {
+         "pl": "<10",
+         "eind": 12935
       }
    ],
    "213": [
@@ -177014,6 +177306,68 @@
       {
          "pl": 800,
          "eind": 12921
+      },
+      {
+         "pl": 600,
+         "eind": 12923
+      },
+      {
+         "pl": 500,
+         "eind": 12927
+      },
+      {
+         "pl": 600,
+         "eind": 12929
+      },
+      {
+         "pl": 700,
+         "eind": 12931
+      },
+      {
+         "pl": 600,
+         "eind": 12932
+      },
+      {
+         "pl": 800,
+         "eind": 12934
+      },
+      {
+         "pl": 1400,
+         "eind": 12935
+      },
+      {
+         "pl": 1200,
+         "eind": 12936
+      },
+      {
+         "pl": 1100,
+         "eind": 12937
+      },
+      {
+         "pl": 1000,
+         "eind": 12943
+      },
+      {
+         "adiv": "CAUSTIC STRAIN",
+         "desc": [
+            {
+               "name": "NOXIOUS STRAIN (Enemies)",
+               "desc": "A strain of Terminids with toxin-secreting glands is lurking on this planet. Prepare to face enemies that strike with incapacitating venom."
+            },
+            {
+               "name": "CAUSTIC STRAIN",
+               "desc": "A strain of Terminids with highly alkaline bile sacs have infested this planet. Prepare to face enemies that discharge corrosive fluids and burst violently upon death."
+            }
+         ],
+         "eind": 12945
+      },
+      {
+         "pl": 1200,
+         "eind": 12948
+      },
+      {
+         "pl": 1100,
+         "eind": 12951
       }
    ],
    "215": [
@@ -192685,6 +193039,236 @@
       {
          "pl": 200,
          "eind": 12921
+      },
+      {
+         "pl": 100,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99999
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12923
+      },
+      {
+         "pl": 200,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12924
+      },
+      {
+         "pl": 100,
+         "eind": 12925
+      },
+      {
+         "pl": 200,
+         "eind": 12929
+      },
+      {
+         "pl": 100,
+         "eind": 12930
+      },
+      {
+         "pl": 200,
+         "eind": 12931
+      },
+      {
+         "pl": 100,
+         "eind": 12932
+      },
+      {
+         "pl": 400,
+         "eind": 12934
+      },
+      {
+         "pl": 700,
+         "eind": 12935
+      },
+      {
+         "pl": 600,
+         "eind": 12936
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99999
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12937
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12943
+      },
+      {
+         "pl": 500,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99985
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12946
+      },
+      {
+         "pl": 600,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12947
+      },
+      {
+         "pl": 800,
+         "eind": 12948
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99998
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12949
+      },
+      {
+         "pl": 500,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99983
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12950
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12951
       }
    ],
    "267": [
@@ -277818,6 +278402,34 @@
       {
          "pl": 200,
          "eind": 12921
+      },
+      {
+         "pl": 100,
+         "eind": 12930
+      },
+      {
+         "pl": 200,
+         "eind": 12931
+      },
+      {
+         "pl": 100,
+         "eind": 12932
+      },
+      {
+         "pl": 200,
+         "eind": 12934
+      },
+      {
+         "pl": 300,
+         "eind": 12935
+      },
+      {
+         "pl": 400,
+         "eind": 12948
+      },
+      {
+         "pl": 300,
+         "eind": 12949
       }
    ],
    "78": [
@@ -338390,6 +339002,50 @@
       {
          "pl": 500,
          "eind": 12921
+      },
+      {
+         "pl": 400,
+         "eind": 12923
+      },
+      {
+         "pl": 500,
+         "eind": 12924
+      },
+      {
+         "pl": 400,
+         "eind": 12925
+      },
+      {
+         "pl": 500,
+         "eind": 12929
+      },
+      {
+         "pl": 400,
+         "eind": 12930
+      },
+      {
+         "pl": 200,
+         "eind": 12931
+      },
+      {
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12937
+      },
+      {
+         "pl": 100,
+         "eind": 12943
+      },
+      {
+         "pl": "<10",
+         "eind": 12948
       }
    ],
    "155": [
@@ -342384,6 +343040,30 @@
       {
          "pl": 100,
          "eind": 12921
+      },
+      {
+         "pl": 200,
+         "eind": 12929
+      },
+      {
+         "pl": 100,
+         "eind": 12932
+      },
+      {
+         "pl": "<10",
+         "eind": 12934
+      },
+      {
+         "pl": 200,
+         "eind": 12935
+      },
+      {
+         "pl": 100,
+         "eind": 12936
+      },
+      {
+         "pl": "<10",
+         "eind": 12949
       }
    ],
    "112": [
@@ -374780,6 +375460,187 @@
             }
          },
          "eind": 12922
+      },
+      {
+         "pl": 25900,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 106025
+            }
+         },
+         "eind": 12923
+      },
+      {
+         "pl": 28800,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 197501
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 61568
+            }
+         },
+         "eind": 12924
+      },
+      {
+         "pl": 29500,
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 188743
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 12560
+            }
+         },
+         "eind": 12925
+      },
+      {
+         "pl": 27900,
+         "t": 16,
+         "dss": "",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "regions": {
+            "BLACKVEIN MINES": {
+               "index": 0,
+               "name": "BLACKVEIN MINES",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "BENEVOLENCE": {
+               "index": 1,
+               "name": "BENEVOLENCE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 186763
+            },
+            "ANNE'S VIGIL": {
+               "index": 2,
+               "name": "ANNE'S VIGIL",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 1343
+            }
+         },
+         "eind": 12927
+      },
+      {
+         "pl": 12900,
+         "r": 8.333333,
+         "eind": 12929
+      },
+      {
+         "pl": 1800,
+         "eind": 12930
+      },
+      {
+         "pl": 700,
+         "eind": 12931
+      },
+      {
+         "pl": 400,
+         "eind": 12932
+      },
+      {
+         "pl": 300,
+         "eind": 12934
+      },
+      {
+         "pl": 400,
+         "eind": 12935
+      },
+      {
+         "pl": 300,
+         "eind": 12936
+      },
+      {
+         "pl": 100,
+         "eind": 12937
+      },
+      {
+         "pl": 200,
+         "eind": 12947
+      },
+      {
+         "pl": 100,
+         "eind": 12948
+      },
+      {
+         "pl": "<10",
+         "eind": 12950
+      },
+      {
+         "pl": 100,
+         "eind": 12951
       }
    ],
    "113": [
@@ -390848,6 +391709,80 @@
       {
          "pl": 500,
          "eind": 12922
+      },
+      {
+         "pl": 700,
+         "eind": 12923
+      },
+      {
+         "pl": 900,
+         "eind": 12924
+      },
+      {
+         "pl": 1100,
+         "eind": 12925
+      },
+      {
+         "pl": 1200,
+         "eind": 12927
+      },
+      {
+         "pl": 2800,
+         "eind": 12929
+      },
+      {
+         "pl": 2300,
+         "eind": 12930
+      },
+      {
+         "pl": 1300,
+         "eind": 12931
+      },
+      {
+         "pl": 700,
+         "eind": 12932
+      },
+      {
+         "pl": 1200,
+         "eind": 12935
+      },
+      {
+         "pl": 1100,
+         "eind": 12936
+      },
+      {
+         "adiv": "SEAFPresence",
+         "desc": [
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 12938
+      },
+      {
+         "adiv": "",
+         "eind": 12941
+      },
+      {
+         "pl": 1000,
+         "eind": 12946
+      },
+      {
+         "pl": 1200,
+         "eind": 12947
+      },
+      {
+         "pl": 1000,
+         "eind": 12948
+      },
+      {
+         "pl": 900,
+         "eind": 12949
+      },
+      {
+         "pl": 600,
+         "eind": 12950
       }
    ],
    "203": [
@@ -404059,6 +404994,50 @@
       {
          "pl": 300,
          "eind": 12921
+      },
+      {
+         "pl": 400,
+         "eind": 12923
+      },
+      {
+         "pl": 500,
+         "eind": 12925
+      },
+      {
+         "pl": 1200,
+         "eind": 12929
+      },
+      {
+         "pl": 1100,
+         "eind": 12930
+      },
+      {
+         "pl": 600,
+         "eind": 12931
+      },
+      {
+         "pl": 300,
+         "eind": 12932
+      },
+      {
+         "pl": 500,
+         "eind": 12935
+      },
+      {
+         "pl": 600,
+         "eind": 12937
+      },
+      {
+         "pl": 400,
+         "eind": 12946
+      },
+      {
+         "pl": 300,
+         "eind": 12947
+      },
+      {
+         "pl": 200,
+         "eind": 12950
       }
    ],
    "114": [
@@ -424118,6 +425097,30 @@
       {
          "pl": "<10",
          "eind": 12885
+      },
+      {
+         "pl": 100,
+         "eind": 12929
+      },
+      {
+         "pl": 200,
+         "eind": 12930
+      },
+      {
+         "pl": 100,
+         "eind": 12932
+      },
+      {
+         "pl": 200,
+         "eind": 12935
+      },
+      {
+         "pl": 100,
+         "eind": 12937
+      },
+      {
+         "pl": "<10",
+         "eind": 12951
       }
    ],
    "202": [
@@ -430331,6 +431334,38 @@
       {
          "pl": "<10",
          "eind": 12652
+      },
+      {
+         "pl": 100,
+         "eind": 12925
+      },
+      {
+         "pl": "<10",
+         "eind": 12927
+      },
+      {
+         "pl": 100,
+         "eind": 12929
+      },
+      {
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12937
+      },
+      {
+         "pl": 100,
+         "eind": 12943
+      },
+      {
+         "pl": "<10",
+         "eind": 12947
       }
    ],
    "248": [
@@ -460757,6 +461792,42 @@
       {
          "pl": 300,
          "eind": 12921
+      },
+      {
+         "pl": 500,
+         "eind": 12923
+      },
+      {
+         "pl": 700,
+         "eind": 12929
+      },
+      {
+         "pl": 600,
+         "eind": 12930
+      },
+      {
+         "pl": 300,
+         "eind": 12932
+      },
+      {
+         "pl": 600,
+         "eind": 12935
+      },
+      {
+         "pl": 500,
+         "eind": 12937
+      },
+      {
+         "pl": 400,
+         "eind": 12946
+      },
+      {
+         "pl": 300,
+         "eind": 12948
+      },
+      {
+         "pl": 200,
+         "eind": 12950
       }
    ],
    "160": [
@@ -566955,6 +568026,447 @@
       {
          "pl": 8400,
          "eind": 12922
+      },
+      {
+         "pl": 6100,
+         "eind": 12923
+      },
+      {
+         "pl": 6000,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12924
+      },
+      {
+         "pl": 6300,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 399732
+            }
+         },
+         "eind": 12925
+      },
+      {
+         "pl": 6100,
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "DRAGONROACHES",
+               "desc": "Terminid Dragonroaches menace the skies of this planet."
+            },
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 399441
+            }
+         },
+         "eind": 12927
+      },
+      {
+         "pl": 10100,
+         "dss": "",
+         "desc": [
+            {
+               "name": "DRAGONROACHES",
+               "desc": "Terminid Dragonroaches menace the skies of this planet."
+            }
+         ],
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 399013
+            }
+         },
+         "eind": 12929
+      },
+      {
+         "pl": 9200,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 394583
+            }
+         },
+         "eind": 12930
+      },
+      {
+         "pl": 9900,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 384877
+            }
+         },
+         "eind": 12931
+      },
+      {
+         "pl": 9300,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 373838
+            }
+         },
+         "eind": 12932
+      },
+      {
+         "t": 33,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 373838
+            }
+         },
+         "eind": 12933
+      },
+      {
+         "pl": 6600,
+         "r": 2.7777777,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99669
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12934
+      },
+      {
+         "pl": 5000,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 81643
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12935
+      },
+      {
+         "pl": 3700,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 78895
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12936
+      },
+      {
+         "pl": 2700,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 74729
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12937
+      },
+      {
+         "pl": 2600,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 74617
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12943
+      },
+      {
+         "pl": 2400,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 73815
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12946
+      },
+      {
+         "pl": 2500,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 73035
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12947
+      },
+      {
+         "pl": 3000,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 69911
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12948
+      },
+      {
+         "pl": 2700,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 68991
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12949
+      },
+      {
+         "pl": 2400,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 67510
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12950
+      },
+      {
+         "pl": 2100,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 67100
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12951
       }
    ],
    "214": [
@@ -620260,6 +621772,47 @@
       {
          "pl": 3000,
          "eind": 12921
+      },
+      {
+         "pl": 2100,
+         "eind": 12923
+      },
+      {
+         "pl": 2300,
+         "eind": 12924
+      },
+      {
+         "pl": 2200,
+         "eind": 12927
+      },
+      {
+         "pl": 2300,
+         "eind": 12929
+      },
+      {
+         "pl": 2100,
+         "eind": 12930
+      },
+      {
+         "pl": 2700,
+         "eind": 12931
+      },
+      {
+         "pl": 2500,
+         "t": 32,
+         "eind": 12932
+      },
+      {
+         "pl": 1000,
+         "eind": 12934
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12950
       }
    ],
    "152": [
@@ -632907,6 +634460,70 @@
       {
          "pl": 200,
          "eind": 12921
+      },
+      {
+         "pl": 300,
+         "eind": 12923
+      },
+      {
+         "pl": 500,
+         "eind": 12924
+      },
+      {
+         "pl": 400,
+         "eind": 12925
+      },
+      {
+         "pl": 500,
+         "eind": 12927
+      },
+      {
+         "pl": 900,
+         "eind": 12929
+      },
+      {
+         "pl": 1100,
+         "eind": 12930
+      },
+      {
+         "pl": 1300,
+         "eind": 12931
+      },
+      {
+         "pl": 600,
+         "eind": 12932
+      },
+      {
+         "pl": 500,
+         "eind": 12934
+      },
+      {
+         "pl": 800,
+         "eind": 12935
+      },
+      {
+         "desc": [],
+         "eind": 12939
+      },
+      {
+         "r": 4.1666665,
+         "eind": 12943
+      },
+      {
+         "pl": 400,
+         "eind": 12946
+      },
+      {
+         "pl": 300,
+         "eind": 12947
+      },
+      {
+         "pl": 200,
+         "eind": 12949
+      },
+      {
+         "pl": 100,
+         "eind": 12950
       }
    ],
    "157": [
@@ -741392,6 +743009,62 @@
       {
          "pl": 500,
          "eind": 12921
+      },
+      {
+         "pl": 800,
+         "eind": 12923
+      },
+      {
+         "pl": 1000,
+         "eind": 12924
+      },
+      {
+         "pl": 1200,
+         "eind": 12925
+      },
+      {
+         "pl": 1800,
+         "eind": 12929
+      },
+      {
+         "pl": 1600,
+         "eind": 12930
+      },
+      {
+         "pl": 1900,
+         "eind": 12931
+      },
+      {
+         "pl": 1000,
+         "eind": 12932
+      },
+      {
+         "pl": 800,
+         "eind": 12934
+      },
+      {
+         "pl": 1600,
+         "eind": 12935
+      },
+      {
+         "pl": 1700,
+         "eind": 12936
+      },
+      {
+         "pl": 1100,
+         "eind": 12946
+      },
+      {
+         "pl": 1000,
+         "eind": 12948
+      },
+      {
+         "pl": 800,
+         "eind": 12949
+      },
+      {
+         "pl": 500,
+         "eind": 12950
       }
    ],
    "240": [
@@ -751752,6 +753425,39 @@
       {
          "pl": 300,
          "eind": 12922
+      },
+      {
+         "pl": 400,
+         "eind": 12923
+      },
+      {
+         "pl": 200,
+         "eind": 12932
+      },
+      {
+         "pl": 500,
+         "eind": 12935
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12942
+      },
+      {
+         "pl": 600,
+         "eind": 12947
+      },
+      {
+         "pl": 500,
+         "eind": 12948
+      },
+      {
+         "pl": 400,
+         "eind": 12949
+      },
+      {
+         "pl": 300,
+         "eind": 12950
       }
    ],
    "243": [
@@ -765663,6 +767369,52 @@
          "adiv": "",
          "desc": [],
          "eind": 12223
+      },
+      {
+         "r": 0.0,
+         "t": 23,
+         "adiv": "FireBots",
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12943
+      },
+      {
+         "pl": 1600,
+         "eind": 12946
+      },
+      {
+         "pl": 2000,
+         "eind": 12947
+      },
+      {
+         "pl": 2100,
+         "eind": 12948
+      },
+      {
+         "pl": 1900,
+         "eind": 12949
+      },
+      {
+         "pl": 1300,
+         "eind": 12950
+      },
+      {
+         "pl": 1100,
+         "eind": 12951
       }
    ],
    "262": [
@@ -768311,6 +770063,22 @@
       {
          "pl": "<10",
          "eind": 12903
+      },
+      {
+         "pl": 100,
+         "eind": 12925
+      },
+      {
+         "pl": "<10",
+         "eind": 12934
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12950
       }
    ],
    "266": [
@@ -771111,6 +772879,71 @@
       {
          "pl": 300,
          "eind": 12921
+      },
+      {
+         "pl": 500,
+         "eind": 12924
+      },
+      {
+         "pl": 600,
+         "eind": 12925
+      },
+      {
+         "pl": 5400,
+         "eind": 12929
+      },
+      {
+         "pl": 8900,
+         "eind": 12930
+      },
+      {
+         "pl": 8500,
+         "eind": 12931
+      },
+      {
+         "pl": 5000,
+         "eind": 12932
+      },
+      {
+         "pl": 4500,
+         "eind": 12934
+      },
+      {
+         "pl": 7100,
+         "eind": 12935
+      },
+      {
+         "pl": 6500,
+         "eind": 12936
+      },
+      {
+         "pl": 6300,
+         "eind": 12937
+      },
+      {
+         "pl": 5900,
+         "eind": 12943
+      },
+      {
+         "pl": 3500,
+         "eind": 12946
+      },
+      {
+         "pl": 3600,
+         "eind": 12948
+      },
+      {
+         "pl": 3000,
+         "eind": 12949
+      },
+      {
+         "pl": 2400,
+         "eind": 12950
+      },
+      {
+         "pl": 2100,
+         "t": 49,
+         "eind": 12951
       }
    ],
    "166": [
@@ -785769,6 +787602,62 @@
       {
          "pl": 1100,
          "eind": 12921
+      },
+      {
+         "pl": 800,
+         "eind": 12923
+      },
+      {
+         "pl": 900,
+         "eind": 12925
+      },
+      {
+         "pl": 800,
+         "eind": 12930
+      },
+      {
+         "pl": 1000,
+         "eind": 12931
+      },
+      {
+         "pl": 900,
+         "eind": 12932
+      },
+      {
+         "pl": 1000,
+         "eind": 12934
+      },
+      {
+         "pl": 1400,
+         "eind": 12935
+      },
+      {
+         "pl": 1200,
+         "eind": 12936
+      },
+      {
+         "pl": 1100,
+         "eind": 12943
+      },
+      {
+         "pl": 1000,
+         "eind": 12946
+      },
+      {
+         "pl": 1200,
+         "eind": 12948
+      },
+      {
+         "pl": 1100,
+         "eind": 12949
+      },
+      {
+         "pl": 1000,
+         "eind": 12950
+      },
+      {
+         "pl": 900,
+         "eind": 12951
       }
    ],
    "201": [
@@ -804286,6 +806175,519 @@
       {
          "pl": 300,
          "eind": 12921
+      },
+      {
+         "pl": 400,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 99999
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12923
+      },
+      {
+         "pl": 500,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12924
+      },
+      {
+         "pl": 600,
+         "eind": 12925
+      },
+      {
+         "pl": 700,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 99997
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12927
+      },
+      {
+         "pl": 1900,
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 99929
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12929
+      },
+      {
+         "hp": 1499999,
+         "pl": 9300,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 94925
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12930
+      },
+      {
+         "hp": 1485428,
+         "pl": 24100,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 3679
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12931
+      },
+      {
+         "hp": 1253752,
+         "pl": 15000,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12932
+      },
+      {
+         "hp": 1237917,
+         "pl": 13900,
+         "eind": 12934
+      },
+      {
+         "hp": 1023041,
+         "pl": 24900,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12935
+      },
+      {
+         "hp": 982885,
+         "pl": 25200,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 183239
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12936
+      },
+      {
+         "hp": 914050,
+         "pl": 25600,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 46479
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12937
+      },
+      {
+         "hp": 911263,
+         "pl": 24200,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 39352
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12943
+      },
+      {
+         "hp": 898809,
+         "pl": 21800,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 4464
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12946
+      },
+      {
+         "hp": 579814,
+         "pl": 22500,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12947
+      },
+      {
+         "hp": 454896,
+         "pl": 22600,
+         "eind": 12948
+      },
+      {
+         "hp": 426613,
+         "pl": 19700,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12949
+      },
+      {
+         "hp": 391354,
+         "pl": 16300,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 182892
+            }
+         },
+         "eind": 12950
+      },
+      {
+         "hp": 386563,
+         "pl": 14600,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 174644
+            }
+         },
+         "eind": 12951
       }
    ],
    "247": [
@@ -895593,6 +897995,22 @@
       {
          "pl": 100,
          "eind": 12921
+      },
+      {
+         "pl": "<10",
+         "eind": 12923
+      },
+      {
+         "pl": 100,
+         "eind": 12924
+      },
+      {
+         "pl": "<10",
+         "eind": 12949
+      },
+      {
+         "pl": 100,
+         "eind": 12951
       }
    ],
    "91": [
@@ -904967,6 +907385,26 @@
       {
          "pl": 200,
          "eind": 12921
+      },
+      {
+         "pl": 100,
+         "eind": 12923
+      },
+      {
+         "pl": 200,
+         "eind": 12924
+      },
+      {
+         "pl": 100,
+         "eind": 12934
+      },
+      {
+         "pl": 200,
+         "eind": 12936
+      },
+      {
+         "pl": 100,
+         "eind": 12949
       }
    ],
    "94": [
@@ -909091,6 +911529,38 @@
       {
          "pl": "<10",
          "eind": 12869
+      },
+      {
+         "pl": 100,
+         "eind": 12925
+      },
+      {
+         "pl": "<10",
+         "eind": 12927
+      },
+      {
+         "pl": 100,
+         "eind": 12929
+      },
+      {
+         "pl": "<10",
+         "eind": 12930
+      },
+      {
+         "pl": 100,
+         "eind": 12946
+      },
+      {
+         "pl": "<10",
+         "eind": 12947
+      },
+      {
+         "pl": 100,
+         "eind": 12948
+      },
+      {
+         "pl": "<10",
+         "eind": 12949
       }
    ],
    "95": [
@@ -961406,6 +963876,96 @@
       {
          "hp": 577093,
          "eind": 12922
+      },
+      {
+         "hp": 575541,
+         "pl": 400,
+         "eind": 12923
+      },
+      {
+         "hp": 573961,
+         "eind": 12924
+      },
+      {
+         "hp": 572241,
+         "eind": 12925
+      },
+      {
+         "hp": 571848,
+         "eind": 12927
+      },
+      {
+         "hp": 571397,
+         "pl": 500,
+         "eind": 12929
+      },
+      {
+         "hp": 570445,
+         "pl": 400,
+         "eind": 12930
+      },
+      {
+         "hp": 567692,
+         "pl": 500,
+         "eind": 12931
+      },
+      {
+         "hp": 565472,
+         "pl": 300,
+         "eind": 12932
+      },
+      {
+         "hp": 565120,
+         "pl": 200,
+         "eind": 12934
+      },
+      {
+         "hp": 562325,
+         "pl": 300,
+         "eind": 12935
+      },
+      {
+         "hp": 561622,
+         "pl": 400,
+         "eind": 12936
+      },
+      {
+         "hp": 558548,
+         "pl": 500,
+         "eind": 12937
+      },
+      {
+         "hp": 558427,
+         "pl": 400,
+         "eind": 12943
+      },
+      {
+         "hp": 557832,
+         "pl": 300,
+         "eind": 12946
+      },
+      {
+         "hp": 557184,
+         "eind": 12947
+      },
+      {
+         "hp": 555369,
+         "pl": 400,
+         "eind": 12948
+      },
+      {
+         "hp": 554983,
+         "pl": 300,
+         "eind": 12949
+      },
+      {
+         "hp": 554158,
+         "eind": 12950
+      },
+      {
+         "hp": 553922,
+         "pl": 200,
+         "eind": 12951
       }
    ],
    "141": [
@@ -967846,6 +970406,82 @@
       {
          "hp": 1638441,
          "eind": 12922
+      },
+      {
+         "hp": 1638355,
+         "eind": 12923
+      },
+      {
+         "hp": 1638219,
+         "eind": 12924
+      },
+      {
+         "hp": 1638087,
+         "eind": 12925
+      },
+      {
+         "hp": 1638053,
+         "eind": 12927
+      },
+      {
+         "hp": 1638029,
+         "eind": 12929
+      },
+      {
+         "hp": 1637952,
+         "eind": 12930
+      },
+      {
+         "hp": 1637725,
+         "eind": 12931
+      },
+      {
+         "hp": 1637563,
+         "eind": 12932
+      },
+      {
+         "hp": 1637538,
+         "eind": 12934
+      },
+      {
+         "hp": 1637303,
+         "eind": 12935
+      },
+      {
+         "hp": 1637233,
+         "eind": 12936
+      },
+      {
+         "hp": 1636924,
+         "eind": 12937
+      },
+      {
+         "hp": 1636893,
+         "eind": 12943
+      },
+      {
+         "hp": 1636825,
+         "eind": 12946
+      },
+      {
+         "hp": 1636762,
+         "eind": 12947
+      },
+      {
+         "hp": 1636621,
+         "eind": 12948
+      },
+      {
+         "hp": 1636566,
+         "eind": 12949
+      },
+      {
+         "hp": 1636491,
+         "eind": 12950
+      },
+      {
+         "hp": 1636474,
+         "eind": 12951
       }
    ],
    "186": [
@@ -970627,6 +973263,18 @@
       {
          "pl": 200,
          "eind": 12921
+      },
+      {
+         "pl": 100,
+         "eind": 12923
+      },
+      {
+         "pl": 200,
+         "eind": 12934
+      },
+      {
+         "pl": 100,
+         "eind": 12936
       }
    ],
    "184": [
@@ -997057,6 +999705,22 @@
       {
          "pl": "<10",
          "eind": 12903
+      },
+      {
+         "pl": 100,
+         "eind": 12931
+      },
+      {
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "pl": 100,
+         "eind": 12948
+      },
+      {
+         "pl": "<10",
+         "eind": 12949
       }
    ],
    "144": [
@@ -1002453,6 +1005117,10 @@
       {
          "pl": 100,
          "eind": 12920
+      },
+      {
+         "pl": "<10",
+         "eind": 12950
       }
    ],
    "42": [
@@ -1003511,6 +1006179,14 @@
       {
          "pl": "<10",
          "eind": 12903
+      },
+      {
+         "pl": 100,
+         "eind": 12925
+      },
+      {
+         "pl": "<10",
+         "eind": 12931
       }
    ],
    "11": [
@@ -1034988,6 +1037664,46 @@
       {
          "pl": "<10",
          "eind": 12902
+      },
+      {
+         "pl": 100,
+         "eind": 12923
+      },
+      {
+         "pl": "<10",
+         "eind": 12930
+      },
+      {
+         "pl": 100,
+         "eind": 12931
+      },
+      {
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12936
+      },
+      {
+         "pl": 100,
+         "eind": 12937
+      },
+      {
+         "pl": "<10",
+         "eind": 12946
+      },
+      {
+         "pl": 100,
+         "eind": 12947
+      },
+      {
+         "pl": "<10",
+         "eind": 12949
       }
    ],
    "61": [
@@ -1040498,6 +1043214,26 @@
       {
          "pl": 100,
          "eind": 12921
+      },
+      {
+         "pl": 200,
+         "eind": 12929
+      },
+      {
+         "pl": 100,
+         "eind": 12931
+      },
+      {
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12936
       }
    ],
    "106": [
@@ -1047900,6 +1050636,30 @@
       {
          "pl": "<10",
          "eind": 12903
+      },
+      {
+         "pl": 100,
+         "eind": 12923
+      },
+      {
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12947
+      },
+      {
+         "pl": 100,
+         "eind": 12948
+      },
+      {
+         "pl": "<10",
+         "eind": 12949
       }
    ],
    "206": [
@@ -1066433,6 +1069193,30 @@
       {
          "pl": 100,
          "eind": 12921
+      },
+      {
+         "pl": 200,
+         "eind": 12929
+      },
+      {
+         "pl": 100,
+         "eind": 12932
+      },
+      {
+         "pl": "<10",
+         "eind": 12934
+      },
+      {
+         "pl": 200,
+         "eind": 12935
+      },
+      {
+         "pl": 100,
+         "eind": 12936
+      },
+      {
+         "pl": "<10",
+         "eind": 12950
       }
    ],
    "252": [
@@ -1081961,6 +1084745,69 @@
          "adiv": "",
          "desc": [],
          "eind": 12808
+      },
+      {
+         "t": 23,
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 12940
+      },
+      {
+         "adiv": "JetBrigade",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12941
+      },
+      {
+         "pl": 300,
+         "r": 0.0,
+         "eind": 12943
+      },
+      {
+         "pl": 4900,
+         "eind": 12946
+      },
+      {
+         "pl": 5800,
+         "eind": 12947
+      },
+      {
+         "pl": 6800,
+         "eind": 12948
+      },
+      {
+         "pl": 5800,
+         "eind": 12949
+      },
+      {
+         "pl": 4200,
+         "eind": 12950
+      },
+      {
+         "pl": 3700,
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 599998
+            }
+         },
+         "eind": 12951
       }
    ],
    "109": [
@@ -1090511,6 +1093358,46 @@
       {
          "pl": 200,
          "eind": 12921
+      },
+      {
+         "pl": 300,
+         "eind": 12923
+      },
+      {
+         "pl": 400,
+         "eind": 12924
+      },
+      {
+         "pl": 800,
+         "eind": 12929
+      },
+      {
+         "pl": 900,
+         "eind": 12931
+      },
+      {
+         "pl": 500,
+         "eind": 12932
+      },
+      {
+         "pl": 400,
+         "eind": 12934
+      },
+      {
+         "pl": 800,
+         "eind": 12935
+      },
+      {
+         "pl": 900,
+         "eind": 12936
+      },
+      {
+         "pl": 500,
+         "eind": 12946
+      },
+      {
+         "pl": 300,
+         "eind": 12950
       }
    ],
    "111": [
@@ -1095556,6 +1098443,26 @@
       {
          "pl": 100,
          "eind": 12920
+      },
+      {
+         "pl": 200,
+         "eind": 12929
+      },
+      {
+         "pl": 100,
+         "eind": 12931
+      },
+      {
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12948
       }
    ],
    "74": [
@@ -1168119,6 +1171026,86 @@
       {
          "hp": 813172,
          "eind": 12922
+      },
+      {
+         "hp": 812775,
+         "eind": 12923
+      },
+      {
+         "hp": 812322,
+         "eind": 12924
+      },
+      {
+         "hp": 811930,
+         "eind": 12925
+      },
+      {
+         "hp": 811806,
+         "pl": 100,
+         "eind": 12927
+      },
+      {
+         "hp": 811688,
+         "eind": 12929
+      },
+      {
+         "hp": 811427,
+         "pl": "<10",
+         "eind": 12930
+      },
+      {
+         "hp": 810883,
+         "pl": 100,
+         "eind": 12931
+      },
+      {
+         "hp": 810226,
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "hp": 810101,
+         "eind": 12934
+      },
+      {
+         "hp": 809321,
+         "eind": 12935
+      },
+      {
+         "hp": 809089,
+         "eind": 12936
+      },
+      {
+         "hp": 808289,
+         "eind": 12937
+      },
+      {
+         "hp": 808241,
+         "eind": 12943
+      },
+      {
+         "hp": 808103,
+         "eind": 12946
+      },
+      {
+         "hp": 807967,
+         "eind": 12947
+      },
+      {
+         "hp": 807371,
+         "eind": 12948
+      },
+      {
+         "hp": 807289,
+         "eind": 12949
+      },
+      {
+         "hp": 807016,
+         "eind": 12950
+      },
+      {
+         "hp": 806957,
+         "eind": 12951
       }
    ],
    "137": [
@@ -1178420,6 +1181407,10 @@
       {
          "pl": 200,
          "eind": 12921
+      },
+      {
+         "pl": 100,
+         "eind": 12923
       }
    ],
    "139": [
@@ -1197284,6 +1200275,22 @@
       {
          "pl": "<10",
          "eind": 12922
+      },
+      {
+         "pl": 100,
+         "eind": 12923
+      },
+      {
+         "pl": "<10",
+         "eind": 12934
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12951
       }
    ],
    "177": [
@@ -1209306,6 +1212313,34 @@
       {
          "pl": 100,
          "eind": 12921
+      },
+      {
+         "pl": "<10",
+         "eind": 12923
+      },
+      {
+         "pl": 100,
+         "eind": 12924
+      },
+      {
+         "pl": "<10",
+         "eind": 12930
+      },
+      {
+         "pl": 100,
+         "eind": 12931
+      },
+      {
+         "pl": "<10",
+         "eind": 12932
+      },
+      {
+         "pl": 100,
+         "eind": 12935
+      },
+      {
+         "pl": "<10",
+         "eind": 12947
       }
    ],
    "225": [

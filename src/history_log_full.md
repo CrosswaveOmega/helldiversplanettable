@@ -20108,7 +20108,7 @@ DSS deploys to *Matar Bay* of the Andromeda sector (2026-12-09 23:02  UTC)<br/>
 *Bekvam III* Region 0 CONVENIENCE Town is besieged by Human (2026-12-10 01:31  UTC)<br/>
 
 ### Day: #1037
-↳ *Charon Prime* liberation campaign ends (2026-12-10 10:01  UTC)<br/>
+*Charon Prime* liberation campaign ends (2026-12-10 10:01  UTC)<br/>
 *Bekvam III* defense is failed (2026-12-10 10:02  UTC)<br/>
 ↳ *Bekvam III* liberation campaign starts (2026-12-10 10:02  UTC)<br/>
 ↳ *Bekvam III* Region 0 CONVENIENCE Town siege has ended (2026-12-10 10:02  UTC)<br/>
@@ -20182,8 +20182,8 @@ Assault Division: MINDLESS MASSES (Enemies) U1Q deploys to *Grafmere* (2026-12-1
 ↳ *Matar Bay* liberation campaign starts (2026-12-11 14:58  UTC)<br/>
 ↳ *Matar Bay* Region 0 PARRHESIA City siege has ended (2026-12-11 14:58  UTC)<br/>
 *Aesir Pass* defense is failed (2026-12-11 15:16  UTC)<br/>
-↳ Hydra sector is fully under Automaton control (2026-12-11 15:16  UTC)<br/>
 ↳ *Aesir Pass* liberation campaign starts (2026-12-11 15:16  UTC)<br/>
+Hydra sector is fully under Automaton control (2026-12-11 15:16  UTC)<br/>
  Decay: 2.5 on Mog<br/> Decay: 1.5 on Iro<br/> Decay: 3.0 on Aesir Pass, Alairt III<br/> Decay: 2.0 on Matar Bay
  (2026-12-11 15:16  UTC)<br/>
 Assault Division: THE JET BRIGADE (Enemies) U1A leaves *Charon Prime* (2026-12-11 16:41  UTC)<br/>
@@ -20333,12 +20333,12 @@ Major Order | [A3-12-3](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-3) RE
 Dispatch: MAJOR ORDER WON. In a flawless execution of tactical brilliance, Helldivers achieved a double victory, shielding *Emeria*, saving citizens from bioprocessing, and earning the Eagle Napalm Airstrike and HOT DOG Stratagems for 48 hours. Though the enemy's momentum is stalled, surviving Automaton war fleets are regrouping for a final, desperate assault. (2026-12-15 10:56  UTC)<br/>
 Dispatch: NEW MAJOR ORDER. Though Helldiver defenses crippled enemy logistics, surviving Automaton war fleets have gathered for a damaged, frantic assault against *Emeria*. Helldivers are ordered to both hold *Emeria* as an unyielding fortress of Liberty, and to complete 9,000,000 Missions on worlds unlawfully stolen by the socialist machine menace, to destroy the enemy armada and decisively end their biomass harvesting operations. (2026-12-15 11:08  UTC)<br/>
 Major Order | [A3-12-4](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-4) RESOLUTE SHIELD-UNYIELDING STAND is issued | Objective: Hold *Emeria*; complete 9,000,000 Missions (2026-12-15 11:08  UTC)<br/>
+*Martale* liberation campaign ends (2026-12-15 15:33  UTC)<br/>
+*Matar Bay* liberation campaign ends (2026-12-15 15:33  UTC)<br/>
 *Marfark* defense is failed (2026-12-15 15:33  UTC)<br/>
-↳ Andromeda sector is fully under Automaton control (2026-12-15 15:33  UTC)<br/>
-↳ *Martale* liberation campaign ends (2026-12-15 15:33  UTC)<br/>
-↳ *Matar Bay* liberation campaign ends (2026-12-15 15:33  UTC)<br/>
 *Marfark* Region 0 TECHNOLOCKIA ALLATEED Settlement has fallen to Automaton (2026-12-15 15:33  UTC)<br/>
 *Marfark* Region 1 DOGTOWN MegaCity has fallen to Automaton (2026-12-15 15:33  UTC)<br/>
+Andromeda sector is fully under Automaton control (2026-12-15 15:33  UTC)<br/>
 Assault Division: CYBORGS (Enemies) U1N leaves *Marfark* (2026-12-15 15:39  UTC)<br/>
 Assault Division: CYBORGS (Enemies) U1G deploys to *Aesir Pass* (2026-12-15 15:40  UTC)<br/>
 Assault Division: BOTNET SQUADRON (Enemies) U1D leaves *Marfark* (2026-12-15 15:40  UTC)<br/>
@@ -20581,3 +20581,53 @@ Assault Division: CAUSTIC STRAIN (Enemies) U1B leaves *Partion* (2026-12-18 10:3
 *Gatria* Region 0 ALTONBURG Settlement has fallen to Human (2026-12-18 14:45  UTC)<br/>
 *Tarsh* is liberated (2026-12-18 15:05  UTC)<br/>
 ↳ Marspira sector is fully under Human control (2026-12-18 15:05  UTC)<br/>
+*Vernen Wells* Region 1 BENEVOLENCE Town is besieged by Human (2026-12-18 17:59  UTC)<br/>
+ Decay: 1.5 on Tarsh
+ (2026-12-18 17:59  UTC)<br/>
+*Gatria* Region 1 ERSATZ City is besieged by Human (2026-12-18 19:53  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1M leaves *Tarsh* (2026-12-18 22:07  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1M deploys to *Curia* (2026-12-18 22:08  UTC)<br/>
+*Vernen Wells* defense is won (2026-12-18 22:35  UTC)<br/>
+↳ *Vernen Wells* Region 1 BENEVOLENCE Town has fallen to Human (2026-12-18 22:35  UTC)<br/>
+↳ *Vernen Wells* Region 2 ANNE'S VIGIL Town has fallen to Human (2026-12-18 22:35  UTC)<br/>
+DSS deploys to *Gatria* of the Jin Xi sector (2026-12-18 22:35  UTC)<br/>
+Dispatch: BATTLEFIELD REPORT. *Vernen Wells* stands. With the defense seemingly lost, Helldivers liberated Anne's Vigil, the town named for the hospital where 4,311 very sick children were once saved from the rubble. Its liberation broke the Automaton assault outright. Once again, Helldivers arrived just in time. High Command's prepared casualty report has been withdrawn, and its authors reassigned to drafting thank-you cards. (2026-12-18 22:43  UTC)<br/>
+DSS deploys to *Vega Bay* of the Ymir sector (2026-12-18 23:04  UTC)<br/>
+ Decay: 3.0 on Vernen Wells
+ (2026-12-18 23:04  UTC)<br/>
+*Vega Bay* Region 0 ONSEN Settlement has fallen to Human (2026-12-19 04:09  UTC)<br/>
+↳ *Luxuriant* liberation campaign ends (2026-12-19 08:21  UTC)<br/>
+*Gatria* defense is failed (2026-12-19 08:22  UTC)<br/>
+↳ *Gatria* liberation campaign starts (2026-12-19 08:22  UTC)<br/>
+↳ *Gatria* Region 1 ERSATZ City siege has ended (2026-12-19 08:22  UTC)<br/>
+↳ *Trandor* liberation campaign ends (2026-12-19 08:22  UTC)<br/>
+*Gatria* Region 0 ALTONBURG Settlement is besieged by Human (2026-12-19 08:22  UTC)<br/>
+
+### Day: #1046
+ Decay: 1.0 on Gatria
+ (2026-12-19 09:00  UTC)<br/>
+*Vega Bay* Region 1 GIRI Town is besieged by Human (2026-12-19 16:17  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1M leaves *Curia* (2026-12-19 23:23  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1M deploys to *Aesir Pass* (2026-12-19 23:25  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1D leaves *Charbal-VII* (2026-12-19 23:26  UTC)<br/>
+*Julheim* of the Nanos sector is attacked by Automatons (2026-12-19 23:27  UTC)<br/>
+*Julheim* Region 0 FROSTOWN MegaCity is besieged by Human (2026-12-19 23:27  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1F leaves *Charbal-VII* (2026-12-19 23:27  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1G deploys to *Julheim* (2026-12-19 23:28  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1A deploys to *Julheim* (2026-12-19 23:28  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1I leaves *Ustotu* (2026-12-19 23:29  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1K deploys to *Varylia 5* (2026-12-19 23:30  UTC)<br/>
+*Varylia 5* of the Trigon sector is attacked by Automatons (2026-12-19 23:30  UTC)<br/>
+*Varylia 5* Region 0 SEQUIM City is besieged by Human (2026-12-19 23:30  UTC)<br/>
+ Decay: 0.0 on Julheim, Varylia 5<br/> Decay: 1.5 on Charbal-VII
+ (2026-12-19 23:30  UTC)<br/>
+ Region Decay: 0.6 on Julheim's FROSTOWN region<br/> Region Decay: 0.4 on Varylia 5's SEQUIM region
+ (2026-12-19 23:30  UTC)<br/>
+Assault Division: CAUSTIC STRAIN (Enemies) U1C leaves *Azur Secundus* (2026-12-19 23:31  UTC)<br/>
+Assault Division: CAUSTIC STRAIN (Enemies) U1B deploys to *Overgoe Prime* (2026-12-19 23:32  UTC)<br/>
+*Vega Bay* Region 1 GIRI Town has fallen to Human (2026-12-20 00:55  UTC)<br/>
+*Vega Bay* Region 2 SAPPORO Town is besieged by Human (2026-12-20 07:01  UTC)<br/>
+
+### Day: #1047
+*Mox* defense is failed (2026-12-20 09:41  UTC)<br/>
+↳ *Mox* liberation campaign starts (2026-12-20 09:41  UTC)<br/>
