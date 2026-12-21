@@ -20631,3 +20631,71 @@ Assault Division: CAUSTIC STRAIN (Enemies) U1B deploys to *Overgoe Prime* (2026-
 ### Day: #1047
 *Mox* defense is failed (2026-12-20 09:41  UTC)<br/>
 ↳ *Mox* liberation campaign starts (2026-12-20 09:41  UTC)<br/>
+ Decay: 2.0 on Mox
+ (2026-12-20 10:00  UTC)<br/>
+*Vega Bay* Region 2 SAPPORO Town has fallen to Human (2026-12-20 18:59  UTC)<br/>
+*Wasat* Region 1 DRYWELL MegaCity is besieged by Human (2026-12-20 19:06  UTC)<br/>
+*Vega Bay* is liberated (2026-12-20 19:06  UTC)<br/>
+↳ *Wasat* liberation campaign starts (2026-12-20 19:06  UTC)<br/>
+↳ *X-45* liberation campaign starts (2026-12-20 19:06  UTC)<br/>
+DSS deploys to *Varylia 5* of the Trigon sector (2026-12-20 19:06  UTC)<br/>
+ Region Decay: 0.4 on Wasat's MIRAGE region<br/> Region Decay: 0.6 on Wasat's DRYWELL region
+ (2026-12-20 20:00  UTC)<br/>
+ Region Decay: 0.4 on Wasat's MIRAGE region<br/> Region Decay: 0.6 on Wasat's DRYWELL region
+ (2026-12-20 20:00  UTC)<br/>
+*Julheim* defense is failed (2026-12-20 23:28  UTC)<br/>
+↳ *Julheim* liberation campaign starts (2026-12-20 23:28  UTC)<br/>
+ Decay: 1.0 on Julheim
+ (2026-12-21 00:00  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1I leaves *Gatria* (2026-12-21 07:53  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1H deploys to *Pherkad Secundus* (2026-12-21 07:54  UTC)<br/>
+*Pherkad Secundus* of the Farsight sector is attacked by Terminids (2026-12-21 07:54  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1D leaves *Wasat* (2026-12-21 07:55  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1H deploys to *Meissa* (2026-12-21 07:56  UTC)<br/>
+Assault Division: APPROPRIATORS (Enemies) U1U leaves *Keid* (2026-12-21 07:57  UTC)<br/>
+*Karlia* of the Omega sector is attacked by Illuminates (2026-12-21 07:58  UTC)<br/>
+*Karlia* Region 0 ADNAN City is besieged by Human (2026-12-21 07:58  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1G leaves *Aurora Bay* (2026-12-21 07:58  UTC)<br/>
+Assault Division: APPROPRIATORS (Enemies) U1C deploys to *Karlia* (2026-12-21 07:59  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1D deploys to *Choohe* (2026-12-21 07:59  UTC)<br/>
+Assault Division: NOXIOUS STRAIN (Enemies) U1B leaves *Overgoe Prime* (2026-12-21 07:59  UTC)<br/>
+Assault Division: NOXIOUS STRAIN (Enemies) U1C deploys to *Big Rock* (2026-12-21 08:00  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1E leaves *Matar Bay* (2026-12-21 08:00  UTC)<br/>
+ Decay: 0.0 on Karlia, Pherkad Secundus
+ (2026-12-21 08:00  UTC)<br/>
+ Region Decay: 0.0 on Karlia's ADNAN region
+ (2026-12-21 08:00  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1A leaves *Choohe* (2026-12-21 08:01  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1D deploys to *Marfark* (2026-12-21 08:01  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1F leaves *Aurora Bay* (2026-12-21 08:01  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1O leaves *Valmox* (2026-12-21 08:01  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1E deploys to *Menkent* (2026-12-21 08:02  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1A deploys to *Choohe* (2026-12-21 08:02  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1B deploys to *Mog* (2026-12-21 08:03  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1Q leaves *Alderidge Cove* (2026-12-21 08:03  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1J leaves *Mintoria* (2026-12-21 08:03  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1V deploys to *Setia* (2026-12-21 08:04  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1A leaves *Fury* (2026-12-21 08:04  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1H leaves *Fury* (2026-12-21 08:04  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1I deploys to *Zzaniah Prime* (2026-12-21 08:05  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1B deploys to *Ustotu* (2026-12-21 08:05  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1E leaves *Alamak VII* (2026-12-21 08:05  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1M deploys to *Choepessa IV* (2026-12-21 08:06  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1E leaves *Martale* (2026-12-21 08:06  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1R deploys to *Alairt III* (2026-12-21 08:07  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1C deploys to *Marfark* (2026-12-21 08:07  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1L leaves *Bekvam III* (2026-12-21 08:08  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1J deploys to *Julheim* (2026-12-21 08:08  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1B leaves *Bore Rock* (2026-12-21 08:08  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1A deploys to *Brilliance* (2026-12-21 08:09  UTC)<br/>
+
+### Day: #1048
+ Decay: 2.5 on Julheim, Mog<br/> Decay: 1.5 on Valmox, Bekvam III
+ (2026-12-21 09:00  UTC)<br/>
+DSS effect ORBITAL BLOCKADE starts (2026-12-21 09:31  UTC)<br/>
+Major Order | [A3-12-4](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-4) RESOLUTE SHIELD-UNYIELDING STAND is won | Objective: Hold *Emeria*; complete 9,000,000 Missions (2026-12-21 11:07  UTC)<br/>
+Dispatch: MAJOR ORDER WON. The Helldivers have triumphed, protecting *Emeria*, crushing the remaining Automaton fleets, and dismantling the enemy's inhuman activities across the sector. However, High Command will not tolerate the audacity of this invasion. The Federation will go to any length, expend any resource, and unleash unyielding retributive fury to exact total vengeance upon the attempted Automaton intrusion, and the heavy cost it has inflicted. (2026-12-21 11:09  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1M leaves *Mox* (2026-12-21 14:57  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1E leaves *Mox* (2026-12-21 14:57  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1F deploys to *Varylia 5* (2026-12-21 14:58  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1D deploys to *Varylia 5* (2026-12-21 14:58  UTC)<br/>

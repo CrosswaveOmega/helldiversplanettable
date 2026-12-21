@@ -19430,6 +19430,14 @@
       {
          "pl": 100,
          "eind": 12905
+      },
+      {
+         "pl": "<10",
+         "eind": 12976
+      },
+      {
+         "pl": 100,
+         "eind": 12977
       }
    ],
    "1": [
@@ -85925,6 +85933,74 @@
       {
          "pl": 4900,
          "eind": 12951
+      },
+      {
+         "pl": 5200,
+         "eind": 12952
+      },
+      {
+         "pl": 5500,
+         "eind": 12953
+      },
+      {
+         "pl": 5400,
+         "eind": 12954
+      },
+      {
+         "pl": 6300,
+         "eind": 12955
+      },
+      {
+         "pl": 5000,
+         "eind": 12956
+      },
+      {
+         "pl": 4800,
+         "eind": 12957
+      },
+      {
+         "hp": 1999996,
+         "pl": 4500,
+         "eind": 12958
+      },
+      {
+         "hp": 2000000,
+         "pl": 3500,
+         "eind": 12959
+      },
+      {
+         "pl": 3400,
+         "eind": 12966
+      },
+      {
+         "adiv": "DragonRoach",
+         "desc": [
+            {
+               "name": "TERMINID CONTROL SYSTEM+",
+               "desc": "On this planet, a network of Termicide-dispensing towers repels Terminids emerging from the Gloom."
+            },
+            {
+               "name": "DRAGONROACHES",
+               "desc": "Terminid Dragonroaches menace the skies of this planet."
+            }
+         ],
+         "eind": 12975
+      },
+      {
+         "pl": 2700,
+         "eind": 12976
+      },
+      {
+         "pl": 2500,
+         "eind": 12977
+      },
+      {
+         "pl": 3500,
+         "eind": 12978
+      },
+      {
+         "pl": 4900,
+         "eind": 12980
       }
    ],
    "271": [
@@ -116597,6 +116673,42 @@
       {
          "pl": 300,
          "eind": 12951
+      },
+      {
+         "pl": 500,
+         "eind": 12953
+      },
+      {
+         "pl": 600,
+         "eind": 12955
+      },
+      {
+         "pl": 500,
+         "eind": 12956
+      },
+      {
+         "pl": 400,
+         "eind": 12957
+      },
+      {
+         "pl": 300,
+         "eind": 12958
+      },
+      {
+         "pl": 200,
+         "eind": 12959
+      },
+      {
+         "pl": 100,
+         "eind": 12977
+      },
+      {
+         "pl": 200,
+         "eind": 12978
+      },
+      {
+         "pl": 400,
+         "eind": 12980
       }
    ],
    "212": [
@@ -177368,6 +177480,56 @@
       {
          "pl": 1100,
          "eind": 12951
+      },
+      {
+         "pl": 1200,
+         "eind": 12952
+      },
+      {
+         "pl": 1400,
+         "eind": 12955
+      },
+      {
+         "pl": 1100,
+         "eind": 12956
+      },
+      {
+         "pl": 1000,
+         "eind": 12957
+      },
+      {
+         "pl": 900,
+         "eind": 12958
+      },
+      {
+         "pl": 800,
+         "eind": 12959
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "CAUSTIC STRAIN",
+               "desc": "A strain of Terminids with highly alkaline bile sacs have infested this planet. Prepare to face enemies that discharge corrosive fluids and burst violently upon death."
+            }
+         ],
+         "eind": 12965
+      },
+      {
+         "pl": 700,
+         "eind": 12966
+      },
+      {
+         "pl": 500,
+         "eind": 12976
+      },
+      {
+         "pl": 600,
+         "eind": 12978
+      },
+      {
+         "pl": 1300,
+         "eind": 12980
       }
    ],
    "215": [
@@ -193269,6 +193431,212 @@
             }
          },
          "eind": 12951
+      },
+      {
+         "pl": 700,
+         "eind": 12953
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99993
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12954
+      },
+      {
+         "pl": 800,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99998
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12955
+      },
+      {
+         "pl": 600,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12956
+      },
+      {
+         "pl": 700,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99993
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12957
+      },
+      {
+         "pl": 600,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12958
+      },
+      {
+         "pl": 400,
+         "eind": 12959
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99954
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12966
+      },
+      {
+         "pl": 300,
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99996
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12976
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12977
+      },
+      {
+         "regions": {
+            "QUASAR": {
+               "index": 0,
+               "name": "QUASAR",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 99999
+            },
+            "SYZYGY": {
+               "index": 1,
+               "name": "SYZYGY",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12978
+      },
+      {
+         "pl": 500,
+         "eind": 12980
       }
    ],
    "267": [
@@ -193353,6 +193721,16 @@
          "adiv": "",
          "desc": [],
          "eind": 12858
+      },
+      {
+         "adiv": "NOXIOUS STRAIN",
+         "desc": [
+            {
+               "name": "NOXIOUS STRAIN (Enemies)",
+               "desc": "A strain of Terminids with toxin-secreting glands is lurking on this planet. Prepare to face enemies that strike with incapacitating venom."
+            }
+         ],
+         "eind": 12966
       }
    ],
    "64": [
@@ -254915,6 +255293,10 @@
             }
          ],
          "eind": 12915
+      },
+      {
+         "adiv": "",
+         "eind": 12960
       }
    ],
    "122": [
@@ -278430,6 +278812,40 @@
       {
          "pl": 300,
          "eind": 12949
+      },
+      {
+         "pl": 400,
+         "eind": 12953
+      },
+      {
+         "pl": 500,
+         "eind": 12955
+      },
+      {
+         "pl": 400,
+         "eind": 12957
+      },
+      {
+         "pl": 300,
+         "eind": 12958
+      },
+      {
+         "pl": 200,
+         "eind": 12959
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "TERMINID CONTROL SYSTEM+",
+               "desc": "On this planet, a network of Termicide-dispensing towers repels Terminids emerging from the Gloom."
+            }
+         ],
+         "eind": 12974
+      },
+      {
+         "pl": 500,
+         "eind": 12980
       }
    ],
    "78": [
@@ -343064,6 +343480,27 @@
       {
          "pl": "<10",
          "eind": 12949
+      },
+      {
+         "pl": 100,
+         "eind": 12953
+      },
+      {
+         "pl": 200,
+         "eind": 12955
+      },
+      {
+         "pl": 100,
+         "eind": 12956
+      },
+      {
+         "pl": "<10",
+         "eind": 12958
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12970
       }
    ],
    "112": [
@@ -375641,6 +376078,18 @@
       {
          "pl": 100,
          "eind": 12951
+      },
+      {
+         "pl": "<10",
+         "eind": 12956
+      },
+      {
+         "pl": 100,
+         "eind": 12957
+      },
+      {
+         "pl": "<10",
+         "eind": 12958
       }
    ],
    "113": [
@@ -391783,6 +392232,42 @@
       {
          "pl": 600,
          "eind": 12950
+      },
+      {
+         "pl": 1000,
+         "eind": 12953
+      },
+      {
+         "pl": 1400,
+         "eind": 12955
+      },
+      {
+         "pl": 1200,
+         "eind": 12956
+      },
+      {
+         "pl": 1300,
+         "eind": 12957
+      },
+      {
+         "pl": 1000,
+         "eind": 12958
+      },
+      {
+         "pl": 700,
+         "eind": 12959
+      },
+      {
+         "pl": 600,
+         "eind": 12976
+      },
+      {
+         "pl": 500,
+         "eind": 12978
+      },
+      {
+         "pl": 700,
+         "eind": 12980
       }
    ],
    "203": [
@@ -405038,6 +405523,44 @@
       {
          "pl": 200,
          "eind": 12950
+      },
+      {
+         "pl": 400,
+         "eind": 12953
+      },
+      {
+         "pl": 300,
+         "eind": 12954
+      },
+      {
+         "pl": 400,
+         "eind": 12955
+      },
+      {
+         "pl": 300,
+         "eind": 12956
+      },
+      {
+         "pl": 200,
+         "eind": 12958
+      },
+      {
+         "pl": 100,
+         "eind": 12959
+      },
+      {
+         "adiv": "JetBrigade",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12968
+      },
+      {
+         "pl": 200,
+         "eind": 12980
       }
    ],
    "114": [
@@ -425121,6 +425644,37 @@
       {
          "pl": "<10",
          "eind": 12951
+      },
+      {
+         "pl": 100,
+         "eind": 12953
+      },
+      {
+         "pl": "<10",
+         "eind": 12959
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "JET BRIGADE FACTORIES",
+               "desc": "Vertically enhanced Jet Brigade soldiers are produced here."
+            },
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12964
+      },
+      {
+         "desc": [
+            {
+               "name": "JET BRIGADE FACTORIES",
+               "desc": "Vertically enhanced Jet Brigade soldiers are produced here."
+            }
+         ],
+         "eind": 12967
       }
    ],
    "202": [
@@ -431366,6 +431920,14 @@
       {
          "pl": "<10",
          "eind": 12947
+      },
+      {
+         "pl": 100,
+         "eind": 12957
+      },
+      {
+         "pl": "<10",
+         "eind": 12958
       }
    ],
    "248": [
@@ -461828,6 +462390,68 @@
       {
          "pl": 200,
          "eind": 12950
+      },
+      {
+         "pl": 400,
+         "eind": 12953
+      },
+      {
+         "pl": 500,
+         "eind": 12955
+      },
+      {
+         "pl": 400,
+         "eind": 12956
+      },
+      {
+         "pl": 300,
+         "eind": 12958
+      },
+      {
+         "pl": 100,
+         "eind": 12959
+      },
+      {
+         "adiv": "Cyborgs",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12965
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12967
+      },
+      {
+         "adiv": "JetBrigade",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12968
+      },
+      {
+         "pl": 200,
+         "eind": 12980
       }
    ],
    "160": [
@@ -568467,6 +569091,293 @@
             }
          },
          "eind": 12951
+      },
+      {
+         "pl": 2300,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 66799
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12952
+      },
+      {
+         "pl": 2500,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 59084
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12953
+      },
+      {
+         "pl": 2400,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 58949
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12954
+      },
+      {
+         "pl": 2700,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 58507
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12955
+      },
+      {
+         "pl": 2200,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 57203
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12956
+      },
+      {
+         "pl": 2100,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 56939
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12957
+      },
+      {
+         "pl": 1700,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 54692
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12958
+      },
+      {
+         "pl": 1300,
+         "adiv": "",
+         "desc": [],
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 54197
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12959
+      },
+      {
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 54129
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12966
+      },
+      {
+         "pl": 1500,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 53497
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12976
+      },
+      {
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 52994
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12977
+      },
+      {
+         "pl": 2500,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 51414
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12978
+      },
+      {
+         "hp": 1497062,
+         "pl": 7000,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 0.2777778,
+               "hp": 39450
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12980
       }
    ],
    "214": [
@@ -634524,6 +635435,22 @@
       {
          "pl": 100,
          "eind": 12950
+      },
+      {
+         "pl": 300,
+         "eind": 12953
+      },
+      {
+         "pl": 400,
+         "eind": 12955
+      },
+      {
+         "pl": 300,
+         "eind": 12956
+      },
+      {
+         "pl": 100,
+         "eind": 12958
       }
    ],
    "157": [
@@ -668586,6 +669513,30 @@
       {
          "desc": [],
          "eind": 12894
+      },
+      {
+         "adiv": "JetBrigade",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12967
+      },
+      {
+         "adiv": "Cyborgs",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12973
       }
    ],
    "199": [
@@ -697451,6 +698402,11 @@
             }
          ],
          "eind": 12897
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12972
       }
    ],
    "200": [
@@ -716719,6 +717675,10 @@
             }
          ],
          "eind": 12896
+      },
+      {
+         "desc": [],
+         "eind": 12966
       }
    ],
    "158": [
@@ -743065,6 +744025,48 @@
       {
          "pl": 500,
          "eind": 12950
+      },
+      {
+         "pl": 800,
+         "eind": 12953
+      },
+      {
+         "pl": 1800,
+         "eind": 12955
+      },
+      {
+         "pl": 1600,
+         "eind": 12956
+      },
+      {
+         "pl": 1400,
+         "eind": 12958
+      },
+      {
+         "pl": 800,
+         "eind": 12959
+      },
+      {
+         "adiv": "FireBots",
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 12972
+      },
+      {
+         "pl": 500,
+         "eind": 12976
+      },
+      {
+         "pl": 400,
+         "eind": 12977
+      },
+      {
+         "pl": 500,
+         "eind": 12980
       }
    ],
    "240": [
@@ -753458,6 +754460,48 @@
       {
          "pl": 300,
          "eind": 12950
+      },
+      {
+         "pl": 600,
+         "eind": 12953
+      },
+      {
+         "pl": 1300,
+         "eind": 12955
+      },
+      {
+         "pl": 1200,
+         "eind": 12956
+      },
+      {
+         "pl": 800,
+         "eind": 12958
+      },
+      {
+         "pl": 500,
+         "eind": 12959
+      },
+      {
+         "adiv": "Cyborgs",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12971
+      },
+      {
+         "adiv": "",
+         "eind": 12974
+      },
+      {
+         "pl": 300,
+         "eind": 12976
+      },
+      {
+         "pl": 500,
+         "eind": 12980
       }
    ],
    "243": [
@@ -767415,6 +768459,206 @@
       {
          "pl": 1100,
          "eind": 12951
+      },
+      {
+         "pl": 1300,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 399996
+            }
+         },
+         "eind": 12952
+      },
+      {
+         "pl": 2600,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 12953
+      },
+      {
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "eind": 12954
+      },
+      {
+         "pl": 17100,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 398621
+            }
+         },
+         "eind": 12955
+      },
+      {
+         "pl": 21600,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 353436
+            }
+         },
+         "eind": 12956
+      },
+      {
+         "pl": 22700,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 340923
+            }
+         },
+         "eind": 12957
+      },
+      {
+         "pl": 22400,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 213022
+            }
+         },
+         "eind": 12958
+      },
+      {
+         "pl": 15900,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 175858
+            }
+         },
+         "eind": 12959
+      },
+      {
+         "pl": 15800,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 170862
+            }
+         },
+         "eind": 12966
+      },
+      {
+         "pl": 13900,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 150959
+            }
+         },
+         "eind": 12976
+      },
+      {
+         "pl": 13700,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 140374
+            }
+         },
+         "eind": 12977
+      },
+      {
+         "pl": 14600,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 109053
+            }
+         },
+         "eind": 12978
+      },
+      {
+         "pl": 20400,
+         "regions": {
+            "SEQUIM": {
+               "index": 0,
+               "name": "SEQUIM",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 46095
+            }
+         },
+         "eind": 12980
+      },
+      {
+         "adiv": "Cyborgs",
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            },
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12981
       }
    ],
    "262": [
@@ -770079,6 +771323,38 @@
       {
          "pl": "<10",
          "eind": 12950
+      },
+      {
+         "pl": 200,
+         "eind": 12955
+      },
+      {
+         "pl": 100,
+         "eind": 12956
+      },
+      {
+         "pl": 200,
+         "eind": 12957
+      },
+      {
+         "pl": 100,
+         "eind": 12958
+      },
+      {
+         "pl": "<10",
+         "eind": 12966
+      },
+      {
+         "pl": 100,
+         "eind": 12977
+      },
+      {
+         "pl": "<10",
+         "eind": 12978
+      },
+      {
+         "pl": 100,
+         "eind": 12980
       }
    ],
    "266": [
@@ -772944,6 +774220,69 @@
          "pl": 2100,
          "t": 49,
          "eind": 12951
+      },
+      {
+         "pl": 1800,
+         "r": 5.5555553,
+         "eind": 12952
+      },
+      {
+         "pl": 1100,
+         "eind": 12953
+      },
+      {
+         "pl": 1200,
+         "eind": 12954
+      },
+      {
+         "hp": 1990075,
+         "pl": 1700,
+         "r": -2.7777777,
+         "eind": 12955
+      },
+      {
+         "hp": 1954770,
+         "pl": 1200,
+         "eind": 12956
+      },
+      {
+         "hp": 1946803,
+         "pl": 1300,
+         "eind": 12957
+      },
+      {
+         "hp": 1881135,
+         "pl": 1100,
+         "eind": 12958
+      },
+      {
+         "hp": 1861913,
+         "pl": 600,
+         "eind": 12959
+      },
+      {
+         "hp": 1859203,
+         "eind": 12966
+      },
+      {
+         "hp": 1848625,
+         "pl": 500,
+         "eind": 12976
+      },
+      {
+         "hp": 1843327,
+         "eind": 12977
+      },
+      {
+         "hp": 1827338,
+         "eind": 12978
+      },
+      {
+         "hp": 1787511,
+         "pl": 1000,
+         "adiv": "",
+         "desc": [],
+         "eind": 12980
       }
    ],
    "166": [
@@ -787658,6 +788997,46 @@
       {
          "pl": 900,
          "eind": 12951
+      },
+      {
+         "pl": 800,
+         "eind": 12952
+      },
+      {
+         "pl": 1200,
+         "eind": 12953
+      },
+      {
+         "pl": 1300,
+         "eind": 12955
+      },
+      {
+         "pl": 1200,
+         "eind": 12956
+      },
+      {
+         "pl": 1100,
+         "eind": 12957
+      },
+      {
+         "pl": 900,
+         "eind": 12958
+      },
+      {
+         "pl": 600,
+         "eind": 12959
+      },
+      {
+         "pl": 500,
+         "eind": 12976
+      },
+      {
+         "pl": 700,
+         "eind": 12978
+      },
+      {
+         "pl": 1400,
+         "eind": 12980
       }
    ],
    "201": [
@@ -792711,6 +794090,20 @@
       {
          "pl": "<10",
          "eind": 12900
+      },
+      {
+         "adiv": "FireBots",
+         "desc": [
+            {
+               "name": "COMMUNICATIONS ARRAY",
+               "desc": "The relay towers on this planet are important to Automaton communications."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 12962
       }
    ],
    "245": [
@@ -795822,6 +797215,27 @@
       {
          "pl": "<10",
          "eind": 12900
+      },
+      {
+         "t": 49,
+         "eind": 12954
+      },
+      {
+         "pl": 100,
+         "eind": 12955
+      },
+      {
+         "pl": "<10",
+         "eind": 12956
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12961
+      },
+      {
+         "pl": 100,
+         "eind": 12980
       }
    ],
    "246": [
@@ -806688,6 +808102,135 @@
             }
          },
          "eind": 12951
+      },
+      {
+         "hp": 382380,
+         "pl": 15400,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 166341
+            }
+         },
+         "eind": 12952
+      },
+      {
+         "hp": 303292,
+         "pl": 23000,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 5289
+            }
+         },
+         "eind": 12953
+      },
+      {
+         "hp": 893,
+         "pl": 22600,
+         "t": 16,
+         "dss": "",
+         "desc": [],
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 12954
+      },
+      {
+         "hp": 1500000,
+         "pl": 5600,
+         "eind": 12955
+      },
+      {
+         "pl": 900,
+         "eind": 12956
+      },
+      {
+         "pl": 800,
+         "eind": 12957
+      },
+      {
+         "pl": 500,
+         "eind": 12958
+      },
+      {
+         "pl": 300,
+         "eind": 12959
+      },
+      {
+         "pl": 200,
+         "eind": 12976
+      },
+      {
+         "pl": 300,
+         "eind": 12978
+      },
+      {
+         "pl": 400,
+         "eind": 12980
       }
    ],
    "247": [
@@ -812391,6 +813934,22 @@
       {
          "pl": "<10",
          "eind": 12891
+      },
+      {
+         "t": 49,
+         "eind": 12954
+      },
+      {
+         "pl": 200,
+         "eind": 12955
+      },
+      {
+         "pl": 100,
+         "eind": 12956
+      },
+      {
+         "pl": "<10",
+         "eind": 12959
       }
    ],
    "117": [
@@ -898011,6 +899570,19 @@
       {
          "pl": 100,
          "eind": 12951
+      },
+      {
+         "pl": "<10",
+         "eind": 12958
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12967
+      },
+      {
+         "r": 4.1666665,
+         "eind": 12976
       }
    ],
    "91": [
@@ -907405,6 +908977,22 @@
       {
          "pl": 100,
          "eind": 12949
+      },
+      {
+         "pl": 200,
+         "eind": 12953
+      },
+      {
+         "pl": 100,
+         "eind": 12958
+      },
+      {
+         "pl": "<10",
+         "eind": 12966
+      },
+      {
+         "pl": 100,
+         "eind": 12978
       }
    ],
    "94": [
@@ -911561,6 +913149,14 @@
       {
          "pl": "<10",
          "eind": 12949
+      },
+      {
+         "pl": 100,
+         "eind": 12954
+      },
+      {
+         "pl": "<10",
+         "eind": 12956
       }
    ],
    "95": [
@@ -951494,6 +953090,42 @@
       {
          "adiv": "",
          "eind": 12267
+      },
+      {
+         "t": 21,
+         "adiv": "DragonRoach",
+         "desc": [
+            {
+               "name": "TERMINID CONTROL SYSTEM+",
+               "desc": "On this planet, a network of Termicide-dispensing towers repels Terminids emerging from the Gloom."
+            },
+            {
+               "name": "SPORE BURST STRAIN",
+               "desc": "A mutation causes Terminids on this planet to generate excess hormonal spores, which drive other similarly mutated Terminids into a frenzy. Prepare to face enemies that bolster each others' speed."
+            },
+            {
+               "name": "DRAGONROACHES",
+               "desc": "Terminid Dragonroaches menace the skies of this planet."
+            }
+         ],
+         "eind": 12960
+      },
+      {
+         "pl": 100,
+         "r": 0.0,
+         "eind": 12966
+      },
+      {
+         "pl": 600,
+         "eind": 12976
+      },
+      {
+         "pl": 900,
+         "eind": 12978
+      },
+      {
+         "pl": 2300,
+         "eind": 12980
       }
    ],
    "219": [
@@ -963966,6 +965598,65 @@
          "hp": 553922,
          "pl": 200,
          "eind": 12951
+      },
+      {
+         "hp": 553703,
+         "eind": 12952
+      },
+      {
+         "hp": 550015,
+         "pl": 400,
+         "eind": 12953
+      },
+      {
+         "hp": 549856,
+         "eind": 12954
+      },
+      {
+         "hp": 549263,
+         "pl": 500,
+         "eind": 12955
+      },
+      {
+         "hp": 547230,
+         "eind": 12956
+      },
+      {
+         "hp": 546667,
+         "eind": 12957
+      },
+      {
+         "hp": 543315,
+         "pl": 300,
+         "eind": 12958
+      },
+      {
+         "hp": 542409,
+         "pl": 200,
+         "eind": 12959
+      },
+      {
+         "hp": 542351,
+         "eind": 12966
+      },
+      {
+         "hp": 541789,
+         "pl": 100,
+         "eind": 12976
+      },
+      {
+         "hp": 541571,
+         "eind": 12977
+      },
+      {
+         "hp": 540955,
+         "pl": 200,
+         "eind": 12978
+      },
+      {
+         "hp": 539327,
+         "pl": 300,
+         "eind": 12980
       }
    ],
    "141": [
@@ -970482,6 +972173,58 @@
       {
          "hp": 1636474,
          "eind": 12951
+      },
+      {
+         "hp": 1636432,
+         "eind": 12952
+      },
+      {
+         "hp": 1636181,
+         "eind": 12953
+      },
+      {
+         "hp": 1636169,
+         "eind": 12954
+      },
+      {
+         "hp": 1636119,
+         "eind": 12955
+      },
+      {
+         "hp": 1635964,
+         "eind": 12956
+      },
+      {
+         "hp": 1635911,
+         "eind": 12957
+      },
+      {
+         "hp": 1635680,
+         "eind": 12958
+      },
+      {
+         "hp": 1635597,
+         "eind": 12959
+      },
+      {
+         "hp": 1635587,
+         "eind": 12966
+      },
+      {
+         "hp": 1635541,
+         "eind": 12976
+      },
+      {
+         "hp": 1635526,
+         "eind": 12977
+      },
+      {
+         "hp": 1635490,
+         "eind": 12978
+      },
+      {
+         "hp": 1635379,
+         "eind": 12980
       }
    ],
    "186": [
@@ -973275,6 +975018,15 @@
       {
          "pl": 100,
          "eind": 12936
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12963
+      },
+      {
+         "pl": "<10",
+         "eind": 12976
       }
    ],
    "184": [
@@ -984190,6 +985942,93 @@
       {
          "r": 0.00027777778,
          "eind": 11806
+      },
+      {
+         "t": 25,
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.0,
+               "hp": 400000
+            }
+         },
+         "eind": 12964
+      },
+      {
+         "adiv": "MechTeam",
+         "desc": [
+            {
+               "name": "VOTE SNATCHERS",
+               "desc": "The Illuminate have unleashed the next wave of their democratically voided thralls on this planet. Expect violent voter suppression tactics."
+            },
+            {
+               "name": "APPROPRIATORS",
+               "desc": "The Illuminate are deploying only their own kind to this planet, a clear indication of the operation's importance and/or xenophobic nature. Prepare to face foot soldiers, drones, and piloted mechanical constructs."
+            }
+         ],
+         "eind": 12965
+      },
+      {
+         "r": 0.0,
+         "eind": 12966
+      },
+      {
+         "pl": 200,
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.0,
+               "hp": 399872
+            }
+         },
+         "eind": 12976
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.0,
+               "hp": 399742
+            }
+         },
+         "eind": 12977
+      },
+      {
+         "pl": 300,
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.0,
+               "hp": 399162
+            }
+         },
+         "eind": 12978
+      },
+      {
+         "pl": 1300,
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.0,
+               "hp": 397194
+            }
+         },
+         "eind": 12980
       }
    ],
    "227": [
@@ -990212,6 +992051,16 @@
       {
          "pl": "<10",
          "eind": 12178
+      },
+      {
+         "adiv": "ZombieTeam",
+         "desc": [
+            {
+               "name": "MINDLESS MASSES",
+               "desc": "The Illuminate are converting large numbers of Super Earth citizens into Voteless-type enemies on this planet. Prepare to face a twisted, indoctrinated horde."
+            }
+         ],
+         "eind": 12970
       }
    ],
    "18": [
@@ -999721,6 +1001570,36 @@
       {
          "pl": "<10",
          "eind": 12949
+      },
+      {
+         "pl": 100,
+         "eind": 12953
+      },
+      {
+         "pl": "<10",
+         "eind": 12956
+      },
+      {
+         "pl": 100,
+         "eind": 12957
+      },
+      {
+         "pl": "<10",
+         "eind": 12959
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "INVASION FLEET",
+               "desc": "The main invasion fleet of the Illuminate, from arrogant Overseers to throngs of brainwashed Super Earth civilians, are present on this planet. Exterminate on sight or else risk violent resistance, or worse, treasonous propaganda."
+            }
+         ],
+         "eind": 12969
+      },
+      {
+         "pl": 100,
+         "eind": 12980
       }
    ],
    "144": [
@@ -1005121,6 +1007000,18 @@
       {
          "pl": "<10",
          "eind": 12950
+      },
+      {
+         "pl": 100,
+         "eind": 12952
+      },
+      {
+         "pl": "<10",
+         "eind": 12959
+      },
+      {
+         "pl": 100,
+         "eind": 12980
       }
    ],
    "42": [
@@ -1037704,6 +1039595,37 @@
       {
          "pl": "<10",
          "eind": 12949
+      },
+      {
+         "pl": 100,
+         "eind": 12953
+      },
+      {
+         "pl": "<10",
+         "eind": 12958
+      },
+      {
+         "adiv": "ZombieTeam",
+         "desc": [
+            {
+               "name": "MINDLESS MASSES",
+               "desc": "The Illuminate are converting large numbers of Super Earth citizens into Voteless-type enemies on this planet. Prepare to face a twisted, indoctrinated horde."
+            }
+         ],
+         "eind": 12969
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12970
+      },
+      {
+         "r": 6.9444447,
+         "eind": 12976
+      },
+      {
+         "pl": 100,
+         "eind": 12980
       }
    ],
    "61": [
@@ -1050660,6 +1052582,14 @@
       {
          "pl": "<10",
          "eind": 12949
+      },
+      {
+         "pl": 100,
+         "eind": 12953
+      },
+      {
+         "pl": "<10",
+         "eind": 12956
       }
    ],
    "206": [
@@ -1069217,6 +1071147,32 @@
       {
          "pl": "<10",
          "eind": 12950
+      },
+      {
+         "pl": 100,
+         "eind": 12953
+      },
+      {
+         "pl": "<10",
+         "eind": 12959
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "ULTRAMAFIC MINE",
+               "desc": "A mine extracting platinum from deep-seated deposits of igneous rock."
+            }
+         ],
+         "eind": 12969
+      },
+      {
+         "pl": 100,
+         "eind": 12977
+      },
+      {
+         "pl": 200,
+         "eind": 12980
       }
    ],
    "252": [
@@ -1084808,6 +1086764,149 @@
             }
          },
          "eind": 12951
+      },
+      {
+         "pl": 3900,
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 12952
+      },
+      {
+         "pl": 8700,
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 599995
+            }
+         },
+         "eind": 12953
+      },
+      {
+         "pl": 8500,
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 599892
+            }
+         },
+         "eind": 12954
+      },
+      {
+         "pl": 13300,
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 599155
+            }
+         },
+         "eind": 12955
+      },
+      {
+         "pl": 9300,
+         "t": 49,
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 593402
+            }
+         },
+         "eind": 12956
+      },
+      {
+         "pl": 6300,
+         "r": 2.7777777,
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 12957
+      },
+      {
+         "pl": 2200,
+         "eind": 12958
+      },
+      {
+         "pl": 1400,
+         "eind": 12959
+      },
+      {
+         "adiv": "FireBots",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 12974
+      },
+      {
+         "pl": 1000,
+         "r": 6.9444447,
+         "eind": 12976
+      },
+      {
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 599995
+            }
+         },
+         "eind": 12977
+      },
+      {
+         "regions": {
+            "FROSTOWN": {
+               "index": 0,
+               "name": "FROSTOWN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 12978
+      },
+      {
+         "pl": 1200,
+         "eind": 12980
       }
    ],
    "109": [
@@ -1093398,6 +1095497,36 @@
       {
          "pl": 300,
          "eind": 12950
+      },
+      {
+         "pl": 500,
+         "eind": 12953
+      },
+      {
+         "pl": 600,
+         "eind": 12955
+      },
+      {
+         "pl": 300,
+         "eind": 12958
+      },
+      {
+         "pl": 100,
+         "eind": 12959
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12972
+      },
+      {
+         "pl": 200,
+         "r": 4.1666665,
+         "eind": 12976
+      },
+      {
+         "pl": 300,
+         "eind": 12980
       }
    ],
    "111": [
@@ -1098463,6 +1100592,22 @@
       {
          "pl": "<10",
          "eind": 12948
+      },
+      {
+         "pl": 100,
+         "eind": 12953
+      },
+      {
+         "pl": "<10",
+         "eind": 12956
+      },
+      {
+         "pl": 100,
+         "eind": 12957
+      },
+      {
+         "pl": "<10",
+         "eind": 12958
       }
    ],
    "74": [
@@ -1171106,6 +1173251,58 @@
       {
          "hp": 806957,
          "eind": 12951
+      },
+      {
+         "hp": 806901,
+         "eind": 12952
+      },
+      {
+         "hp": 805765,
+         "eind": 12953
+      },
+      {
+         "hp": 805726,
+         "eind": 12954
+      },
+      {
+         "hp": 805602,
+         "eind": 12955
+      },
+      {
+         "hp": 805128,
+         "eind": 12956
+      },
+      {
+         "hp": 805018,
+         "eind": 12957
+      },
+      {
+         "hp": 804102,
+         "eind": 12958
+      },
+      {
+         "hp": 803855,
+         "eind": 12959
+      },
+      {
+         "hp": 803810,
+         "eind": 12966
+      },
+      {
+         "hp": 803642,
+         "eind": 12976
+      },
+      {
+         "hp": 803591,
+         "eind": 12977
+      },
+      {
+         "hp": 803452,
+         "eind": 12978
+      },
+      {
+         "hp": 803073,
+         "eind": 12980
       }
    ],
    "137": [
@@ -1181411,6 +1183608,28 @@
       {
          "pl": 100,
          "eind": 12923
+      },
+      {
+         "adiv": "ZombieTeam",
+         "desc": [
+            {
+               "name": "VOTE SNATCHERS",
+               "desc": "The Illuminate have unleashed the next wave of their democratically voided thralls on this planet. Expect violent voter suppression tactics."
+            },
+            {
+               "name": "MINDLESS MASSES",
+               "desc": "The Illuminate are converting large numbers of Super Earth citizens into Voteless-type enemies on this planet. Prepare to face a twisted, indoctrinated horde."
+            }
+         ],
+         "eind": 12973
+      },
+      {
+         "pl": "<10",
+         "eind": 12976
+      },
+      {
+         "pl": 200,
+         "eind": 12980
       }
    ],
    "139": [
@@ -1190696,6 +1192915,10 @@
       {
          "r": 4.1666665,
          "eind": 12913
+      },
+      {
+         "desc": [],
+         "eind": 12969
       }
    ],
    "182": [
@@ -1200291,6 +1202514,18 @@
       {
          "pl": "<10",
          "eind": 12951
+      },
+      {
+         "pl": 100,
+         "eind": 12952
+      },
+      {
+         "pl": "<10",
+         "eind": 12959
+      },
+      {
+         "pl": 100,
+         "eind": 12980
       }
    ],
    "177": [
@@ -1212341,6 +1214576,18 @@
       {
          "pl": "<10",
          "eind": 12947
+      },
+      {
+         "pl": 100,
+         "eind": 12953
+      },
+      {
+         "pl": "<10",
+         "eind": 12958
+      },
+      {
+         "pl": 100,
+         "eind": 12980
       }
    ],
    "225": [
