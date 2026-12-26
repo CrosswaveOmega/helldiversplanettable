@@ -315,6 +315,7 @@ For now, the Illuminate invasions are considered to be on the HUMANS front.
       <span >Lost: ${entry_sums['Automaton'].defenselost}</span><br/>
       <span >Win%: ${(100*entry_sums['Automaton'].defensewon/(entry_sums['Automaton'].defensewon+entry_sums['Automaton'].defenselost)).toFixed(2)}</span><br/>
   </div>
+  <div class='card' style="font-size: 1.1em;">
   <h2>Illuminate Campaigns</h2>
     <span >Total:${entry_sums['Illuminate'].battles}</span><br/>
       <span >Won: ${entry_sums['Illuminate'].win}</span><br/>
