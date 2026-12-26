@@ -262,10 +262,8 @@ All Sector Battles
 </div>
 </div>
 PLEASE NOTE:
-Because the Illuminate have not occupied any planet yet as with the Terminids and Automatons, 
-a proper front for the Illuminate **cannot be determined as of yet.** 
-
-For now, the Illuminate invasions are considered to be on the HUMANS front.
+Early Illuminate invasions are considered to be on the HUMANS front, as some planets are not connected to another
+via warp link.
 
 <div class="grid grid-cols-3">
     <div  class='card' style="font-size: 1.1em;">
