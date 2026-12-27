@@ -19470,6 +19470,14 @@
       {
          "pl": 100,
          "eind": 13032
+      },
+      {
+         "pl": 200,
+         "eind": 13075
+      },
+      {
+         "pl": 100,
+         "eind": 13076
       }
    ],
    "1": [
@@ -70349,6 +70357,52 @@
       {
          "pl": 4500,
          "eind": 13070
+      },
+      {
+         "pl": 4900,
+         "eind": 13071
+      },
+      {
+         "pl": 5000,
+         "eind": 13072
+      },
+      {
+         "pl": 4600,
+         "eind": 13073
+      },
+      {
+         "pl": 4500,
+         "eind": 13074
+      },
+      {
+         "pl": 7000,
+         "eind": 13075
+      },
+      {
+         "hp": 999995,
+         "pl": 7700,
+         "eind": 13076
+      },
+      {
+         "hp": 1000000,
+         "pl": 7000,
+         "eind": 13077
+      },
+      {
+         "pl": 6000,
+         "eind": 13078
+      },
+      {
+         "pl": 6600,
+         "eind": 13080
+      },
+      {
+         "pl": 6500,
+         "eind": 13081
+      },
+      {
+         "pl": 8500,
+         "eind": 13085
       }
    ],
    "80": [
@@ -86338,6 +86392,38 @@
       {
          "pl": 2400,
          "eind": 13070
+      },
+      {
+         "pl": 2900,
+         "eind": 13071
+      },
+      {
+         "pl": 2200,
+         "eind": 13072
+      },
+      {
+         "pl": 2100,
+         "eind": 13073
+      },
+      {
+         "pl": 2700,
+         "eind": 13075
+      },
+      {
+         "pl": 3000,
+         "eind": 13076
+      },
+      {
+         "pl": 3300,
+         "eind": 13080
+      },
+      {
+         "pl": 3200,
+         "eind": 13081
+      },
+      {
+         "pl": 4000,
+         "eind": 13085
       }
    ],
    "271": [
@@ -117126,6 +117212,30 @@
       {
          "pl": 300,
          "eind": 13070
+      },
+      {
+         "pl": 400,
+         "eind": 13071
+      },
+      {
+         "pl": 300,
+         "eind": 13072
+      },
+      {
+         "pl": 400,
+         "eind": 13075
+      },
+      {
+         "pl": 500,
+         "eind": 13076
+      },
+      {
+         "pl": 400,
+         "eind": 13078
+      },
+      {
+         "pl": 500,
+         "eind": 13085
       }
    ],
    "212": [
@@ -143682,7 +143792,7 @@
          "eind": 12808
       },
       {
-         "adiv": "Cyborgs",
+         "adiv": "BOTNET SQUADRON",
          "desc": [
             {
                "name": "DSS",
@@ -143695,6 +143805,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12811
@@ -143732,6 +143846,10 @@
             {
                "name": "Heavy SEAF Presence",
                "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12819
@@ -143749,6 +143867,10 @@
             {
                "name": "Heavy SEAF Presence",
                "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "THE INCINERATION CORPS",
@@ -143783,6 +143905,10 @@
             {
                "name": "Heavy SEAF Presence",
                "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12828
@@ -143791,6 +143917,16 @@
          "hp": 29353,
          "pl": 20300,
          "r": 6.9444447,
+         "desc": [
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            },
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
          "eind": 12830
       },
       {
@@ -159435,6 +159571,16 @@
          "eind": 11806
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12680
+      },
+      {
          "t": 23,
          "regions": {
             "FORTITUDE": {
@@ -159588,6 +159734,10 @@
       {
          "adiv": "Cyborgs",
          "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
@@ -187152,6 +187302,38 @@
       {
          "pl": 1000,
          "eind": 13070
+      },
+      {
+         "pl": 1100,
+         "eind": 13071
+      },
+      {
+         "pl": 600,
+         "eind": 13072
+      },
+      {
+         "pl": 900,
+         "eind": 13075
+      },
+      {
+         "pl": 1200,
+         "eind": 13077
+      },
+      {
+         "pl": 1000,
+         "eind": 13078
+      },
+      {
+         "pl": 1100,
+         "eind": 13080
+      },
+      {
+         "pl": 1000,
+         "eind": 13081
+      },
+      {
+         "pl": 1300,
+         "eind": 13085
       }
    ],
    "216": [
@@ -279793,6 +279975,46 @@
       {
          "pl": 400,
          "eind": 13068
+      },
+      {
+         "pl": 300,
+         "eind": 13071
+      },
+      {
+         "pl": 400,
+         "eind": 13072
+      },
+      {
+         "pl": 300,
+         "eind": 13073
+      },
+      {
+         "pl": 600,
+         "eind": 13075
+      },
+      {
+         "pl": 700,
+         "eind": 13076
+      },
+      {
+         "pl": 600,
+         "eind": 13077
+      },
+      {
+         "pl": 400,
+         "eind": 13078
+      },
+      {
+         "pl": 500,
+         "eind": 13080
+      },
+      {
+         "pl": 400,
+         "eind": 13081
+      },
+      {
+         "pl": 500,
+         "eind": 13085
       }
    ],
    "78": [
@@ -337380,6 +337602,11 @@
             }
          ],
          "eind": 13064
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13081
       }
    ],
    "153": [
@@ -340419,6 +340646,24 @@
       {
          "pl": "<10",
          "eind": 12948
+      },
+      {
+         "adiv": "SEAFPresence",
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 13083
       }
    ],
    "155": [
@@ -341141,6 +341386,11 @@
             }
          ],
          "eind": 13063
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13082
       }
    ],
    "197": [
@@ -344502,6 +344752,10 @@
             }
          ],
          "eind": 13056
+      },
+      {
+         "pl": 100,
+         "eind": 13081
       }
    ],
    "112": [
@@ -375261,6 +375515,24 @@
          "eind": 12648
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12649
+      },
+      {
          "pl": 2000,
          "r": 0.0,
          "regions": {
@@ -375927,6 +376199,10 @@
             {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12683
@@ -375963,6 +376239,12 @@
       },
       {
          "pl": 2100,
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
          "regions": {
             "BLACKVEIN MINES": {
                "index": 0,
@@ -376487,6 +376769,10 @@
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
             },
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
             }
@@ -376561,6 +376847,10 @@
             {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "CYBORGS",
@@ -376997,6 +377287,10 @@
             {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "CYBORGS",
@@ -393020,6 +393314,20 @@
          "eind": 12802
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12803
+      },
+      {
          "pl": 700,
          "eind": 12805
       },
@@ -393033,8 +393341,17 @@
       },
       {
          "adiv": "",
-         "desc": [],
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
          "eind": 12809
+      },
+      {
+         "desc": [],
+         "eind": 12811
       },
       {
          "pl": 1200,
@@ -393057,6 +393374,7 @@
       },
       {
          "r": 5.5555553,
+         "adiv": "",
          "eind": 12817
       },
       {
@@ -393068,7 +393386,6 @@
          "eind": 12819
       },
       {
-         "adiv": "",
          "desc": [],
          "eind": 12821
       },
@@ -393146,6 +393463,20 @@
          "eind": 12885
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12886
+      },
+      {
          "r": 9.722222,
          "eind": 12887
       },
@@ -393154,8 +393485,18 @@
          "eind": 12889
       },
       {
-         "desc": [],
+         "adiv": "",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
          "eind": 12891
+      },
+      {
+         "desc": [],
+         "eind": 12892
       },
       {
          "pl": 400,
@@ -393432,6 +393773,26 @@
       {
          "pl": 100,
          "eind": 13066
+      },
+      {
+         "pl": 200,
+         "eind": 13071
+      },
+      {
+         "pl": 100,
+         "eind": 13072
+      },
+      {
+         "pl": "<10",
+         "eind": 13073
+      },
+      {
+         "pl": 100,
+         "eind": 13075
+      },
+      {
+         "pl": 200,
+         "eind": 13085
       }
    ],
    "203": [
@@ -406798,6 +407159,26 @@
       {
          "pl": 100,
          "eind": 13066
+      },
+      {
+         "pl": "<10",
+         "eind": 13072
+      },
+      {
+         "pl": 100,
+         "eind": 13074
+      },
+      {
+         "pl": "<10",
+         "eind": 13076
+      },
+      {
+         "pl": 100,
+         "eind": 13077
+      },
+      {
+         "pl": 200,
+         "eind": 13085
       }
    ],
    "114": [
@@ -463841,6 +464222,18 @@
       {
          "pl": 200,
          "eind": 13068
+      },
+      {
+         "pl": 100,
+         "eind": 13072
+      },
+      {
+         "pl": 200,
+         "eind": 13077
+      },
+      {
+         "pl": 300,
+         "eind": 13085
       }
    ],
    "160": [
@@ -571891,6 +572284,257 @@
             }
          },
          "eind": 13070
+      },
+      {
+         "hp": 1371286,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 187627
+            }
+         },
+         "eind": 13071
+      },
+      {
+         "hp": 1423469,
+         "pl": 2600,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 208345
+            }
+         },
+         "eind": 13072
+      },
+      {
+         "hp": 1427561,
+         "pl": 2300,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 210071
+            }
+         },
+         "eind": 13073
+      },
+      {
+         "hp": 1428555,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 210622
+            }
+         },
+         "eind": 13074
+      },
+      {
+         "hp": 1438778,
+         "pl": 3600,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 215908
+            }
+         },
+         "eind": 13075
+      },
+      {
+         "hp": 1442098,
+         "pl": 4000,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 217773
+            }
+         },
+         "eind": 13076
+      },
+      {
+         "hp": 1449485,
+         "pl": 3700,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 221691
+            }
+         },
+         "eind": 13077
+      },
+      {
+         "hp": 1453479,
+         "pl": 3300,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 223882
+            }
+         },
+         "eind": 13078
+      },
+      {
+         "hp": 1454728,
+         "pl": 3600,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 224396
+            }
+         },
+         "eind": 13080
+      },
+      {
+         "hp": 1455767,
+         "pl": 3300,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 224808
+            }
+         },
+         "eind": 13081
+      },
+      {
+         "hp": 1458907,
+         "pl": 3900,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 226035
+            }
+         },
+         "eind": 13085
       }
    ],
    "214": [
@@ -637860,6 +638504,10 @@
          "adiv": "JetBrigade",
          "desc": [
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
             }
@@ -637936,8 +638584,17 @@
          "eind": 12935
       },
       {
-         "desc": [],
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
          "eind": 12939
+      },
+      {
+         "desc": [],
+         "eind": 12940
       },
       {
          "r": 4.1666665,
@@ -638026,6 +638683,24 @@
       {
          "pl": "<10",
          "eind": 13045
+      },
+      {
+         "pl": 100,
+         "eind": 13081
+      },
+      {
+         "adiv": "FireBots",
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 13084
+      },
+      {
+         "r": 5.5555553,
+         "eind": 13085
       }
    ],
    "157": [
@@ -653704,8 +654379,22 @@
          "eind": 12721
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12862
+      },
+      {
          "adiv": "JetBrigade",
          "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
             {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
@@ -653721,6 +654410,31 @@
       {
          "r": 6.9444447,
          "eind": 12889
+      },
+      {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12995
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12996
+      },
+      {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 13028
       },
       {
          "t": 49,
@@ -653789,6 +654503,156 @@
             }
          },
          "eind": 13070
+      },
+      {
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 999398
+            }
+         },
+         "eind": 13071
+      },
+      {
+         "pl": 200,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 998020
+            }
+         },
+         "eind": 13072
+      },
+      {
+         "pl": 100,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 997941
+            }
+         },
+         "eind": 13073
+      },
+      {
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 997931
+            }
+         },
+         "eind": 13074
+      },
+      {
+         "pl": 200,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 997684
+            }
+         },
+         "eind": 13075
+      },
+      {
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 997575
+            }
+         },
+         "eind": 13076
+      },
+      {
+         "pl": 300,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 997286
+            }
+         },
+         "eind": 13077
+      },
+      {
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 997161
+            }
+         },
+         "eind": 13078
+      },
+      {
+         "pl": 400,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 997110
+            }
+         },
+         "eind": 13080
+      },
+      {
+         "pl": 500,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 997076
+            }
+         },
+         "eind": 13081
+      },
+      {
+         "pl": 800,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 996892
+            }
+         },
+         "eind": 13085
       }
    ],
    "198": [
@@ -671536,6 +672400,20 @@
          "eind": 12648
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12649
+      },
+      {
          "pl": 12300,
          "r": 0.0,
          "regions": {
@@ -671609,6 +672487,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "DSS",
@@ -671797,6 +672679,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "regions": {
@@ -671839,6 +672725,16 @@
       {
          "pl": 100,
          "eind": 12676
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12678
       },
       {
          "pl": 200,
@@ -671885,11 +672781,29 @@
          "eind": 12752
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12777
+      },
+      {
          "adiv": "JetBrigade",
          "desc": [
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "THE JET BRIGADE",
@@ -672024,11 +672938,24 @@
          "adiv": "",
          "desc": [
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
             }
          ],
          "eind": 12801
+      },
+      {
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12802
       },
       {
          "adiv": "Cyborgs",
@@ -672076,8 +673003,11 @@
          "eind": 12810
       },
       {
-         "pl": 200,
          "adiv": "",
+         "eind": 12811
+      },
+      {
+         "pl": 200,
          "desc": [
             {
                "name": "THE JET BRIGADE",
@@ -672140,8 +673070,22 @@
          "eind": 12843
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12863
+      },
+      {
          "adiv": "FireBots",
          "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
             {
                "name": "THE INCINERATION CORPS",
                "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
@@ -672152,6 +673096,15 @@
       {
          "adiv": "",
          "eind": 12878
+      },
+      {
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 12885
       },
       {
          "desc": [],
@@ -672222,6 +673175,22 @@
       {
          "pl": 300,
          "eind": 13068
+      },
+      {
+         "pl": 100,
+         "eind": 13072
+      },
+      {
+         "pl": 200,
+         "eind": 13075
+      },
+      {
+         "pl": 300,
+         "eind": 13077
+      },
+      {
+         "pl": 400,
+         "eind": 13085
       }
    ],
    "199": [
@@ -701079,6 +702048,21 @@
          "eind": 12809
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12847
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 12861
+      },
+      {
          "adiv": "Cyborgs",
          "desc": [
             {
@@ -701092,6 +702076,21 @@
          "adiv": "",
          "desc": [],
          "eind": 12972
+      },
+      {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12995
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13026
       },
       {
          "adiv": "Cyborgs",
@@ -719475,11 +720474,15 @@
          "eind": 12662
       },
       {
-         "adiv": "Cyborgs",
+         "adiv": "BOTNET SQUADRON",
          "desc": [
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12669
@@ -719558,6 +720561,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "DSS",
@@ -719745,6 +720752,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "regions": {
@@ -720266,12 +721277,21 @@
       },
       {
          "adiv": "",
-         "desc": [],
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
          "eind": 12760
       },
       {
          "adiv": "Cyborgs",
          "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
@@ -720281,7 +721301,12 @@
       },
       {
          "adiv": "",
-         "desc": [],
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
          "eind": 12763
       },
       {
@@ -720291,6 +721316,10 @@
       {
          "pl": 300,
          "eind": 12777
+      },
+      {
+         "desc": [],
+         "eind": 12778
       },
       {
          "r": 6.9444447,
@@ -720338,14 +721367,38 @@
          "eind": 12819
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12847
+      },
+      {
          "adiv": "JetBrigade",
          "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
             {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
             }
          ],
          "eind": 12857
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 12861
       },
       {
          "adiv": "Cyborgs",
@@ -720363,6 +721416,9 @@
       },
       {
          "adiv": "",
+         "eind": 12888
+      },
+      {
          "desc": [
             {
                "name": "THE JET BRIGADE",
@@ -746932,6 +747988,19 @@
          "adiv": "",
          "desc": [],
          "eind": 13063
+      },
+      {
+         "pl": "<10",
+         "eind": 13072
+      },
+      {
+         "pl": 100,
+         "eind": 13073
+      },
+      {
+         "pl": 300,
+         "r": 5.5555553,
+         "eind": 13085
       }
    ],
    "240": [
@@ -757467,6 +758536,40 @@
       {
          "pl": 200,
          "eind": 13068
+      },
+      {
+         "pl": 100,
+         "eind": 13072
+      },
+      {
+         "pl": 200,
+         "eind": 13077
+      },
+      {
+         "pl": 300,
+         "eind": 13080
+      },
+      {
+         "pl": 200,
+         "eind": 13081
+      },
+      {
+         "adiv": "SEAFPresence",
+         "desc": [
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 13083
+      },
+      {
+         "adiv": "",
+         "eind": 13084
+      },
+      {
+         "pl": 500,
+         "eind": 13085
       }
    ],
    "243": [
@@ -762838,6 +763941,11 @@
             }
          ],
          "eind": 13063
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13082
       }
    ],
    "244": [
@@ -771618,7 +772726,7 @@
          "eind": 12980
       },
       {
-         "adiv": "Cyborgs",
+         "adiv": "BOTNET SQUADRON",
          "desc": [
             {
                "name": "THE INCINERATION CORPS",
@@ -771631,6 +772739,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12981
@@ -771647,6 +772759,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "regions": {
@@ -771684,6 +772800,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12994
@@ -777215,11 +778335,15 @@
          "eind": 12906
       },
       {
-         "adiv": "Cyborgs",
+         "adiv": "BOTNET SQUADRON",
          "desc": [
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12907
@@ -777581,6 +778705,55 @@
          "hp": 787586,
          "pl": 100,
          "eind": 13070
+      },
+      {
+         "hp": 742204,
+         "eind": 13071
+      },
+      {
+         "hp": 636862,
+         "eind": 13072
+      },
+      {
+         "hp": 626874,
+         "eind": 13073
+      },
+      {
+         "hp": 624367,
+         "pl": "<10",
+         "eind": 13074
+      },
+      {
+         "hp": 597034,
+         "pl": 100,
+         "eind": 13075
+      },
+      {
+         "hp": 587087,
+         "eind": 13076
+      },
+      {
+         "hp": 567135,
+         "eind": 13077
+      },
+      {
+         "hp": 557099,
+         "eind": 13078
+      },
+      {
+         "hp": 554580,
+         "pl": 200,
+         "eind": 13080
+      },
+      {
+         "hp": 552046,
+         "pl": 400,
+         "eind": 13081
+      },
+      {
+         "hp": 544163,
+         "pl": 800,
+         "eind": 13085
       }
    ],
    "166": [
@@ -792483,6 +793656,46 @@
       {
          "pl": 1000,
          "eind": 13070
+      },
+      {
+         "pl": 1100,
+         "eind": 13071
+      },
+      {
+         "pl": 900,
+         "eind": 13072
+      },
+      {
+         "pl": 600,
+         "eind": 13073
+      },
+      {
+         "pl": 700,
+         "eind": 13074
+      },
+      {
+         "pl": 1100,
+         "eind": 13075
+      },
+      {
+         "pl": 1200,
+         "eind": 13077
+      },
+      {
+         "pl": 1000,
+         "eind": 13078
+      },
+      {
+         "pl": 1200,
+         "eind": 13080
+      },
+      {
+         "pl": 1100,
+         "eind": 13081
+      },
+      {
+         "pl": 1300,
+         "eind": 13085
       }
    ],
    "201": [
@@ -797632,6 +798845,22 @@
       {
          "pl": 200,
          "eind": 13068
+      },
+      {
+         "pl": 100,
+         "eind": 13071
+      },
+      {
+         "pl": "<10",
+         "eind": 13073
+      },
+      {
+         "pl": 100,
+         "eind": 13077
+      },
+      {
+         "pl": 200,
+         "eind": 13085
       }
    ],
    "245": [
@@ -800576,6 +801805,17 @@
       },
       {
          "r": 0.0,
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
          "regions": {
             "MIRAGE": {
                "index": 0,
@@ -800741,6 +801981,16 @@
          "eind": 12891
       },
       {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 12893
+      },
+      {
          "pl": "<10",
          "eind": 12900
       },
@@ -800757,7 +802007,6 @@
          "eind": 12956
       },
       {
-         "adiv": "",
          "desc": [],
          "eind": 12961
       },
@@ -800880,6 +802129,26 @@
       {
          "pl": 300,
          "eind": 13070
+      },
+      {
+         "pl": 200,
+         "eind": 13071
+      },
+      {
+         "pl": 100,
+         "eind": 13072
+      },
+      {
+         "pl": 200,
+         "eind": 13075
+      },
+      {
+         "pl": 300,
+         "eind": 13081
+      },
+      {
+         "pl": 400,
+         "eind": 13085
       }
    ],
    "246": [
@@ -810804,6 +812073,20 @@
          "eind": 12731
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12732
+      },
+      {
          "t": 23,
          "regions": {
             "ONSEN": {
@@ -811088,6 +812371,10 @@
          "eind": 12766
       },
       {
+         "adiv": "",
+         "eind": 12767
+      },
+      {
          "pl": "<10",
          "eind": 12777
       },
@@ -811167,6 +812454,15 @@
          "eind": 12813
       },
       {
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 12816
+      },
+      {
          "r": 2.7777777,
          "eind": 12817
       },
@@ -811207,6 +812503,20 @@
          "eind": 12884
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12895
+      },
+      {
          "pl": 300,
          "eind": 12901
       },
@@ -811223,8 +812533,18 @@
          "eind": 12904
       },
       {
-         "desc": [],
+         "adiv": "",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
          "eind": 12905
+      },
+      {
+         "desc": [],
+         "eind": 12906
       },
       {
          "pl": 100,
@@ -812336,6 +813656,352 @@
             }
          },
          "eind": 13070
+      },
+      {
+         "pl": 1100,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 97405
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13071
+      },
+      {
+         "pl": 800,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99535
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13072
+      },
+      {
+         "pl": 700,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99684
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13073
+      },
+      {
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99744
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13074
+      },
+      {
+         "pl": 1300,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99997
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13075
+      },
+      {
+         "pl": 1400,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99998
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13076
+      },
+      {
+         "pl": 1100,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13077
+      },
+      {
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99992
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13078
+      },
+      {
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "eind": 13079
+      },
+      {
+         "pl": 1400,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99998
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13080
+      },
+      {
+         "pl": 4400,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99995
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13081
+      },
+      {
+         "pl": 11600,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 98807
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13085
       }
    ],
    "247": [
@@ -818261,6 +819927,34 @@
       {
          "pl": 1400,
          "eind": 13070
+      },
+      {
+         "pl": 900,
+         "eind": 13071
+      },
+      {
+         "pl": 300,
+         "eind": 13072
+      },
+      {
+         "pl": 400,
+         "eind": 13075
+      },
+      {
+         "pl": 300,
+         "eind": 13076
+      },
+      {
+         "pl": 400,
+         "eind": 13080
+      },
+      {
+         "pl": 300,
+         "eind": 13081
+      },
+      {
+         "pl": 400,
+         "eind": 13085
       }
    ],
    "117": [
@@ -903912,6 +905606,18 @@
       {
          "pl": "<10",
          "eind": 13070
+      },
+      {
+         "pl": 100,
+         "eind": 13071
+      },
+      {
+         "pl": "<10",
+         "eind": 13072
+      },
+      {
+         "pl": 100,
+         "eind": 13077
       }
    ],
    "91": [
@@ -913394,6 +915100,14 @@
       {
          "pl": 100,
          "eind": 13066
+      },
+      {
+         "pl": "<10",
+         "eind": 13073
+      },
+      {
+         "pl": 100,
+         "eind": 13076
       }
    ],
    "94": [
@@ -957719,6 +959433,26 @@
       {
          "pl": 300,
          "eind": 13070
+      },
+      {
+         "pl": 400,
+         "eind": 13071
+      },
+      {
+         "pl": 200,
+         "eind": 13072
+      },
+      {
+         "pl": 100,
+         "eind": 13074
+      },
+      {
+         "pl": 200,
+         "eind": 13075
+      },
+      {
+         "pl": 300,
+         "eind": 13078
       }
    ],
    "219": [
@@ -970500,6 +972234,58 @@
       {
          "hp": 495982,
          "eind": 13070
+      },
+      {
+         "hp": 492148,
+         "pl": 700,
+         "eind": 13071
+      },
+      {
+         "hp": 483272,
+         "pl": 400,
+         "eind": 13072
+      },
+      {
+         "hp": 482567,
+         "pl": 300,
+         "eind": 13073
+      },
+      {
+         "hp": 482380,
+         "eind": 13074
+      },
+      {
+         "hp": 480388,
+         "pl": 500,
+         "eind": 13075
+      },
+      {
+         "hp": 479737,
+         "eind": 13076
+      },
+      {
+         "hp": 478356,
+         "eind": 13077
+      },
+      {
+         "hp": 477587,
+         "pl": 600,
+         "eind": 13078
+      },
+      {
+         "hp": 477371,
+         "pl": 700,
+         "eind": 13080
+      },
+      {
+         "hp": 477123,
+         "pl": 800,
+         "eind": 13081
+      },
+      {
+         "hp": 476169,
+         "pl": 1300,
+         "eind": 13085
       }
    ],
    "141": [
@@ -971079,6 +972865,94 @@
       {
          "pl": 900,
          "eind": 13070
+      },
+      {
+         "pl": 1600,
+         "eind": 13071
+      },
+      {
+         "pl": 900,
+         "eind": 13072
+      },
+      {
+         "pl": 800,
+         "eind": 13073
+      },
+      {
+         "pl": 1100,
+         "regions": {
+            "WORKSONG": {
+               "index": 1,
+               "name": "WORKSONG",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SEVERITY": {
+               "index": 2,
+               "name": "SEVERITY",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            },
+            "Unnamed": {
+               "index": 141,
+               "name": "Unnamed",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13075
+      },
+      {
+         "pl": 1200,
+         "eind": 13076
+      },
+      {
+         "pl": 1300,
+         "eind": 13077
+      },
+      {
+         "pl": 1400,
+         "eind": 13080
+      },
+      {
+         "pl": 1600,
+         "eind": 13081
+      },
+      {
+         "pl": 2500,
+         "regions": {
+            "WORKSONG": {
+               "index": 1,
+               "name": "WORKSONG",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 199978
+            },
+            "SEVERITY": {
+               "index": 2,
+               "name": "SEVERITY",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            },
+            "Unnamed": {
+               "index": 141,
+               "name": "Unnamed",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13085
       }
    ],
    "142": [
@@ -977341,6 +979215,50 @@
       {
          "hp": 1632742,
          "eind": 13070
+      },
+      {
+         "hp": 1632482,
+         "eind": 13071
+      },
+      {
+         "hp": 1631839,
+         "eind": 13072
+      },
+      {
+         "hp": 1631790,
+         "eind": 13073
+      },
+      {
+         "hp": 1631785,
+         "eind": 13074
+      },
+      {
+         "hp": 1631688,
+         "eind": 13075
+      },
+      {
+         "hp": 1631650,
+         "eind": 13076
+      },
+      {
+         "hp": 1631542,
+         "eind": 13077
+      },
+      {
+         "hp": 1631498,
+         "eind": 13078
+      },
+      {
+         "hp": 1631491,
+         "eind": 13080
+      },
+      {
+         "hp": 1631479,
+         "eind": 13081
+      },
+      {
+         "hp": 1631441,
+         "eind": 13085
       }
    ],
    "186": [
@@ -991850,6 +993768,149 @@
             }
          },
          "eind": 13070
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 396675
+            }
+         },
+         "eind": 13071
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 396155
+            }
+         },
+         "eind": 13072
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 396103
+            }
+         },
+         "eind": 13073
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 396081
+            }
+         },
+         "eind": 13074
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 396018
+            }
+         },
+         "eind": 13075
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 395973
+            }
+         },
+         "eind": 13076
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 395935
+            }
+         },
+         "eind": 13077
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 395898
+            }
+         },
+         "eind": 13078
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 395887
+            }
+         },
+         "eind": 13080
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 395884
+            }
+         },
+         "eind": 13081
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 395852
+            }
+         },
+         "eind": 13085
       }
    ],
    "227": [
@@ -1012906,6 +1014967,18 @@
       {
          "pl": 200,
          "eind": 13066
+      },
+      {
+         "pl": 300,
+         "eind": 13071
+      },
+      {
+         "pl": 100,
+         "eind": 13072
+      },
+      {
+         "pl": 200,
+         "eind": 13077
       }
    ],
    "42": [
@@ -1013745,6 +1015818,10 @@
                "desc": "One of 3 Maximum Security Cities. Impregnable to Tyranny; the future of the Federation."
             },
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
             }
@@ -1013757,6 +1015834,10 @@
             {
                "name": "NEW ASPIRATION CITY",
                "desc": "One of 3 Maximum Security Cities. Impregnable to Tyranny; the future of the Federation."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "CYBORGS",
@@ -1045606,6 +1047687,18 @@
       {
          "pl": 100,
          "eind": 13068
+      },
+      {
+         "pl": "<10",
+         "eind": 13072
+      },
+      {
+         "pl": 100,
+         "eind": 13075
+      },
+      {
+         "pl": 200,
+         "eind": 13085
       }
    ],
    "61": [
@@ -1050938,6 +1053031,25 @@
       {
          "pl": 700,
          "r": 9.722222,
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
          "eind": 12830
       },
       {
@@ -1050956,6 +1053068,10 @@
             {
                "name": "THE INCINERATION CORPS",
                "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "DSS",
@@ -1050984,6 +1053100,10 @@
             {
                "name": "THE INCINERATION CORPS",
                "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "DSS",
@@ -1077373,6 +1079493,10 @@
             }
          ],
          "eind": 13056
+      },
+      {
+         "pl": 100,
+         "eind": 13085
       }
    ],
    "252": [
@@ -1092922,11 +1095046,15 @@
          "eind": 12940
       },
       {
-         "adiv": "JetBrigade",
+         "adiv": "BOTNET SQUADRON",
          "desc": [
             {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12941
@@ -1093070,6 +1095198,10 @@
             {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "THE INCINERATION CORPS",
@@ -1093333,6 +1095465,56 @@
       {
          "pl": 1500,
          "eind": 13070
+      },
+      {
+         "pl": 1800,
+         "eind": 13071
+      },
+      {
+         "pl": 900,
+         "eind": 13072
+      },
+      {
+         "pl": 700,
+         "eind": 13073
+      },
+      {
+         "pl": 600,
+         "eind": 13074
+      },
+      {
+         "pl": 1100,
+         "eind": 13075
+      },
+      {
+         "pl": 1200,
+         "eind": 13076
+      },
+      {
+         "pl": 1400,
+         "eind": 13077
+      },
+      {
+         "pl": 1700,
+         "eind": 13080
+      },
+      {
+         "pl": 2700,
+         "eind": 13081
+      },
+      {
+         "adiv": "SEAFPresence",
+         "desc": [
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 13082
+      },
+      {
+         "pl": 6000,
+         "eind": 13085
       }
    ],
    "109": [
@@ -1094347,6 +1096529,10 @@
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
             },
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "THE INCINERATION CORPS",
                "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
             }
@@ -1094359,6 +1096545,10 @@
             {
                "name": "THE JET BRIGADE",
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             },
             {
                "name": "THE INCINERATION CORPS",
@@ -1094387,6 +1096577,10 @@
                "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
             },
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "THE INCINERATION CORPS",
                "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
             },
@@ -1094408,6 +1096602,89 @@
       {
          "pl": 22800,
          "eind": 13070
+      },
+      {
+         "pl": 27100,
+         "eind": 13071
+      },
+      {
+         "pl": 17300,
+         "eind": 13072
+      },
+      {
+         "pl": 15700,
+         "eind": 13073
+      },
+      {
+         "pl": 15600,
+         "eind": 13074
+      },
+      {
+         "pl": 22100,
+         "eind": 13075
+      },
+      {
+         "pl": 23900,
+         "eind": 13076
+      },
+      {
+         "pl": 25200,
+         "eind": 13077
+      },
+      {
+         "pl": 24600,
+         "t": 16,
+         "eind": 13078
+      },
+      {
+         "dss": "",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 13079
+      },
+      {
+         "pl": 26700,
+         "r": 4.1666665,
+         "eind": 13080
+      },
+      {
+         "pl": 16100,
+         "adiv": "",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 13081
+      },
+      {
+         "pl": 4800,
+         "eind": 13085
       }
    ],
    "110": [
@@ -1101131,6 +1103408,24 @@
          "eind": 12647
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12649
+      },
+      {
          "pl": 2100,
          "regions": {
             "CONVENIENCE": {
@@ -1101362,6 +1103657,10 @@
                "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
             },
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "DSS",
                "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
             }
@@ -1101507,6 +1103806,10 @@
             {
                "name": "THE INCINERATION CORPS",
                "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "regions": {
@@ -1101645,6 +1103948,10 @@
             {
                "name": "THE INCINERATION CORPS",
                "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12683
@@ -1101674,6 +1103981,12 @@
       },
       {
          "pl": 1700,
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
          "eind": 12686
       },
       {
@@ -1102068,6 +1104381,16 @@
          "eind": 12996
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12997
+      },
+      {
          "r": 9.722222,
          "eind": 12999
       },
@@ -1102091,6 +1104414,10 @@
          "pl": 34200,
          "dss": "DSS Here",
          "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
             {
                "name": "DSS",
                "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
@@ -1102327,7 +1104654,12 @@
          "hp": 24111,
          "pl": 15800,
          "dss": "",
-         "desc": [],
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
          "eind": 13034
       },
       {
@@ -1102376,6 +1104708,26 @@
       {
          "pl": 400,
          "eind": 13068
+      },
+      {
+         "pl": 100,
+         "eind": 13072
+      },
+      {
+         "pl": 200,
+         "eind": 13077
+      },
+      {
+         "pl": 100,
+         "eind": 13078
+      },
+      {
+         "pl": 200,
+         "eind": 13080
+      },
+      {
+         "pl": 300,
+         "eind": 13085
       }
    ],
    "111": [
@@ -1106982,6 +1109334,16 @@
          "eind": 11806
       },
       {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 12680
+      },
+      {
          "t": 23,
          "eind": 12684
       },
@@ -1107005,6 +1109367,10 @@
       {
          "adiv": "Cyborgs",
          "desc": [
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
@@ -1107080,6 +1109446,10 @@
          "dss": "DSS Here",
          "desc": [
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
             },
@@ -1107124,7 +1109494,7 @@
       {
          "hp": 776588,
          "pl": 18800,
-         "adiv": "Cyborgs",
+         "adiv": "BOTNET SQUADRON",
          "desc": [
             {
                "name": "DSS",
@@ -1107133,6 +1109503,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12735
@@ -1107259,6 +1109633,10 @@
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
             },
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "Heavy SEAF Presence",
                "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
             }
@@ -1107292,6 +1109670,10 @@
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
             },
             {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
                "name": "Heavy SEAF Presence",
                "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
             }
@@ -1107314,6 +1109696,10 @@
             {
                "name": "CYBORGS",
                "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
             }
          ],
          "eind": 12791
@@ -1180377,6 +1182763,52 @@
       {
          "hp": 789811,
          "eind": 13070
+      },
+      {
+         "hp": 789145,
+         "eind": 13071
+      },
+      {
+         "hp": 787494,
+         "eind": 13072
+      },
+      {
+         "hp": 787294,
+         "eind": 13073
+      },
+      {
+         "hp": 787244,
+         "eind": 13074
+      },
+      {
+         "hp": 786632,
+         "pl": 200,
+         "eind": 13075
+      },
+      {
+         "hp": 786426,
+         "pl": 100,
+         "eind": 13076
+      },
+      {
+         "hp": 786033,
+         "eind": 13077
+      },
+      {
+         "hp": 785828,
+         "eind": 13078
+      },
+      {
+         "hp": 785792,
+         "eind": 13080
+      },
+      {
+         "hp": 785743,
+         "eind": 13081
+      },
+      {
+         "hp": 785585,
+         "eind": 13085
       }
    ],
    "137": [
@@ -1209782,6 +1212214,18 @@
       {
          "pl": 100,
          "eind": 13050
+      },
+      {
+         "pl": "<10",
+         "eind": 13072
+      },
+      {
+         "pl": 100,
+         "eind": 13075
+      },
+      {
+         "pl": 200,
+         "eind": 13085
       }
    ],
    "177": [
@@ -1221872,6 +1224316,10 @@
       {
          "pl": "<10",
          "eind": 13044
+      },
+      {
+         "pl": 100,
+         "eind": 13085
       }
    ],
    "225": [

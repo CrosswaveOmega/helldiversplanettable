@@ -20876,3 +20876,28 @@ Dispatch: MAJOR ORDER WON. Helldivers secured both *X-45* and BEKVAM III, shatte
 Major Order | [A3-12-6](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-6) INCANDESCENT WRATH-SCHEDULED VENGEANCE is won | Objective: Hold *Bekvam III* and *X-45* (2026-12-25 18:00  UTC)<br/>
  Region Decay: 0.0 on Charon Prime's MASKIN region
  (2026-12-25 18:00  UTC)<br/>
+DSS effect EAGLE STORM ends (2026-12-25 22:32  UTC)<br/>
+
+### Day: #1053
+*Alathfar XI* Region 0 UNNAMED City is besieged by Human (2026-12-26 10:06  UTC)<br/>
+*Vega Bay* Region 2 SAPPORO Town is besieged by Human (2026-12-26 10:21  UTC)<br/>
+*Alathfar XI* Region 1 WORKSONG Town is besieged by Human (2026-12-26 13:07  UTC)<br/>
+*Dolph* defense is won (2026-12-26 17:13  UTC)<br/>
+DSS deploys to *Vega Bay* of the Ymir sector (2026-12-26 17:14  UTC)<br/>
+Dispatch: A NEW YEAR'S STORY. Citizen Clara resolved to raise her Citizenship Classification before February. Spotting a coworker wearing an unauthorized scarf—a textbook indicator of dissident sympathies—Clara filed a report with the Ministry of Unity before lunch. Her coworker was swiftly relocated for re-education, and Clara received a priority C-01 permit voucher, proving virtue is its own reward. (2026-12-26 17:15  UTC)<br/>
+ Decay: 1.5 on Dolph
+ (2026-12-26 17:15  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1Q leaves *Pöpli IX* (2026-12-26 17:33  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1R leaves *Dolph* (2026-12-26 17:33  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1Q deploys to *Julheim* (2026-12-26 17:34  UTC)<br/>
+Dispatch: BATTLEFIELD REPORT. Thanks to the successful defense of *Dolph*, SEAF forces along the western line are free to go on the offensive. Units from *Vandalon IV*, *Ingmar*, *Pöpli IX* and *Dolph* are now moving into position to support Helldivers in pushing the Automatons back. Graduates of the *Dolph* recruitment office's expedited, hands-on training program will be among the first to advance. Their certificates will be issued posthumously, if necessary. (2026-12-26 17:34  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1O leaves *Vandalon IV* (2026-12-26 17:34  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1P leaves *Ingmar* (2026-12-26 17:34  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1R deploys to *Mort* (2026-12-26 17:35  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1O deploys to *Ustotu* (2026-12-26 17:35  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1M leaves *Choepessa IV* (2026-12-26 17:38  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1I deploys to *Charbal-VII* (2026-12-26 17:38  UTC)<br/>
+Major Order | [A3-12-7](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-7) INCANDESCENT WRATH-SUPPLY SEVERANCE is issued | Objective: Complete 1,225,000 Missions on *Charon Prime*; liberate *Charbal-VII* (2026-12-26 18:25  UTC)<br/>
+ Decay: 2.0 on Charbal-VII, Choepessa IV
+ (2026-12-26 18:25  UTC)<br/>
+Dispatch: NEW MAJOR ORDER. Declassified intel reveals the soulless machines have constructed new Mega Factories beyond *Cyberstan*—facilities that mass-produce Armada fleets and synthesize fresh legions of Cyborgs to command the machine ranks. Helldivers are ordered to complete 1,225,000 Missions on CHARON PRIME—sabotaging Armada logistics to immediately enable faster Buzzard cooldowns—and liberate CHARBAL-VII to eradicate its Mega Factories. (2026-12-26 18:26  UTC)<br/>
