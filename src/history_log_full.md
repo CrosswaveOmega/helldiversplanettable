@@ -20901,3 +20901,31 @@ Major Order | [A3-12-7](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-7) IN
  Decay: 2.0 on Charbal-VII, Choepessa IV
  (2026-12-26 18:25  UTC)<br/>
 Dispatch: NEW MAJOR ORDER. Declassified intel reveals the soulless machines have constructed new Mega Factories beyond *Cyberstan*—facilities that mass-produce Armada fleets and synthesize fresh legions of Cyborgs to command the machine ranks. Helldivers are ordered to complete 1,225,000 Missions on CHARON PRIME—sabotaging Armada logistics to immediately enable faster Buzzard cooldowns—and liberate CHARBAL-VII to eradicate its Mega Factories. (2026-12-26 18:26  UTC)<br/>
+DSS deploys to *Charon Prime* of the Andromeda sector (2026-12-26 23:04  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1R leaves *Mort* (2026-12-26 23:04  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1P deploys to *Fury* (2026-12-26 23:05  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1R deploys to *Charbal-VII* (2026-12-26 23:05  UTC)<br/>
+Assault Division: PREDATOR STRAIN (Enemies) U1B leaves *Bore Rock* (2026-12-26 23:15  UTC)<br/>
+Assault Division: PREDATOR STRAIN (Enemies) U1A deploys to *Brilliance* (2026-12-26 23:16  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1H leaves *Brilliance* (2026-12-26 23:16  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1I deploys to *Heeth* (2026-12-26 23:16  UTC)<br/>
+Assault Division: NOXIOUS STRAIN (Enemies) U1D leaves *Luxuriant* (2026-12-26 23:16  UTC)<br/>
+Assault Division: NOXIOUS STRAIN (Enemies) U1G deploys to *Gatria* (2026-12-26 23:17  UTC)<br/>
+*Vega Bay* defense is failed (2026-12-26 23:40  UTC)<br/>
+↳ *Vega Bay* liberation campaign starts (2026-12-26 23:40  UTC)<br/>
+↳ *Vega Bay* Region 0 ONSEN Settlement siege has ended (2026-12-26 23:40  UTC)<br/>
+↳ *Vega Bay* Region 1 GIRI Town siege has ended (2026-12-26 23:40  UTC)<br/>
+Dispatch: NEW MAJOR ORDER. Declassified intel reveals the soulless machines have constructed new Mega Factories beyond *Cyberstan*—facilities that mass-produce Armada fleets and synthesize fresh legions of Cyborgs to command the machine ranks. Helldivers are ordered to complete 1,225,000 Missions on CHARON PRIME—sabotaging Armada logistics to enable faster Buzzard re-armaments—and liberate CHARBAL-VII to eradicate its Mega Factories. (2026-12-27 00:21  UTC)<br/>
+ Decay: 1.0 on Vega Bay<br/> Decay: 2.0 on Mox
+ (2026-12-27 00:21  UTC)<br/>
+DSS deploys to *Charbal-VII* of the Andromeda sector (2026-12-27 07:05  UTC)<br/>
+
+### Day: #1054
+*Alathfar XI* defense is failed (2026-12-27 12:40  UTC)<br/>
+↳ *Alathfar XI* liberation campaign starts (2026-12-27 12:40  UTC)<br/>
+↳ *Alathfar XI* Region 1 WORKSONG Town siege has ended (2026-12-27 12:40  UTC)<br/>
+↳ *Alathfar XI* Region 2 SEVERITY MegaCity siege has ended (2026-12-27 12:40  UTC)<br/>
+ Decay: 1.0 on Alathfar XI
+ (2026-12-27 14:00  UTC)<br/>
+Dispatch: BATTLEFIELD REPORT. Thanks to the successful defense of *Dolph*, SEAF forces along the western line are free to go on the offensive. Units from *Vandalon IV*, *Ingmar*, *Pöpli IX* and *Dolph* are now moving into position to support Helldivers in pushing the Automatons back. Graduates of the *Dolph* recruitment office's expedited, hands-on training program will be among the first to advance. Their certificates will be issued posthumously, if necessary. (2026-12-27 21:07  UTC)<br/>
+Dispatch: OBJECTIVE COMPLETE. With Armada supply convoys on *Charon Prime* crippled, the machines can no longer raid *Super Earth*'s forward munitions depots in the sector. Ordnance now reaches Buzzard bays uninterrupted, and Buzzard Bombers are re-arming faster as a result. Analysts expect the Armada to restore its convoys in time, so Helldivers are encouraged to make the most of the window. The Mega Factories on *Charbal-VII* remain the priority. (2026-12-27 21:22  UTC)<br/>
