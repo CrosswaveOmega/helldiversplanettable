@@ -20929,3 +20929,85 @@ DSS deploys to *Charbal-VII* of the Andromeda sector (2026-12-27 07:05  UTC)<br/
  (2026-12-27 14:00  UTC)<br/>
 Dispatch: BATTLEFIELD REPORT. Thanks to the successful defense of *Dolph*, SEAF forces along the western line are free to go on the offensive. Units from *Vandalon IV*, *Ingmar*, *Pöpli IX* and *Dolph* are now moving into position to support Helldivers in pushing the Automatons back. Graduates of the *Dolph* recruitment office's expedited, hands-on training program will be among the first to advance. Their certificates will be issued posthumously, if necessary. (2026-12-27 21:07  UTC)<br/>
 Dispatch: OBJECTIVE COMPLETE. With Armada supply convoys on *Charon Prime* crippled, the machines can no longer raid *Super Earth*'s forward munitions depots in the sector. Ordnance now reaches Buzzard bays uninterrupted, and Buzzard Bombers are re-arming faster as a result. Analysts expect the Armada to restore its convoys in time, so Helldivers are encouraged to make the most of the window. The Mega Factories on *Charbal-VII* remain the priority. (2026-12-27 21:22  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1A leaves *Pherkad Secundus* (2026-12-27 23:31  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1B deploys to *Polaris Prime* (2026-12-27 23:32  UTC)<br/>
+*Polaris Prime* of the Farsight sector is attacked by Terminids (2026-12-27 23:32  UTC)<br/>
+*Polaris Prime* Region 1 MOGO PLAINS Town is besieged by Human (2026-12-27 23:32  UTC)<br/>
+*X-45* of the Ymir sector is attacked by Automatons (2026-12-27 23:35  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1D leaves *Vega Bay* (2026-12-27 23:35  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1F leaves *Vega Bay* (2026-12-27 23:35  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1K deploys to *X-45* (2026-12-27 23:36  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1D deploys to *X-45* (2026-12-27 23:36  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1A leaves *Meissa* (2026-12-27 23:36  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1E deploys to *X-45* (2026-12-27 23:37  UTC)<br/>
+ Region Decay: 0.4 on Polaris Prime's VILHELMINA DOROTHEA FREDRIKA region<br/> Region Decay: 0.2 on Polaris Prime's MOGO PLAINS region<br/> Region Decay: 0.4 on Polaris Prime's KALASATAMA PORT region
+ (2026-12-28 00:00  UTC)<br/>
+ Region Decay: 0.4 on Polaris Prime's VILHELMINA DOROTHEA FREDRIKA region<br/> Region Decay: 0.2 on Polaris Prime's MOGO PLAINS region<br/> Region Decay: 0.4 on Polaris Prime's KALASATAMA PORT region
+ (2026-12-28 00:00  UTC)<br/>
+*Polaris Prime* Region 0 VILHELMINA DOROTHEA FREDRIKA City is besieged by Human (2026-12-28 07:42  UTC)<br/>
+Dispatch: A NEW YEAR'S STORY. After learning from a Ministry of Unity bulletin that high sick-day usage is a primary indicator of dissidence, Citizen Miller resolved to take zero sick days this year. Despite contracting a virulent colonial lung blight in early January, Miller bravely reported for 16-hour munitions shifts—expiring on the assembly line as an example of patriotic wellness for all. (2026-12-28 07:51  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1V leaves *Setia* (2026-12-28 08:09  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1L deploys to *Shete* (2026-12-28 08:10  UTC)<br/>
+Assault Division: VOTE SNATCHERS (Enemies) U1H leaves *New Stockholm* (2026-12-28 08:15  UTC)<br/>
+Assault Division: VOTE SNATCHERS (Enemies) U1G deploys to *Alairt III* (2026-12-28 08:16  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1N leaves *Heze Bay* (2026-12-28 08:18  UTC)<br/>
+*Hydrobius* of the Omega sector is attacked by Illuminates (2026-12-28 08:19  UTC)<br/>
+*Hydrobius* Region 0 GENERATORSVILLE City is besieged by Human (2026-12-28 08:19  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1K deploys to *Hydrobius* (2026-12-28 08:20  UTC)<br/>
+
+### Day: #1055
+ Decay: 1.5 on Heze Bay<br/> Decay: 0.0 on Hydrobius
+ (2026-12-28 09:00  UTC)<br/>
+ Region Decay: 0.4 on Hydrobius's GENERATORSVILLE region
+ (2026-12-28 09:00  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1N leaves *Mog* (2026-12-28 10:24  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1N deploys to *Valmox* (2026-12-28 10:25  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1E leaves *Martale* (2026-12-28 10:25  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1C deploys to *Marfark* (2026-12-28 10:26  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1F leaves *Meissa* (2026-12-28 10:27  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1H deploys to *Wasat* (2026-12-28 10:28  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1I leaves *Heeth* (2026-12-28 10:28  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1H deploys to *Brilliance* (2026-12-28 10:29  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1E leaves *Charon Prime* (2026-12-28 10:36  UTC)<br/>
+ Decay: 1.5 on Heeth<br/> Decay: 2.0 on Brilliance
+ (2026-12-28 10:36  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1F deploys to *Charbal-VII* (2026-12-28 10:38  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1B deploys to *Martale* (2026-12-28 10:38  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1C leaves *Choohe* (2026-12-28 10:50  UTC)<br/>
+ Decay: 2.0 on Charon Prime
+ (2026-12-28 10:50  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1G deploys to *Menkent* (2026-12-28 10:51  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1J leaves *Fury* (2026-12-28 10:51  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1M deploys to *Ustotu* (2026-12-28 10:52  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1S leaves *Valmox* (2026-12-28 10:54  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1M deploys to *Iro* (2026-12-28 10:55  UTC)<br/>
+↳ *Meissa* liberation campaign ends (2026-12-28 23:36  UTC)<br/>
+*X-45* defense is failed (2026-12-28 23:37  UTC)<br/>
+↳ *Wasat* liberation campaign ends (2026-12-28 23:37  UTC)<br/>
+ Decay: 1.5 on X-45
+ (2026-12-29 00:00  UTC)<br/>
+*Charbal-VII* Region 0 UTOPIA VAREN Settlement has fallen to Human (2026-12-29 06:14  UTC)<br/>
+
+### Day: #1056
+*Polaris Prime* Region 2 KALASATAMA PORT City is besieged by Human (2026-12-29 12:06  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1F leaves *Aesir Pass* (2026-12-29 14:12  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1A deploys to *Marfark* (2026-12-29 14:12  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1C leaves *Marfark* (2026-12-29 14:12  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1D leaves *X-45* (2026-12-29 14:12  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1N deploys to *Matar Bay* (2026-12-29 14:13  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1A deploys to *Wasat* (2026-12-29 14:13  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1H leaves *Brilliance* (2026-12-29 14:17  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1A deploys to *Bore Rock* (2026-12-29 14:17  UTC)<br/>
+ Decay: 2.0 on Aesir Pass, Matar Bay, Wasat<br/> Decay: 1.5 on Marfark
+ (2026-12-29 14:17  UTC)<br/>
+Dispatch: A NEW YEAR'S STORY. When Citizen Garrett overheard his roommate practicing "neuralese"—a synthetic machine-tongue associated with Automaton collectives—he did not hesitate to fulfill his New Year's resolution of heightened vigilance. Following his prompt report to the Ministry of Unity, Garrett was commended for civic purity and awarded his roommate's rationed living quarters. (2026-12-29 15:00  UTC)<br/>
+ Decay: 1.5 on Bore Rock, Brilliance
+ (2026-12-29 15:00  UTC)<br/>
+Dispatch: MAJOR ORDER WON. Through coordinated surgical strikes, the Helldivers successfully severed Automaton Armada logistics across CHARON PRIME, and made maximum use of the reduced cooldowns for the Buzzard Bomber to eradicate the enemy's Mega Factories on CHARBAL-VII. With the Armada's logistics shattered and their critical socialist manufacturing hubs thrown into disarray, preparations to deploy specialized peacekeeping Napalm and Nuke payloads have commenced. (2026-12-29 18:52  UTC)<br/>
+Major Order | [A3-12-7](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-7) INCANDESCENT WRATH-SUPPLY SEVERANCE is won | Objective: Complete 1,225,000 Missions on *Charon Prime*; liberate *Charbal-VII* (2026-12-29 18:52  UTC)<br/>
+*Charbal-VII* is liberated (2026-12-29 18:53  UTC)<br/>
+DSS deploys to *Charon Prime* of the Andromeda sector (2026-12-29 18:53  UTC)<br/>
+Major Order | [A3-12-8](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-8) INCANDESCENT WRATH-BRIEFING is issued | Objective: Liberate *Matar Bay* or *Wasat* (2026-12-29 19:07  UTC)<br/>
+ Decay: -1.0 on Julheim
+ (2026-12-29 19:07  UTC)<br/>
+Dispatch: NEW MAJOR ORDER. With *Super Earth* controlling sector fleet production, full rollout of the Buzzard Bomber nears completion. Helldivers are ordered to liberate MATAR BAY or WASAT to secure critical payload reserves: MATAR BAY holds vital Napalm materials, while WASAT possesses enriched Uranium for Mini-Nuke munitions. Whichever stronghold is secured will determine the specialized Buzzard payload manufactured for the fleet. (2026-12-29 19:08  UTC)<br/>
