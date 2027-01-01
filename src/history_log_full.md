@@ -21011,3 +21011,112 @@ Major Order | [A3-12-8](https://helldivers.wiki.gg/wiki/Major_Orders#A3-12-8) IN
  Decay: -1.0 on Julheim
  (2026-12-29 19:07  UTC)<br/>
 Dispatch: NEW MAJOR ORDER. With *Super Earth* controlling sector fleet production, full rollout of the Buzzard Bomber nears completion. Helldivers are ordered to liberate MATAR BAY or WASAT to secure critical payload reserves: MATAR BAY holds vital Napalm materials, while WASAT possesses enriched Uranium for Mini-Nuke munitions. Whichever stronghold is secured will determine the specialized Buzzard payload manufactured for the fleet. (2026-12-29 19:08  UTC)<br/>
+*Polaris Prime* defense is failed (2026-12-29 23:34  UTC)<br/>
+↳ *Polaris Prime* liberation campaign starts (2026-12-29 23:34  UTC)<br/>
+↳ *Polaris Prime* Region 0 VILHELMINA DOROTHEA FREDRIKA City siege has ended (2026-12-29 23:34  UTC)<br/>
+↳ *Polaris Prime* Region 2 KALASATAMA PORT City siege has ended (2026-12-29 23:34  UTC)<br/>
+ Decay: 1.0 on Polaris Prime
+ (2026-12-30 00:00  UTC)<br/>
+DSS deploys to *Vega Bay* of the Ymir sector (2026-12-30 03:07  UTC)<br/>
+*Vega Bay* Region 2 SAPPORO Town has fallen to Human (2026-12-30 05:16  UTC)<br/>
+Assault Division: CAUSTIC STRAIN (Enemies) U1C leaves *Partion* (2026-12-30 08:08  UTC)<br/>
+Assault Division: CAUSTIC STRAIN (Enemies) U1B deploys to *Phact Bay* (2026-12-30 08:09  UTC)<br/>
+*Phact Bay* of the Jin Xi sector is attacked by Terminids (2026-12-30 08:09  UTC)<br/>
+*Phact Bay* Region 2 NEW EAGLE MegaCity is besieged by Human (2026-12-30 08:09  UTC)<br/>
+Assault Division: NOXIOUS STRAIN (Enemies) U1G leaves *Gatria* (2026-12-30 08:12  UTC)<br/>
+Assault Division: NOXIOUS STRAIN (Enemies) U1H deploys to *Pherkad Secundus* (2026-12-30 08:13  UTC)<br/>
+*Hydrobius* defense is failed (2026-12-30 08:20  UTC)<br/>
+↳ *Hydrobius* liberation campaign starts (2026-12-30 08:20  UTC)<br/>
+↳ *Karlia* liberation campaign ends (2026-12-30 08:20  UTC)<br/>
+ Decay: 0.0 on Phact Bay
+ (2026-12-30 08:20  UTC)<br/>
+ Region Decay: 0.2 on Phact Bay's OLD DOVE region<br/> Region Decay: 0.4 on Phact Bay's BRNO region<br/> Region Decay: 0.6 on Phact Bay's NEW EAGLE region
+ (2026-12-30 08:20  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1H leaves *Wasat* (2026-12-30 08:39  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1A leaves *Wasat* (2026-12-30 08:39  UTC)<br/>
+ Decay: 1.0 on Hydrobius
+ (2026-12-30 08:39  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1I deploys to *Wasat* (2026-12-30 08:41  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1L deploys to *Meissa* (2026-12-30 08:41  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1B leaves *Martale* (2026-12-30 08:41  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1A deploys to *Matar Bay* (2026-12-30 08:42  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1I leaves *Charbal-VII* (2026-12-30 08:46  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1R leaves *Charbal-VII* (2026-12-30 08:46  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1F leaves *Charbal-VII* (2026-12-30 08:46  UTC)<br/>
+ Decay: 2.0 on Martale<br/> Decay: 2.5 on Matar Bay
+ (2026-12-30 08:46  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1R deploys to *Charon Prime* (2026-12-30 08:47  UTC)<br/>
+
+### Day: #1057
+Assault Division: Heavy SEAF Presence (Enemies) U1M leaves *Vernen Wells* (2026-12-30 09:05  UTC)<br/>
+Assault Division: Heavy SEAF Presence (Enemies) U1M deploys to *Tarsh* (2026-12-30 09:06  UTC)<br/>
+*Vega Bay* Region 1 GIRI Town is besieged by Human (2026-12-30 11:10  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1E leaves *X-45* (2026-12-30 14:16  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1C deploys to *Vega Bay* (2026-12-30 14:17  UTC)<br/>
+*Overgoe Prime* is lightly enveloped by the Gloom (2026-12-30 14:47  UTC)<br/>
+Assault Division: Spore Burst Strain (Enemies) U1D deploys to *Overgoe Prime* (2026-12-30 14:47  UTC)<br/>
+ Decay: 1.5 on Vega Bay
+ (2026-12-30 14:47  UTC)<br/>
+*Vega Bay* Region 1 GIRI Town has fallen to Human (2026-12-30 18:40  UTC)<br/>
+Assault Division: PREDATOR STRAIN (Enemies) U1A leaves *Brilliance* (2026-12-30 19:26  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1A leaves *Bore Rock* (2026-12-30 19:27  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1I deploys to *Brilliance* (2026-12-30 19:28  UTC)<br/>
+Assault Division: PREDATOR STRAIN (Enemies) U1C deploys to *Heeth* (2026-12-30 19:28  UTC)<br/>
+*Charon Prime* Region 0 MASKIN Settlement has fallen to Human (2026-12-30 19:52  UTC)<br/>
+DSS effect ORBITAL BLOCKADE starts (2026-12-30 23:04  UTC)<br/>
+*Vega Bay* Region 0 ONSEN Settlement is besieged by Human (2026-12-30 23:34  UTC)<br/>
+*Vega Bay* Region 0 ONSEN Settlement has fallen to Human (2026-12-31 03:29  UTC)<br/>
+*Phact Bay* Region 0 OLD DOVE Town is besieged by Human (2026-12-31 04:40  UTC)<br/>
+
+### Day: #1058
+*Wasat* Region 1 DRYWELL MegaCity is besieged by Human (2026-12-31 09:58  UTC)<br/>
+*Vega Bay* is liberated (2026-12-31 09:58  UTC)<br/>
+↳ *Wasat* liberation campaign starts (2026-12-31 09:58  UTC)<br/>
+↳ *X-45* liberation campaign starts (2026-12-31 09:58  UTC)<br/>
+DSS deploys to *Charon Prime* of the Andromeda sector (2026-12-31 09:59  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1A leaves *Matar Bay* (2026-12-31 11:17  UTC)<br/>
+ Decay: -1.0 on Mox
+ (2026-12-31 11:17  UTC)<br/>
+ Region Decay: 0.4 on Wasat's MIRAGE region<br/> Region Decay: 0.6 on Wasat's DRYWELL region
+ (2026-12-31 11:17  UTC)<br/>
+Dispatch: BATTLEFIELD REPORT. *Vega Bay* has been liberated, along with all three of its cities. The route to *Wasat* is now open. Its badlands hold uranium deposits vital to establishing full production of the Buzzard Mini-Nuke Strike. Helldivers are reminded that the deposits are to be secured, not detonated. That comes later. (2026-12-31 11:18  UTC)<br/>
+Assault Division: BOTNET SQUADRON (Enemies) U1E deploys to *Meissa* (2026-12-31 11:19  UTC)<br/>
+ Decay: 2.0 on Matar Bay<br/> Decay: 3.0 on Meissa
+ (2026-12-31 12:00  UTC)<br/>
+*Gatria* Region 0 ALTONBURG Settlement is besieged by Human (2026-12-31 14:51  UTC)<br/>
+Assault Division: INVASION FLEET (Enemies) U1G leaves *Alathfar XI* (2026-12-31 14:58  UTC)<br/>
+Assault Division: INVASION FLEET (Enemies) U1G deploys to *Andar* (2026-12-31 14:59  UTC)<br/>
+*Andar* of the Akira sector is attacked by Illuminates (2026-12-31 14:59  UTC)<br/>
+*Andar* Region 0 NEW TOKYO MegaCity is besieged by Human (2026-12-31 14:59  UTC)<br/>
+Assault Division: APPROPRIATORS (Enemies) U1U leaves *Alathfar XI* (2026-12-31 14:59  UTC)<br/>
+Assault Division: APPROPRIATORS (Enemies) U1C deploys to *Andar* (2026-12-31 15:00  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1G leaves *Mintoria* (2026-12-31 15:00  UTC)<br/>
+ Decay: 0.0 on Andar, Zefia
+ (2026-12-31 15:00  UTC)<br/>
+ Region Decay: 0.6 on Andar's NEW TOKYO region
+ (2026-12-31 15:00  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1B deploys to *Zefia* (2026-12-31 15:01  UTC)<br/>
+*Zefia* of the Tanis sector is attacked by Automatons (2026-12-31 15:01  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1B leaves *Polaris Prime* (2026-12-31 15:01  UTC)<br/>
+Assault Division: DRAGONROACHES (Enemies) U1H deploys to *Pherkad Secundus* (2026-12-31 15:02  UTC)<br/>
+Assault Division: THE JET BRIGADE (Enemies) U1C leaves *Vega Bay* (2026-12-31 15:03  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1H deploys to *X-45* (2026-12-31 15:04  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1K leaves *X-45* (2026-12-31 15:04  UTC)<br/>
+Assault Division: CYBORGS (Enemies) U1D deploys to *Meissa* (2026-12-31 15:04  UTC)<br/>
+Assault Division: THE INCINERATION CORPS (Enemies) U1L leaves *Meissa* (2026-12-31 15:04  UTC)<br/>
+Assault Division: VOTE SNATCHERS (Enemies) U1G leaves *Alairt III* (2026-12-31 15:04  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1K leaves *Hydrobius* (2026-12-31 15:04  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1O deploys to *Karlia* (2026-12-31 15:05  UTC)<br/>
+Assault Division: VOTE SNATCHERS (Enemies) U1H deploys to *Heze Bay* (2026-12-31 15:05  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1L leaves *Shete* (2026-12-31 15:05  UTC)<br/>
+Assault Division: MINDLESS MASSES (Enemies) U1Q deploys to *Siemnot* (2026-12-31 15:06  UTC)<br/>
+DSS deploys to *Wasat* of the Ymir sector (2026-12-31 15:07  UTC)<br/>
+*Phact Bay* Region 1 BRNO City is besieged by Human (2026-12-31 16:22  UTC)<br/>
+Dispatch: NEW YEAR'S ANTHEM. As the belated celebrations conclude, High Command invites all Helldivers to join citizens in singing the traditional New Year's anthem: Should false acquaintance be forgot, And never brought to mind? Should seditious kin be turned right in, For the good of humankind! For Liberty, my dears, For Freedom's sake, We'll file a Loyalty Report, For *Super Earth*! (2026-12-31 17:48  UTC)<br/>
+DSS effect ORBITAL BLOCKADE ends (2026-12-31 23:04  UTC)<br/>
+*Phact Bay* defense is won (2027-01-01 01:45  UTC)<br/>
+↳ *Phact Bay* Region 0 OLD DOVE Town has fallen to Human (2027-01-01 01:45  UTC)<br/>
+↳ *Phact Bay* Region 1 BRNO City has fallen to Human (2027-01-01 01:45  UTC)<br/>
+↳ *Phact Bay* Region 2 NEW EAGLE MegaCity has fallen to Human (2027-01-01 01:45  UTC)<br/>
+ Decay: 2.5 on Phact Bay
+ (2027-01-01 01:45  UTC)<br/>

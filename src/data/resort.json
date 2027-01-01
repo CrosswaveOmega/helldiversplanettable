@@ -19510,6 +19510,14 @@
       {
          "pl": 100,
          "eind": 13144
+      },
+      {
+         "pl": "<10",
+         "eind": 13168
+      },
+      {
+         "pl": 100,
+         "eind": 13171
       }
    ],
    "1": [
@@ -70594,6 +70602,118 @@
       {
          "pl": 1800,
          "eind": 13152
+      },
+      {
+         "pl": 1700,
+         "eind": 13154
+      },
+      {
+         "pl": 1900,
+         "eind": 13155
+      },
+      {
+         "pl": 3100,
+         "eind": 13156
+      },
+      {
+         "pl": 3300,
+         "eind": 13157
+      },
+      {
+         "pl": 2400,
+         "eind": 13158
+      },
+      {
+         "hp": 999999,
+         "pl": 2100,
+         "eind": 13163
+      },
+      {
+         "hp": 1000000,
+         "pl": 1900,
+         "eind": 13166
+      },
+      {
+         "pl": 1800,
+         "eind": 13168
+      },
+      {
+         "pl": 1300,
+         "eind": 13171
+      },
+      {
+         "pl": 1600,
+         "eind": 13172
+      },
+      {
+         "pl": 1300,
+         "eind": 13175
+      },
+      {
+         "adiv": "PredatorStrain",
+         "desc": [
+            {
+               "name": "PREDATOR STRAIN",
+               "desc": "A Gloom-enhanced strain of Terminids has been reported on this planet. SEAF patrols have been lured into ambushes, and picked off by unseen assailants. Every ounce of a Helldiver's superior senses will be required to hunt down this dangerous threat."
+            }
+         ],
+         "eind": 13178
+      },
+      {
+         "pl": 1200,
+         "eind": 13181
+      },
+      {
+         "pl": 1000,
+         "eind": 13183
+      },
+      {
+         "pl": 1400,
+         "eind": 13184
+      },
+      {
+         "pl": 1300,
+         "eind": 13185
+      },
+      {
+         "pl": 800,
+         "eind": 13186
+      },
+      {
+         "pl": 700,
+         "eind": 13187
+      },
+      {
+         "pl": 800,
+         "eind": 13189
+      },
+      {
+         "pl": 900,
+         "eind": 13192
+      },
+      {
+         "pl": 1500,
+         "eind": 13193
+      },
+      {
+         "pl": 1200,
+         "eind": 13204
+      },
+      {
+         "pl": 1100,
+         "eind": 13205
+      },
+      {
+         "pl": 900,
+         "eind": 13206
+      },
+      {
+         "pl": 700,
+         "eind": 13207
+      },
+      {
+         "pl": 800,
+         "eind": 13209
       }
    ],
    "80": [
@@ -86802,6 +86922,131 @@
       {
          "pl": 1100,
          "eind": 13152
+      },
+      {
+         "pl": 1600,
+         "eind": 13156
+      },
+      {
+         "pl": 1500,
+         "eind": 13157
+      },
+      {
+         "pl": 1200,
+         "eind": 13158
+      },
+      {
+         "pl": 1000,
+         "eind": 13163
+      },
+      {
+         "pl": 900,
+         "eind": 13166
+      },
+      {
+         "pl": 800,
+         "eind": 13171
+      },
+      {
+         "pl": 1400,
+         "eind": 13172
+      },
+      {
+         "pl": 1500,
+         "eind": 13174
+      },
+      {
+         "pl": 800,
+         "eind": 13175
+      },
+      {
+         "desc": [
+            {
+               "name": "TERMINID CONTROL SYSTEM+",
+               "desc": "On this planet, a network of Termicide-dispensing towers repels Terminids emerging from the Gloom."
+            }
+         ],
+         "eind": 13176
+      },
+      {
+         "adiv": "DragonRoach",
+         "desc": [
+            {
+               "name": "TERMINID CONTROL SYSTEM+",
+               "desc": "On this planet, a network of Termicide-dispensing towers repels Terminids emerging from the Gloom."
+            },
+            {
+               "name": "DRAGONROACHES",
+               "desc": "Terminid Dragonroaches menace the skies of this planet."
+            }
+         ],
+         "eind": 13178
+      },
+      {
+         "pl": 900,
+         "eind": 13179
+      },
+      {
+         "pl": 1000,
+         "eind": 13181
+      },
+      {
+         "pl": 900,
+         "eind": 13182
+      },
+      {
+         "pl": 800,
+         "eind": 13183
+      },
+      {
+         "pl": 1000,
+         "eind": 13184
+      },
+      {
+         "pl": 900,
+         "eind": 13185
+      },
+      {
+         "pl": 500,
+         "eind": 13186
+      },
+      {
+         "pl": 600,
+         "eind": 13189
+      },
+      {
+         "pl": 900,
+         "eind": 13193
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "TERMINID CONTROL SYSTEM+",
+               "desc": "On this planet, a network of Termicide-dispensing towers repels Terminids emerging from the Gloom."
+            }
+         ],
+         "eind": 13198
+      },
+      {
+         "pl": 700,
+         "eind": 13205
+      },
+      {
+         "pl": 600,
+         "eind": 13206
+      },
+      {
+         "pl": 700,
+         "eind": 13207
+      },
+      {
+         "pl": 600,
+         "eind": 13208
+      },
+      {
+         "pl": 800,
+         "eind": 13209
       }
    ],
    "271": [
@@ -117706,6 +117951,50 @@
       {
          "pl": 200,
          "eind": 13144
+      },
+      {
+         "pl": 300,
+         "eind": 13156
+      },
+      {
+         "pl": 200,
+         "eind": 13158
+      },
+      {
+         "pl": 100,
+         "eind": 13166
+      },
+      {
+         "pl": 200,
+         "eind": 13174
+      },
+      {
+         "pl": 100,
+         "eind": 13176
+      },
+      {
+         "pl": 200,
+         "eind": 13179
+      },
+      {
+         "pl": 100,
+         "eind": 13186
+      },
+      {
+         "pl": 200,
+         "eind": 13193
+      },
+      {
+         "pl": 100,
+         "eind": 13205
+      },
+      {
+         "pl": 200,
+         "eind": 13206
+      },
+      {
+         "pl": 100,
+         "eind": 13207
       }
    ],
    "212": [
@@ -162447,6 +162736,16 @@
       {
          "pl": "<10",
          "eind": 12947
+      },
+      {
+         "adiv": "SEAFPresence",
+         "desc": [
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 13170
       }
    ],
    "50": [
@@ -178643,6 +178942,17 @@
       {
          "pl": "<10",
          "eind": 13030
+      },
+      {
+         "gls": 1,
+         "adiv": "SporeBurstStrain",
+         "desc": [
+            {
+               "name": "SPORE BURST STRAIN",
+               "desc": "A mutation causes Terminids on this planet to generate excess hormonal spores, which drive other similarly mutated Terminids into a frenzy. Prepare to face enemies that bolster each others' speed."
+            }
+         ],
+         "eind": 13174
       }
    ],
    "215": [
@@ -187916,6 +188226,77 @@
       {
          "pl": 600,
          "eind": 13152
+      },
+      {
+         "pl": 500,
+         "eind": 13154
+      },
+      {
+         "pl": 600,
+         "eind": 13155
+      },
+      {
+         "pl": 400,
+         "adiv": "",
+         "desc": [
+            {
+               "name": "RUPTURE STRAIN",
+               "desc": "A deadly strain of ground-bursting Terminids is present on this planet."
+            }
+         ],
+         "eind": 13158
+      },
+      {
+         "pl": 300,
+         "eind": 13163
+      },
+      {
+         "pl": 400,
+         "eind": 13172
+      },
+      {
+         "pl": 500,
+         "eind": 13176
+      },
+      {
+         "pl": 400,
+         "eind": 13183
+      },
+      {
+         "pl": 500,
+         "eind": 13184
+      },
+      {
+         "pl": 300,
+         "eind": 13186
+      },
+      {
+         "pl": 200,
+         "eind": 13187
+      },
+      {
+         "pl": 300,
+         "eind": 13189
+      },
+      {
+         "pl": 400,
+         "eind": 13193
+      },
+      {
+         "pl": 300,
+         "eind": 13204
+      },
+      {
+         "pl": 400,
+         "eind": 13205
+      },
+      {
+         "pl": 300,
+         "eind": 13206
+      },
+      {
+         "pl": 400,
+         "eind": 13207
       }
    ],
    "216": [
@@ -280689,6 +281070,52 @@
          "pl": 100,
          "r": 4.1666665,
          "eind": 13148
+      },
+      {
+         "pl": 200,
+         "eind": 13154
+      },
+      {
+         "pl": 300,
+         "eind": 13156
+      },
+      {
+         "pl": 200,
+         "eind": 13157
+      },
+      {
+         "pl": 100,
+         "eind": 13158
+      },
+      {
+         "pl": "<10",
+         "eind": 13171
+      },
+      {
+         "pl": 200,
+         "eind": 13172
+      },
+      {
+         "pl": 100,
+         "eind": 13174
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "TERMINID CONTROL SYSTEM+",
+               "desc": "On this planet, a network of Termicide-dispensing towers repels Terminids emerging from the Gloom."
+            }
+         ],
+         "eind": 13177
+      },
+      {
+         "pl": 200,
+         "eind": 13184
+      },
+      {
+         "pl": 100,
+         "eind": 13186
       }
    ],
    "78": [
@@ -345516,6 +345943,26 @@
       {
          "pl": 100,
          "eind": 13150
+      },
+      {
+         "pl": "<10",
+         "eind": 13158
+      },
+      {
+         "pl": 100,
+         "eind": 13175
+      },
+      {
+         "pl": "<10",
+         "eind": 13176
+      },
+      {
+         "pl": 100,
+         "eind": 13179
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
       }
    ],
    "112": [
@@ -378166,6 +378613,10 @@
             }
          ],
          "eind": 13052
+      },
+      {
+         "desc": [],
+         "eind": 13169
       }
    ],
    "113": [
@@ -394590,6 +395041,30 @@
       {
          "pl": 100,
          "eind": 13150
+      },
+      {
+         "pl": "<10",
+         "eind": 13158
+      },
+      {
+         "pl": 100,
+         "eind": 13172
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
+      },
+      {
+         "pl": 100,
+         "eind": 13206
+      },
+      {
+         "pl": "<10",
+         "eind": 13208
+      },
+      {
+         "pl": 100,
+         "eind": 13209
       }
    ],
    "203": [
@@ -408018,6 +408493,22 @@
       {
          "pl": "<10",
          "eind": 13148
+      },
+      {
+         "pl": 100,
+         "eind": 13154
+      },
+      {
+         "pl": "<10",
+         "eind": 13158
+      },
+      {
+         "pl": 100,
+         "eind": 13175
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
       }
    ],
    "114": [
@@ -428156,6 +428647,56 @@
       {
          "pl": "<10",
          "eind": 13009
+      },
+      {
+         "regions": {
+            "BATU BELIG": {
+               "index": 0,
+               "name": "BATU BELIG",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "EAGLEMOUNT": {
+               "index": 1,
+               "name": "EAGLEMOUNT",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 199996
+            }
+         },
+         "eind": 13157
+      },
+      {
+         "regions": {
+            "BATU BELIG": {
+               "index": 0,
+               "name": "BATU BELIG",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "EAGLEMOUNT": {
+               "index": 1,
+               "name": "EAGLEMOUNT",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13158
+      },
+      {
+         "pl": 100,
+         "eind": 13185
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
       }
    ],
    "202": [
@@ -465147,6 +465688,18 @@
       {
          "pl": 200,
          "eind": 13150
+      },
+      {
+         "pl": 100,
+         "eind": 13158
+      },
+      {
+         "pl": 200,
+         "eind": 13176
+      },
+      {
+         "pl": 100,
+         "eind": 13185
       }
    ],
    "160": [
@@ -574171,6 +574724,200 @@
       {
          "pl": 1100,
          "eind": 13152
+      },
+      {
+         "pl": 1200,
+         "eind": 13155
+      },
+      {
+         "pl": 1400,
+         "eind": 13156
+      },
+      {
+         "pl": 800,
+         "eind": 13158
+      },
+      {
+         "desc": [],
+         "eind": 13160
+      },
+      {
+         "pl": 700,
+         "eind": 13166
+      },
+      {
+         "pl": 900,
+         "eind": 13171
+      },
+      {
+         "pl": 1900,
+         "eind": 13172
+      },
+      {
+         "pl": 2000,
+         "eind": 13174
+      },
+      {
+         "pl": 1300,
+         "eind": 13175
+      },
+      {
+         "pl": 1400,
+         "eind": 13179
+      },
+      {
+         "pl": 1500,
+         "eind": 13180
+      },
+      {
+         "pl": 1700,
+         "eind": 13181
+      },
+      {
+         "pl": 1500,
+         "eind": 13182
+      },
+      {
+         "pl": 1900,
+         "eind": 13184
+      },
+      {
+         "pl": 1700,
+         "eind": 13185
+      },
+      {
+         "pl": 1200,
+         "eind": 13186
+      },
+      {
+         "pl": 1100,
+         "eind": 13187
+      },
+      {
+         "pl": 1300,
+         "eind": 13189
+      },
+      {
+         "pl": 1400,
+         "eind": 13192
+      },
+      {
+         "pl": 2500,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13193
+      },
+      {
+         "pl": 2600,
+         "eind": 13196
+      },
+      {
+         "pl": 1900,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99997
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13204
+      },
+      {
+         "pl": 1700,
+         "eind": 13205
+      },
+      {
+         "pl": 1500,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99992
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13206
+      },
+      {
+         "pl": 1400,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13207
+      },
+      {
+         "pl": 1600,
+         "regions": {
+            "ALTONBURG": {
+               "index": 0,
+               "name": "ALTONBURG",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.2777778,
+               "hp": 99990
+            },
+            "ERSATZ": {
+               "index": 1,
+               "name": "ERSATZ",
+               "desc": "Nothing of note.",
+               "t": 35,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13209
       }
    ],
    "214": [
@@ -622250,6 +622997,678 @@
          "pl": "<10",
          "r": 6.9444447,
          "eind": 11806
+      },
+      {
+         "t": 21,
+         "adiv": "CAUSTIC STRAIN",
+         "desc": [
+            {
+               "name": "CAUSTIC STRAIN",
+               "desc": "A strain of Terminids with highly alkaline bile sacs have infested this planet. Prepare to face enemies that discharge corrosive fluids and burst violently upon death."
+            }
+         ],
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13159
+      },
+      {
+         "pl": 200,
+         "r": 0.0,
+         "eind": 13162
+      },
+      {
+         "pl": 800,
+         "eind": 13163
+      },
+      {
+         "pl": 1400,
+         "eind": 13166
+      },
+      {
+         "pl": 1800,
+         "eind": 13168
+      },
+      {
+         "pl": 3100,
+         "eind": 13171
+      },
+      {
+         "pl": 6300,
+         "eind": 13172
+      },
+      {
+         "pl": 6400,
+         "eind": 13174
+      },
+      {
+         "pl": 5200,
+         "eind": 13175
+      },
+      {
+         "pl": 5300,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 599991
+            }
+         },
+         "eind": 13176
+      },
+      {
+         "pl": 5700,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13179
+      },
+      {
+         "pl": 5800,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 599993
+            }
+         },
+         "eind": 13180
+      },
+      {
+         "pl": 6300,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 599987
+            }
+         },
+         "eind": 13181
+      },
+      {
+         "pl": 6200,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13182
+      },
+      {
+         "pl": 5800,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 599993
+            }
+         },
+         "eind": 13183
+      },
+      {
+         "pl": 6700,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13184
+      },
+      {
+         "pl": 6500,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 599997
+            }
+         },
+         "eind": 13185
+      },
+      {
+         "pl": 4700,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 194627
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13186
+      },
+      {
+         "pl": 4400,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 192685
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13187
+      },
+      {
+         "pl": 5400,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 188525
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13189
+      },
+      {
+         "pl": 6000,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 186031
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13192
+      },
+      {
+         "pl": 9400,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 175595
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13193
+      },
+      {
+         "pl": 9300,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 174754
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13196
+      },
+      {
+         "pl": 7800,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 170274
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13204
+      },
+      {
+         "pl": 7100,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 165567
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13205
+      },
+      {
+         "pl": 6500,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 164894
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13206
+      },
+      {
+         "pl": 5800,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 158619
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13207
+      },
+      {
+         "pl": 5900,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 149769
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13208
+      },
+      {
+         "pl": 6700,
+         "r": 6.9444447,
+         "t": 16,
+         "regions": {
+            "OLD DOVE": {
+               "index": 0,
+               "name": "OLD DOVE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 149769
+            },
+            "BRNO": {
+               "index": 1,
+               "name": "BRNO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "NEW EAGLE": {
+               "index": 2,
+               "name": "NEW EAGLE",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13209
       }
    ],
    "268": [
@@ -640872,6 +642291,76 @@
          "hp": 2000000,
          "pl": 26900,
          "eind": 13152
+      },
+      {
+         "pl": 1600,
+         "eind": 13154
+      },
+      {
+         "pl": 1300,
+         "eind": 13156
+      },
+      {
+         "pl": 900,
+         "eind": 13157
+      },
+      {
+         "pl": 500,
+         "eind": 13158
+      },
+      {
+         "pl": 400,
+         "eind": 13163
+      },
+      {
+         "pl": 500,
+         "adiv": "",
+         "desc": [],
+         "eind": 13166
+      },
+      {
+         "pl": 400,
+         "eind": 13168
+      },
+      {
+         "pl": 500,
+         "eind": 13171
+      },
+      {
+         "pl": 700,
+         "eind": 13172
+      },
+      {
+         "pl": 600,
+         "eind": 13174
+      },
+      {
+         "pl": 500,
+         "eind": 13175
+      },
+      {
+         "pl": 400,
+         "eind": 13179
+      },
+      {
+         "pl": 500,
+         "eind": 13180
+      },
+      {
+         "pl": 400,
+         "eind": 13181
+      },
+      {
+         "pl": 300,
+         "eind": 13185
+      },
+      {
+         "pl": 100,
+         "eind": 13186
+      },
+      {
+         "pl": 200,
+         "eind": 13189
       }
    ],
    "157": [
@@ -657430,6 +658919,352 @@
             }
          },
          "eind": 13152
+      },
+      {
+         "pl": 14800,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 125087
+            }
+         },
+         "eind": 13154
+      },
+      {
+         "pl": 14500,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 116763
+            }
+         },
+         "eind": 13155
+      },
+      {
+         "pl": 14200,
+         "dss": "",
+         "desc": [],
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 69463
+            }
+         },
+         "eind": 13156
+      },
+      {
+         "pl": 4000,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 48289
+            }
+         },
+         "eind": 13157
+      },
+      {
+         "pl": 1400,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 39376
+            }
+         },
+         "eind": 13158
+      },
+      {
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 38745
+            }
+         },
+         "eind": 13162
+      },
+      {
+         "pl": 1300,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 38084
+            }
+         },
+         "eind": 13163
+      },
+      {
+         "pl": 1200,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 37451
+            }
+         },
+         "eind": 13166
+      },
+      {
+         "adiv": "SEAFPresence",
+         "desc": [
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 13167
+      },
+      {
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 36806
+            }
+         },
+         "eind": 13168
+      },
+      {
+         "pl": 1800,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 30220
+            }
+         },
+         "eind": 13171
+      },
+      {
+         "pl": 2500,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 20209
+            }
+         },
+         "eind": 13172
+      },
+      {
+         "pl": 2700,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 18813
+            }
+         },
+         "eind": 13174
+      },
+      {
+         "pl": 3300,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 5923
+            }
+         },
+         "eind": 13175
+      },
+      {
+         "pl": 3500,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 2624
+            }
+         },
+         "eind": 13176
+      },
+      {
+         "pl": 3800,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 432
+            }
+         },
+         "eind": 13179
+      },
+      {
+         "hp": 502436,
+         "pl": 3900,
+         "regions": {
+            "MASKIN": {
+               "index": 1,
+               "name": "MASKIN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.0,
+               "hp": 1000000
+            }
+         },
+         "eind": 13180
+      },
+      {
+         "hp": 529052,
+         "pl": 5300,
+         "eind": 13181
+      },
+      {
+         "hp": 540300,
+         "pl": 5000,
+         "eind": 13182
+      },
+      {
+         "hp": 545955,
+         "pl": 4700,
+         "eind": 13183
+      },
+      {
+         "hp": 591998,
+         "pl": 4500,
+         "eind": 13184
+      },
+      {
+         "hp": 608700,
+         "pl": 4100,
+         "eind": 13185
+      },
+      {
+         "hp": 672620,
+         "pl": 1600,
+         "eind": 13186
+      },
+      {
+         "hp": 683860,
+         "pl": 1400,
+         "eind": 13187
+      },
+      {
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            },
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "eind": 13188
+      },
+      {
+         "hp": 698570,
+         "pl": 5600,
+         "eind": 13189
+      },
+      {
+         "adiv": "",
+         "eind": 13191
+      },
+      {
+         "hp": 700193,
+         "pl": 5700,
+         "eind": 13192
+      },
+      {
+         "hp": 708716,
+         "pl": 8600,
+         "eind": 13193
+      },
+      {
+         "hp": 709373,
+         "eind": 13196
+      },
+      {
+         "dss": "",
+         "desc": [
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 13203
+      },
+      {
+         "hp": 716196,
+         "pl": 4200,
+         "eind": 13204
+      },
+      {
+         "hp": 733671,
+         "pl": 3400,
+         "eind": 13205
+      },
+      {
+         "hp": 736515,
+         "pl": 2900,
+         "eind": 13206
+      },
+      {
+         "hp": 761587,
+         "eind": 13207
+      },
+      {
+         "hp": 799552,
+         "pl": 2800,
+         "eind": 13208
+      },
+      {
+         "hp": 834757,
+         "pl": 3100,
+         "eind": 13209
       }
    ],
    "198": [
@@ -676070,6 +677905,188 @@
       {
          "pl": 300,
          "eind": 13150
+      },
+      {
+         "pl": 5700,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 2.7777777,
+               "hp": 1000000
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 594470
+            }
+         },
+         "eind": 13154
+      },
+      {
+         "pl": 5600,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 2.7777777,
+               "hp": 1000000
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 594180
+            }
+         },
+         "eind": 13155
+      },
+      {
+         "pl": 5100,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 2.7777777,
+               "hp": 1000000
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 595520
+            }
+         },
+         "eind": 13156
+      },
+      {
+         "pl": 3400,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 2.7777777,
+               "hp": 1000000
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 599152
+            }
+         },
+         "eind": 13157
+      },
+      {
+         "pl": 1500,
+         "regions": {
+            "TECHNOLOCKIA ALLATEED": {
+               "index": 198,
+               "name": "TECHNOLOCKIA ALLATEED",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 2.7777777,
+               "hp": 1000000
+            },
+            "DOGTOWN": {
+               "index": 1,
+               "name": "DOGTOWN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13158
+      },
+      {
+         "pl": 1300,
+         "eind": 13163
+      },
+      {
+         "pl": 1100,
+         "eind": 13168
+      },
+      {
+         "pl": 1200,
+         "eind": 13171
+      },
+      {
+         "pl": 1600,
+         "eind": 13172
+      },
+      {
+         "pl": 1900,
+         "eind": 13175
+      },
+      {
+         "pl": 2000,
+         "eind": 13176
+      },
+      {
+         "pl": 2200,
+         "eind": 13179
+      },
+      {
+         "pl": 2100,
+         "eind": 13181
+      },
+      {
+         "pl": 2000,
+         "eind": 13183
+      },
+      {
+         "pl": 1900,
+         "eind": 13185
+      },
+      {
+         "pl": 700,
+         "eind": 13186
+      },
+      {
+         "pl": 600,
+         "eind": 13187
+      },
+      {
+         "pl": 700,
+         "eind": 13189
+      },
+      {
+         "pl": 1000,
+         "eind": 13193
+      },
+      {
+         "pl": 900,
+         "eind": 13204
+      },
+      {
+         "pl": 800,
+         "eind": 13205
+      },
+      {
+         "pl": 900,
+         "eind": 13207
+      },
+      {
+         "pl": 1000,
+         "eind": 13209
       }
    ],
    "199": [
@@ -704995,6 +707012,15 @@
             }
          ],
          "eind": 13130
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13164
+      },
+      {
+         "r": 5.5555553,
+         "eind": 13166
       }
    ],
    "200": [
@@ -724395,6 +726421,38 @@
       {
          "r": 5.5555553,
          "eind": 13147
+      },
+      {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 13165
+      },
+      {
+         "r": 6.9444447,
+         "eind": 13166
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 13189
+      },
+      {
+         "r": 5.5555553,
+         "eind": 13192
       }
    ],
    "158": [
@@ -750985,6 +753043,38 @@
       {
          "pl": 200,
          "eind": 13152
+      },
+      {
+         "pl": 100,
+         "eind": 13158
+      },
+      {
+         "pl": 200,
+         "eind": 13175
+      },
+      {
+         "pl": 300,
+         "eind": 13184
+      },
+      {
+         "pl": 200,
+         "eind": 13185
+      },
+      {
+         "pl": 100,
+         "eind": 13186
+      },
+      {
+         "pl": 200,
+         "eind": 13193
+      },
+      {
+         "pl": 100,
+         "eind": 13204
+      },
+      {
+         "pl": 200,
+         "eind": 13205
       }
    ],
    "240": [
@@ -761620,6 +763710,68 @@
       {
          "pl": 300,
          "eind": 13152
+      },
+      {
+         "pl": 400,
+         "eind": 13154
+      },
+      {
+         "pl": 300,
+         "eind": 13158
+      },
+      {
+         "pl": 200,
+         "eind": 13162
+      },
+      {
+         "pl": 100,
+         "eind": 13171
+      },
+      {
+         "pl": 400,
+         "eind": 13172
+      },
+      {
+         "pl": 300,
+         "eind": 13175
+      },
+      {
+         "pl": 400,
+         "eind": 13181
+      },
+      {
+         "pl": 200,
+         "eind": 13186
+      },
+      {
+         "pl": 100,
+         "eind": 13187
+      },
+      {
+         "pl": 200,
+         "eind": 13193
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "Heavy SEAF Presence",
+               "desc": "Conventional SEAF forces are heavily deployed across this planet, and may directly support Helldiver missions."
+            }
+         ],
+         "eind": 13197
+      },
+      {
+         "pl": 100,
+         "eind": 13204
+      },
+      {
+         "pl": 200,
+         "eind": 13205
+      },
+      {
+         "pl": 100,
+         "eind": 13206
       }
    ],
    "243": [
@@ -781972,6 +784124,73 @@
       {
          "hp": 1817886,
          "eind": 13152
+      },
+      {
+         "hp": 1906502,
+         "eind": 13154
+      },
+      {
+         "hp": 1916174,
+         "pl": 100,
+         "eind": 13155
+      },
+      {
+         "hp": 1975413,
+         "pl": "<10",
+         "eind": 13156
+      },
+      {
+         "hp": 2000000,
+         "eind": 13157
+      },
+      {
+         "pl": 100,
+         "eind": 13185
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
+      },
+      {
+         "hp": 1987197,
+         "r": -2.7777777,
+         "eind": 13189
+      },
+      {
+         "hp": 1979968,
+         "eind": 13192
+      },
+      {
+         "hp": 1953042,
+         "eind": 13193
+      },
+      {
+         "hp": 1950599,
+         "eind": 13196
+      },
+      {
+         "hp": 1938363,
+         "eind": 13204
+      },
+      {
+         "hp": 1923651,
+         "eind": 13205
+      },
+      {
+         "hp": 1921315,
+         "eind": 13206
+      },
+      {
+         "hp": 1901685,
+         "eind": 13207
+      },
+      {
+         "hp": 1872091,
+         "eind": 13208
+      },
+      {
+         "hp": 1845153,
+         "eind": 13209
       }
    ],
    "166": [
@@ -797022,6 +799241,70 @@
       {
          "pl": 700,
          "eind": 13152
+      },
+      {
+         "pl": 800,
+         "eind": 13155
+      },
+      {
+         "pl": 900,
+         "eind": 13156
+      },
+      {
+         "pl": 500,
+         "eind": 13158
+      },
+      {
+         "pl": 400,
+         "eind": 13163
+      },
+      {
+         "pl": 800,
+         "eind": 13172
+      },
+      {
+         "pl": 600,
+         "eind": 13175
+      },
+      {
+         "pl": 700,
+         "eind": 13179
+      },
+      {
+         "pl": 800,
+         "eind": 13184
+      },
+      {
+         "pl": 500,
+         "eind": 13186
+      },
+      {
+         "pl": 400,
+         "eind": 13187
+      },
+      {
+         "pl": 500,
+         "eind": 13192
+      },
+      {
+         "pl": 800,
+         "eind": 13193
+      },
+      {
+         "pl": 700,
+         "eind": 13204
+      },
+      {
+         "pl": 600,
+         "eind": 13206
+      },
+      {
+         "pl": 500,
+         "eind": 13207
+      },
+      {
+         "pl": 600,
+         "eind": 13209
       }
    ],
    "201": [
@@ -802217,6 +804500,60 @@
       {
          "pl": "<10",
          "eind": 13139
+      },
+      {
+         "adiv": "FireBots",
+         "desc": [
+            {
+               "name": "COMMUNICATIONS ARRAY",
+               "desc": "The relay towers on this planet are important to Automaton communications."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 13164
+      },
+      {
+         "adiv": "BOTNET SQUADRON",
+         "desc": [
+            {
+               "name": "COMMUNICATIONS ARRAY",
+               "desc": "The relay towers on this planet are important to Automaton communications."
+            },
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            }
+         ],
+         "eind": 13191
+      },
+      {
+         "r": 8.333333,
+         "eind": 13192
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "COMMUNICATIONS ARRAY",
+               "desc": "The relay towers on this planet are important to Automaton communications."
+            },
+            {
+               "name": "BOTNET SQUADRON",
+               "desc": "The Botnet Squadron are terrorizing airspace that rightfully belongs to Super Earth on this planet. Autonomous Strafers suppress Helldiver movement while Siege Cruisers unleash orbital bombardments with the sole purpose of undermining the glorious march of Democracy."
+            },
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 13200
       }
    ],
    "245": [
@@ -805545,6 +807882,262 @@
       {
          "r": 5.5555553,
          "eind": 13147
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13163
+      },
+      {
+         "adiv": "Cyborgs",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 13164
+      },
+      {
+         "t": 49,
+         "eind": 13187
+      },
+      {
+         "pl": 11200,
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 594317
+            }
+         },
+         "eind": 13189
+      },
+      {
+         "pl": 13300,
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 583777
+            }
+         },
+         "eind": 13192
+      },
+      {
+         "pl": 19800,
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 543451
+            }
+         },
+         "eind": 13193
+      },
+      {
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 539747
+            }
+         },
+         "eind": 13196
+      },
+      {
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            },
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "eind": 13203
+      },
+      {
+         "pl": 22600,
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 519390
+            }
+         },
+         "eind": 13204
+      },
+      {
+         "pl": 24400,
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 487487
+            }
+         },
+         "eind": 13205
+      },
+      {
+         "hp": 1999983,
+         "pl": 22000,
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 481784
+            }
+         },
+         "eind": 13206
+      },
+      {
+         "hp": 1999997,
+         "pl": 22300,
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 432855
+            }
+         },
+         "eind": 13207
+      },
+      {
+         "hp": 2000000,
+         "pl": 23100,
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 352174
+            }
+         },
+         "eind": 13208
+      },
+      {
+         "hp": 1999990,
+         "pl": 25600,
+         "regions": {
+            "MIRAGE": {
+               "index": 0,
+               "name": "MIRAGE",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "DRYWELL": {
+               "index": 1,
+               "name": "DRYWELL",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 1.6666666,
+               "hp": 276570
+            }
+         },
+         "eind": 13209
       }
    ],
    "246": [
@@ -817687,6 +820280,498 @@
             }
          },
          "eind": 13144
+      },
+      {
+         "hp": 1499999,
+         "pl": 13800,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 146059
+            }
+         },
+         "eind": 13154
+      },
+      {
+         "hp": 1499887,
+         "pl": 14500,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 137053
+            }
+         },
+         "eind": 13155
+      },
+      {
+         "hp": 1497129,
+         "pl": 19000,
+         "dss": "DSS Here",
+         "desc": [
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            }
+         ],
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 66982
+            }
+         },
+         "eind": 13156
+      },
+      {
+         "hp": 1186714,
+         "pl": 26200,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13157
+      },
+      {
+         "hp": 1105117,
+         "pl": 16700,
+         "eind": 13158
+      },
+      {
+         "hp": 1095370,
+         "eind": 13162
+      },
+      {
+         "hp": 1085061,
+         "pl": 15300,
+         "eind": 13163
+      },
+      {
+         "hp": 1074853,
+         "pl": 14900,
+         "eind": 13166
+      },
+      {
+         "hp": 1064878,
+         "pl": 14400,
+         "eind": 13168
+      },
+      {
+         "hp": 985330,
+         "pl": 16400,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13171
+      },
+      {
+         "hp": 910845,
+         "pl": 25000,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 136763
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13172
+      },
+      {
+         "adiv": "JetBrigade",
+         "desc": [
+            {
+               "name": "DSS",
+               "desc": "A Helldiver-operated weapon of mass liberation. Paid for with the blood of soldiers and the credits of taxpayers, this technological marvel is Democracy made manifest."
+            },
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 13173
+      },
+      {
+         "hp": 907322,
+         "pl": 25600,
+         "r": 4.1666665,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.5555556,
+               "hp": 121655
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13174
+      },
+      {
+         "hp": 885962,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 5152
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13175
+      },
+      {
+         "hp": 579040,
+         "pl": 26200,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13176
+      },
+      {
+         "hp": 568228,
+         "pl": 28400,
+         "eind": 13179
+      },
+      {
+         "hp": 560438,
+         "pl": 29300,
+         "eind": 13180
+      },
+      {
+         "hp": 485741,
+         "pl": 31700,
+         "eind": 13181
+      },
+      {
+         "hp": 448082,
+         "pl": 30300,
+         "eind": 13182
+      },
+      {
+         "hp": 429138,
+         "pl": 29000,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 51,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13183
+      },
+      {
+         "hp": 361224,
+         "pl": 37600,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 7596
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13184
+      },
+      {
+         "hp": 192822,
+         "pl": 34100,
+         "regions": {
+            "ONSEN": {
+               "index": 0,
+               "name": "ONSEN",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GIRI": {
+               "index": 1,
+               "name": "GIRI",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SAPPORO": {
+               "index": 2,
+               "name": "SAPPORO",
+               "desc": "Nothing of note.",
+               "t": 16,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13185
+      },
+      {
+         "hp": 32023,
+         "pl": 16400,
+         "eind": 13186
+      },
+      {
+         "hp": 6796,
+         "pl": 15000,
+         "t": 16,
+         "eind": 13187
+      },
+      {
+         "dss": "",
+         "desc": [
+            {
+               "name": "THE JET BRIGADE",
+               "desc": "The Automatons have deployed a new series of specialized models on this planet. These upgraded bots utilize stolen Jump Pack technology, heartlessly pillaged from the bodies of fallen Helldivers and reverse-engineered into something nearly unrecognizeable."
+            }
+         ],
+         "eind": 13188
+      },
+      {
+         "hp": 1500000,
+         "pl": 1700,
+         "eind": 13189
+      },
+      {
+         "pl": 1000,
+         "eind": 13192
+      },
+      {
+         "pl": 900,
+         "eind": 13193
+      },
+      {
+         "pl": 1000,
+         "eind": 13196
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13199
+      },
+      {
+         "pl": 900,
+         "eind": 13204
+      },
+      {
+         "pl": 800,
+         "eind": 13207
+      },
+      {
+         "pl": 700,
+         "eind": 13208
       }
    ],
    "247": [
@@ -823769,6 +826854,43 @@
             }
          ],
          "eind": 13145
+      },
+      {
+         "pl": 100,
+         "eind": 13154
+      },
+      {
+         "pl": "<10",
+         "eind": 13155
+      },
+      {
+         "desc": [],
+         "eind": 13172
+      },
+      {
+         "t": 49,
+         "eind": 13187
+      },
+      {
+         "pl": 100,
+         "eind": 13189
+      },
+      {
+         "pl": 200,
+         "eind": 13193
+      },
+      {
+         "desc": [
+            {
+               "name": "THE INCINERATION CORPS",
+               "desc": "An Automaton unit equipped with flame throwers and incendiary ammunition is active on this planet. These wanton arsonists will not rest until they have razed all that humankind holds dear."
+            }
+         ],
+         "eind": 13200
+      },
+      {
+         "pl": 300,
+         "eind": 13209
       }
    ],
    "117": [
@@ -875525,6 +878647,37 @@
       {
          "r": 6.9444447,
          "eind": 11806
+      },
+      {
+         "r": 0.0,
+         "eind": 13196
+      },
+      {
+         "t": 23,
+         "adiv": "Cyborgs",
+         "desc": [
+            {
+               "name": "CYBORGS",
+               "desc": "Cyborgs are deployed to the battlefield of this planet, leading their Automaton armies."
+            }
+         ],
+         "eind": 13197
+      },
+      {
+         "pl": 200,
+         "eind": 13204
+      },
+      {
+         "pl": 300,
+         "eind": 13205
+      },
+      {
+         "pl": 200,
+         "eind": 13206
+      },
+      {
+         "pl": 300,
+         "eind": 13209
       }
    ],
    "6": [
@@ -909484,6 +912637,34 @@
       {
          "pl": "<10",
          "eind": 13141
+      },
+      {
+         "pl": 100,
+         "eind": 13154
+      },
+      {
+         "pl": "<10",
+         "eind": 13158
+      },
+      {
+         "pl": 100,
+         "eind": 13172
+      },
+      {
+         "pl": 200,
+         "eind": 13184
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
+      },
+      {
+         "pl": 100,
+         "eind": 13193
+      },
+      {
+         "pl": "<10",
+         "eind": 13204
       }
    ],
    "91": [
@@ -919028,6 +922209,30 @@
       {
          "pl": "<10",
          "eind": 13142
+      },
+      {
+         "pl": 100,
+         "eind": 13156
+      },
+      {
+         "pl": "<10",
+         "eind": 13157
+      },
+      {
+         "pl": 100,
+         "eind": 13172
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
+      },
+      {
+         "pl": 100,
+         "eind": 13193
+      },
+      {
+         "pl": "<10",
+         "eind": 13204
       }
    ],
    "94": [
@@ -923216,6 +926421,22 @@
       {
          "pl": "<10",
          "eind": 13111
+      },
+      {
+         "pl": 100,
+         "eind": 13180
+      },
+      {
+         "pl": "<10",
+         "eind": 13181
+      },
+      {
+         "pl": 100,
+         "eind": 13182
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
       }
    ],
    "95": [
@@ -963477,6 +966698,98 @@
       {
          "pl": 400,
          "eind": 13149
+      },
+      {
+         "pl": 600,
+         "eind": 13154
+      },
+      {
+         "pl": 500,
+         "eind": 13155
+      },
+      {
+         "pl": 400,
+         "eind": 13157
+      },
+      {
+         "pl": 200,
+         "eind": 13158
+      },
+      {
+         "adiv": "NOXIOUS STRAIN",
+         "desc": [
+            {
+               "name": "TERMINID CONTROL SYSTEM+",
+               "desc": "On this planet, a network of Termicide-dispensing towers repels Terminids emerging from the Gloom."
+            },
+            {
+               "name": "SPORE BURST STRAIN",
+               "desc": "A mutation causes Terminids on this planet to generate excess hormonal spores, which drive other similarly mutated Terminids into a frenzy. Prepare to face enemies that bolster each others' speed."
+            },
+            {
+               "name": "NOXIOUS STRAIN (Enemies)",
+               "desc": "A strain of Terminids with toxin-secreting glands is lurking on this planet. Prepare to face enemies that strike with incapacitating venom."
+            }
+         ],
+         "eind": 13161
+      },
+      {
+         "pl": 100,
+         "eind": 13166
+      },
+      {
+         "pl": 200,
+         "eind": 13172
+      },
+      {
+         "pl": 100,
+         "eind": 13176
+      },
+      {
+         "pl": 200,
+         "eind": 13179
+      },
+      {
+         "pl": 100,
+         "eind": 13186
+      },
+      {
+         "pl": "<10",
+         "eind": 13187
+      },
+      {
+         "pl": 100,
+         "eind": 13189
+      },
+      {
+         "pl": 200,
+         "eind": 13193
+      },
+      {
+         "pl": 100,
+         "eind": 13196
+      },
+      {
+         "adiv": "DragonRoach",
+         "desc": [
+            {
+               "name": "TERMINID CONTROL SYSTEM+",
+               "desc": "On this planet, a network of Termicide-dispensing towers repels Terminids emerging from the Gloom."
+            },
+            {
+               "name": "SPORE BURST STRAIN",
+               "desc": "A mutation causes Terminids on this planet to generate excess hormonal spores, which drive other similarly mutated Terminids into a frenzy. Prepare to face enemies that bolster each others' speed."
+            },
+            {
+               "name": "NOXIOUS STRAIN (Enemies)",
+               "desc": "A strain of Terminids with toxin-secreting glands is lurking on this planet. Prepare to face enemies that strike with incapacitating venom."
+            },
+            {
+               "name": "DRAGONROACHES",
+               "desc": "Terminid Dragonroaches menace the skies of this planet."
+            }
+         ],
+         "eind": 13198
       }
    ],
    "219": [
@@ -965433,6 +968746,162 @@
             }
          },
          "eind": 13152
+      },
+      {
+         "pl": 4900,
+         "t": 33,
+         "regions": {
+            "MOGO PLAINS": {
+               "index": 1,
+               "name": "MOGO PLAINS",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "KALASATAMA PORT": {
+               "index": 2,
+               "name": "KALASATAMA PORT",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "VILHELMINA DOROTHEA FREDRIKA": {
+               "index": 219,
+               "name": "VILHELMINA DOROTHEA FREDRIKA",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13154
+      },
+      {
+         "pl": 4100,
+         "r": 2.7777777,
+         "eind": 13155
+      },
+      {
+         "pl": 1800,
+         "eind": 13156
+      },
+      {
+         "pl": 1500,
+         "eind": 13157
+      },
+      {
+         "pl": 900,
+         "eind": 13158
+      },
+      {
+         "pl": 700,
+         "eind": 13163
+      },
+      {
+         "pl": 600,
+         "eind": 13166
+      },
+      {
+         "pl": 500,
+         "eind": 13171
+      },
+      {
+         "pl": 700,
+         "eind": 13172
+      },
+      {
+         "pl": 800,
+         "eind": 13181
+      },
+      {
+         "pl": 700,
+         "eind": 13182
+      },
+      {
+         "pl": 600,
+         "regions": {
+            "MOGO PLAINS": {
+               "index": 1,
+               "name": "MOGO PLAINS",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 199988
+            },
+            "KALASATAMA PORT": {
+               "index": 2,
+               "name": "KALASATAMA PORT",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "VILHELMINA DOROTHEA FREDRIKA": {
+               "index": 219,
+               "name": "VILHELMINA DOROTHEA FREDRIKA",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13184
+      },
+      {
+         "regions": {
+            "MOGO PLAINS": {
+               "index": 1,
+               "name": "MOGO PLAINS",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "KALASATAMA PORT": {
+               "index": 2,
+               "name": "KALASATAMA PORT",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            },
+            "VILHELMINA DOROTHEA FREDRIKA": {
+               "index": 219,
+               "name": "VILHELMINA DOROTHEA FREDRIKA",
+               "desc": "Nothing of note.",
+               "t": 32,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13185
+      },
+      {
+         "pl": 200,
+         "eind": 13186
+      },
+      {
+         "pl": 300,
+         "eind": 13189
+      },
+      {
+         "pl": 500,
+         "eind": 13193
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13197
+      },
+      {
+         "pl": 400,
+         "eind": 13206
+      },
+      {
+         "pl": 500,
+         "eind": 13207
       }
    ],
    "220": [
@@ -977204,6 +980673,147 @@
          "hp": 448719,
          "pl": 300,
          "eind": 13152
+      },
+      {
+         "hp": 447004,
+         "pl": 200,
+         "eind": 13154
+      },
+      {
+         "hp": 446882,
+         "eind": 13155
+      },
+      {
+         "hp": 445942,
+         "eind": 13156
+      },
+      {
+         "hp": 445363,
+         "eind": 13157
+      },
+      {
+         "hp": 444579,
+         "pl": 100,
+         "eind": 13158
+      },
+      {
+         "hp": 444483,
+         "eind": 13162
+      },
+      {
+         "hp": 444405,
+         "eind": 13163
+      },
+      {
+         "hp": 444317,
+         "eind": 13166
+      },
+      {
+         "hp": 444258,
+         "eind": 13168
+      },
+      {
+         "hp": 443640,
+         "eind": 13171
+      },
+      {
+         "hp": 442584,
+         "eind": 13172
+      },
+      {
+         "hp": 442452,
+         "pl": 200,
+         "eind": 13174
+      },
+      {
+         "hp": 441226,
+         "pl": 300,
+         "eind": 13175
+      },
+      {
+         "hp": 440965,
+         "eind": 13176
+      },
+      {
+         "hp": 440751,
+         "eind": 13179
+      },
+      {
+         "hp": 440625,
+         "eind": 13180
+      },
+      {
+         "hp": 439737,
+         "eind": 13181
+      },
+      {
+         "hp": 439338,
+         "eind": 13182
+      },
+      {
+         "hp": 439119,
+         "eind": 13183
+      },
+      {
+         "hp": 437963,
+         "eind": 13184
+      },
+      {
+         "hp": 437619,
+         "eind": 13185
+      },
+      {
+         "hp": 436276,
+         "pl": 100,
+         "eind": 13186
+      },
+      {
+         "hp": 436048,
+         "eind": 13187
+      },
+      {
+         "hp": 435525,
+         "eind": 13189
+      },
+      {
+         "hp": 435306,
+         "eind": 13192
+      },
+      {
+         "hp": 434293,
+         "pl": 300,
+         "eind": 13193
+      },
+      {
+         "hp": 434204,
+         "pl": 200,
+         "eind": 13196
+      },
+      {
+         "hp": 433737,
+         "eind": 13204
+      },
+      {
+         "hp": 433176,
+         "eind": 13205
+      },
+      {
+         "hp": 433080,
+         "eind": 13206
+      },
+      {
+         "hp": 432265,
+         "eind": 13207
+      },
+      {
+         "hp": 430637,
+         "pl": 300,
+         "eind": 13208
+      },
+      {
+         "hp": 429186,
+         "pl": 200,
+         "eind": 13209
       }
    ],
    "141": [
@@ -978053,6 +981663,52 @@
       {
          "pl": "<10",
          "eind": 13148
+      },
+      {
+         "pl": 100,
+         "eind": 13156
+      },
+      {
+         "pl": "<10",
+         "eind": 13158
+      },
+      {
+         "pl": 100,
+         "eind": 13172
+      },
+      {
+         "pl": "<10",
+         "eind": 13182
+      },
+      {
+         "pl": 100,
+         "eind": 13184
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
+      },
+      {
+         "pl": 100,
+         "eind": 13193
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "APPROPRIATORS",
+               "desc": "The Illuminate are deploying only their own kind to this planet, a clear indication of the operation's importance and/or xenophobic nature. Prepare to face foot soldiers, drones, and piloted mechanical constructs."
+            }
+         ],
+         "eind": 13194
+      },
+      {
+         "desc": [],
+         "eind": 13195
+      },
+      {
+         "pl": "<10",
+         "eind": 13204
       }
    ],
    "142": [
@@ -978562,6 +982218,68 @@
       {
          "r": 4.1666665,
          "eind": 11806
+      },
+      {
+         "t": 25,
+         "adiv": "InvasionFleet",
+         "desc": [
+            {
+               "name": "INVASION FLEET",
+               "desc": "The main invasion fleet of the Illuminate, from arrogant Overseers to throngs of brainwashed Super Earth civilians, are present on this planet. Exterminate on sight or else risk violent resistance, or worse, treasonous propaganda."
+            }
+         ],
+         "regions": {
+            "NEW TOKYO": {
+               "index": 0,
+               "name": "NEW TOKYO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.0,
+               "hp": 100
+            }
+         },
+         "eind": 13195
+      },
+      {
+         "r": 0.0,
+         "adiv": "MechTeam",
+         "desc": [
+            {
+               "name": "INVASION FLEET",
+               "desc": "The main invasion fleet of the Illuminate, from arrogant Overseers to throngs of brainwashed Super Earth civilians, are present on this planet. Exterminate on sight or else risk violent resistance, or worse, treasonous propaganda."
+            },
+            {
+               "name": "APPROPRIATORS",
+               "desc": "The Illuminate are deploying only their own kind to this planet, a clear indication of the operation's importance and/or xenophobic nature. Prepare to face foot soldiers, drones, and piloted mechanical constructs."
+            }
+         ],
+         "regions": {
+            "NEW TOKYO": {
+               "index": 0,
+               "name": "NEW TOKYO",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13196
+      },
+      {
+         "pl": 500,
+         "eind": 13204
+      },
+      {
+         "pl": 600,
+         "eind": 13205
+      },
+      {
+         "pl": 500,
+         "eind": 13206
+      },
+      {
+         "pl": 600,
+         "eind": 13209
       }
    ],
    "143": [
@@ -984519,6 +988237,138 @@
       {
          "hp": 1629470,
          "eind": 13150
+      },
+      {
+         "hp": 1629421,
+         "eind": 13154
+      },
+      {
+         "hp": 1629409,
+         "eind": 13155
+      },
+      {
+         "hp": 1629346,
+         "eind": 13156
+      },
+      {
+         "hp": 1629319,
+         "eind": 13157
+      },
+      {
+         "hp": 1629270,
+         "eind": 13158
+      },
+      {
+         "hp": 1629267,
+         "eind": 13162
+      },
+      {
+         "hp": 1629257,
+         "eind": 13163
+      },
+      {
+         "hp": 1629254,
+         "eind": 13166
+      },
+      {
+         "hp": 1629246,
+         "eind": 13168
+      },
+      {
+         "hp": 1629212,
+         "eind": 13171
+      },
+      {
+         "hp": 1629153,
+         "eind": 13172
+      },
+      {
+         "hp": 1629146,
+         "eind": 13174
+      },
+      {
+         "hp": 1629043,
+         "eind": 13175
+      },
+      {
+         "hp": 1629031,
+         "eind": 13176
+      },
+      {
+         "hp": 1629020,
+         "eind": 13179
+      },
+      {
+         "hp": 1629018,
+         "eind": 13180
+      },
+      {
+         "hp": 1628960,
+         "eind": 13181
+      },
+      {
+         "hp": 1628926,
+         "eind": 13182
+      },
+      {
+         "hp": 1628914,
+         "eind": 13183
+      },
+      {
+         "hp": 1628825,
+         "eind": 13184
+      },
+      {
+         "hp": 1628790,
+         "eind": 13185
+      },
+      {
+         "hp": 1628659,
+         "eind": 13186
+      },
+      {
+         "hp": 1628643,
+         "eind": 13187
+      },
+      {
+         "hp": 1628595,
+         "eind": 13189
+      },
+      {
+         "hp": 1628580,
+         "eind": 13192
+      },
+      {
+         "hp": 1628542,
+         "eind": 13193
+      },
+      {
+         "hp": 1628528,
+         "eind": 13196
+      },
+      {
+         "hp": 1628475,
+         "eind": 13204
+      },
+      {
+         "hp": 1628443,
+         "eind": 13205
+      },
+      {
+         "hp": 1628430,
+         "eind": 13206
+      },
+      {
+         "hp": 1628391,
+         "eind": 13207
+      },
+      {
+         "hp": 1628301,
+         "eind": 13208
+      },
+      {
+         "hp": 1628176,
+         "eind": 13209
       }
    ],
    "186": [
@@ -993742,6 +997592,86 @@
       {
          "pl": 800,
          "eind": 13152
+      },
+      {
+         "pl": 900,
+         "eind": 13155
+      },
+      {
+         "pl": 1100,
+         "eind": 13156
+      },
+      {
+         "pl": 1000,
+         "eind": 13157
+      },
+      {
+         "pl": 600,
+         "eind": 13158
+      },
+      {
+         "t": 65,
+         "regions": {
+            "GENERATORSVILLE": {
+               "index": 0,
+               "name": "GENERATORSVILLE",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 1.1111112,
+               "hp": 400000
+            }
+         },
+         "eind": 13162
+      },
+      {
+         "pl": 400,
+         "r": 2.7777777,
+         "eind": 13163
+      },
+      {
+         "pl": 300,
+         "eind": 13166
+      },
+      {
+         "pl": 100,
+         "eind": 13171
+      },
+      {
+         "pl": 200,
+         "eind": 13174
+      },
+      {
+         "pl": 100,
+         "eind": 13175
+      },
+      {
+         "pl": 200,
+         "eind": 13180
+      },
+      {
+         "pl": 100,
+         "eind": 13186
+      },
+      {
+         "pl": "<10",
+         "eind": 13192
+      },
+      {
+         "pl": 200,
+         "eind": 13193
+      },
+      {
+         "pl": 100,
+         "eind": 13196
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13200
+      },
+      {
+         "pl": "<10",
+         "eind": 13204
       }
    ],
    "185": [
@@ -999772,6 +1003702,99 @@
             }
          },
          "eind": 13152
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 393910
+            }
+         },
+         "eind": 13154
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 393901
+            }
+         },
+         "eind": 13155
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 393842
+            }
+         },
+         "eind": 13156
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 393785
+            }
+         },
+         "eind": 13157
+      },
+      {
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 393723
+            }
+         },
+         "eind": 13158
+      },
+      {
+         "t": 64,
+         "regions": {
+            "ADNAN": {
+               "index": 0,
+               "name": "ADNAN",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.0,
+               "hp": 393720
+            }
+         },
+         "eind": 13162
+      },
+      {
+         "adiv": "ZombieTeam",
+         "desc": [
+            {
+               "name": "VOTE SNATCHERS",
+               "desc": "The Illuminate have unleashed the next wave of their democratically voided thralls on this planet. Expect violent voter suppression tactics."
+            },
+            {
+               "name": "MINDLESS MASSES",
+               "desc": "The Illuminate are converting large numbers of Super Earth citizens into Voteless-type enemies on this planet. Prepare to face a twisted, indoctrinated horde."
+            }
+         ],
+         "eind": 13201
       }
    ],
    "227": [
@@ -1020885,6 +1024908,38 @@
       {
          "pl": 100,
          "eind": 13144
+      },
+      {
+         "pl": "<10",
+         "eind": 13158
+      },
+      {
+         "pl": 100,
+         "eind": 13163
+      },
+      {
+         "pl": "<10",
+         "eind": 13166
+      },
+      {
+         "pl": 100,
+         "eind": 13171
+      },
+      {
+         "pl": 200,
+         "eind": 13181
+      },
+      {
+         "pl": 100,
+         "eind": 13182
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
+      },
+      {
+         "pl": 100,
+         "eind": 13189
       }
    ],
    "42": [
@@ -1053649,6 +1057704,14 @@
       {
          "desc": [],
          "eind": 13123
+      },
+      {
+         "pl": 100,
+         "eind": 13182
+      },
+      {
+         "pl": "<10",
+         "eind": 13183
       }
    ],
    "61": [
@@ -1085455,6 +1089518,66 @@
       {
          "pl": 100,
          "eind": 13152
+      },
+      {
+         "pl": "<10",
+         "eind": 13155
+      },
+      {
+         "regions": {
+            "SEORAKSAN": {
+               "index": 0,
+               "name": "SEORAKSAN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 99997
+            },
+            "GYEONGSEONG": {
+               "index": 1,
+               "name": "GYEONGSEONG",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13171
+      },
+      {
+         "regions": {
+            "SEORAKSAN": {
+               "index": 0,
+               "name": "SEORAKSAN",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.2777778,
+               "hp": 100000
+            },
+            "GYEONGSEONG": {
+               "index": 1,
+               "name": "GYEONGSEONG",
+               "desc": "Nothing of note.",
+               "t": 48,
+               "r": 0.5555556,
+               "hp": 200000
+            }
+         },
+         "eind": 13172
+      },
+      {
+         "adiv": "",
+         "desc": [
+            {
+               "name": "ULTRAMAFIC MINE",
+               "desc": "A mine extracting platinum from deep-seated deposits of igneous rock."
+            }
+         ],
+         "eind": 13196
+      },
+      {
+         "pl": 100,
+         "eind": 13208
       }
    ],
    "252": [
@@ -1101587,6 +1105710,151 @@
          "pl": 900,
          "r": -2.7777777,
          "eind": 13152
+      },
+      {
+         "hp": 1549528,
+         "pl": 800,
+         "eind": 13154
+      },
+      {
+         "hp": 1544346,
+         "eind": 13155
+      },
+      {
+         "hp": 1512315,
+         "pl": 700,
+         "eind": 13156
+      },
+      {
+         "hp": 1488662,
+         "pl": 600,
+         "eind": 13157
+      },
+      {
+         "hp": 1460286,
+         "pl": 300,
+         "eind": 13158
+      },
+      {
+         "hp": 1457659,
+         "eind": 13162
+      },
+      {
+         "hp": 1455109,
+         "eind": 13163
+      },
+      {
+         "hp": 1452498,
+         "eind": 13166
+      },
+      {
+         "hp": 1449889,
+         "eind": 13168
+      },
+      {
+         "hp": 1428978,
+         "eind": 13171
+      },
+      {
+         "hp": 1395059,
+         "pl": 400,
+         "eind": 13172
+      },
+      {
+         "hp": 1389946,
+         "pl": 500,
+         "eind": 13174
+      },
+      {
+         "hp": 1350799,
+         "eind": 13175
+      },
+      {
+         "hp": 1342879,
+         "pl": 600,
+         "eind": 13176
+      },
+      {
+         "hp": 1337588,
+         "eind": 13179
+      },
+      {
+         "hp": 1334958,
+         "eind": 13180
+      },
+      {
+         "hp": 1313919,
+         "pl": 500,
+         "eind": 13181
+      },
+      {
+         "hp": 1303511,
+         "eind": 13182
+      },
+      {
+         "hp": 1298324,
+         "eind": 13183
+      },
+      {
+         "hp": 1259586,
+         "eind": 13184
+      },
+      {
+         "hp": 1246784,
+         "eind": 13185
+      },
+      {
+         "hp": 1200803,
+         "pl": 200,
+         "eind": 13186
+      },
+      {
+         "hp": 1193047,
+         "eind": 13187
+      },
+      {
+         "hp": 1177633,
+         "eind": 13189
+      },
+      {
+         "hp": 1169965,
+         "pl": 300,
+         "eind": 13192
+      },
+      {
+         "hp": 1141420,
+         "pl": 400,
+         "eind": 13193
+      },
+      {
+         "hp": 1138834,
+         "eind": 13196
+      },
+      {
+         "hp": 1125999,
+         "eind": 13204
+      },
+      {
+         "hp": 1110542,
+         "eind": 13205
+      },
+      {
+         "hp": 1108057,
+         "eind": 13206
+      },
+      {
+         "hp": 1087076,
+         "eind": 13207
+      },
+      {
+         "hp": 1055558,
+         "pl": 300,
+         "eind": 13208
+      },
+      {
+         "hp": 1026701,
+         "pl": 400,
+         "eind": 13209
       }
    ],
    "109": [
@@ -1110888,6 +1115156,18 @@
       {
          "pl": "<10",
          "eind": 13141
+      },
+      {
+         "pl": 100,
+         "eind": 13154
+      },
+      {
+         "pl": "<10",
+         "eind": 13158
+      },
+      {
+         "adiv": "",
+         "eind": 13164
       }
    ],
    "111": [
@@ -1189140,6 +1193420,138 @@
       {
          "hp": 779720,
          "eind": 13152
+      },
+      {
+         "hp": 779365,
+         "eind": 13154
+      },
+      {
+         "hp": 779327,
+         "eind": 13155
+      },
+      {
+         "hp": 779129,
+         "eind": 13156
+      },
+      {
+         "hp": 779001,
+         "eind": 13157
+      },
+      {
+         "hp": 778851,
+         "eind": 13158
+      },
+      {
+         "hp": 778815,
+         "eind": 13162
+      },
+      {
+         "hp": 778808,
+         "eind": 13163
+      },
+      {
+         "hp": 778807,
+         "eind": 13166
+      },
+      {
+         "hp": 778787,
+         "eind": 13168
+      },
+      {
+         "hp": 778649,
+         "eind": 13171
+      },
+      {
+         "hp": 778491,
+         "eind": 13172
+      },
+      {
+         "hp": 778460,
+         "eind": 13174
+      },
+      {
+         "hp": 778287,
+         "eind": 13175
+      },
+      {
+         "hp": 778234,
+         "eind": 13176
+      },
+      {
+         "hp": 778182,
+         "eind": 13179
+      },
+      {
+         "hp": 778175,
+         "eind": 13180
+      },
+      {
+         "hp": 778058,
+         "eind": 13181
+      },
+      {
+         "hp": 778019,
+         "eind": 13182
+      },
+      {
+         "hp": 778012,
+         "eind": 13183
+      },
+      {
+         "hp": 777821,
+         "eind": 13184
+      },
+      {
+         "hp": 777747,
+         "eind": 13185
+      },
+      {
+         "hp": 777521,
+         "eind": 13186
+      },
+      {
+         "hp": 777483,
+         "eind": 13187
+      },
+      {
+         "hp": 777359,
+         "eind": 13189
+      },
+      {
+         "hp": 777339,
+         "eind": 13192
+      },
+      {
+         "hp": 777191,
+         "eind": 13193
+      },
+      {
+         "hp": 777185,
+         "eind": 13196
+      },
+      {
+         "hp": 777113,
+         "eind": 13204
+      },
+      {
+         "hp": 777024,
+         "eind": 13205
+      },
+      {
+         "hp": 777018,
+         "eind": 13206
+      },
+      {
+         "hp": 776964,
+         "eind": 13207
+      },
+      {
+         "hp": 776814,
+         "eind": 13208
+      },
+      {
+         "hp": 776690,
+         "eind": 13209
       }
    ],
    "137": [
@@ -1199619,6 +1204031,113 @@
       {
          "pl": "<10",
          "eind": 13149
+      },
+      {
+         "pl": 100,
+         "eind": 13157
+      },
+      {
+         "pl": "<10",
+         "eind": 13158
+      },
+      {
+         "pl": 100,
+         "regions": {
+            "GREATER STOROUSE": {
+               "index": 0,
+               "name": "GREATER STOROUSE",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "NEW STOROUSE": {
+               "index": 1,
+               "name": "NEW STOROUSE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 199997
+            },
+            "SHED": {
+               "index": 2,
+               "name": "SHED",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FREE TRADE": {
+               "index": 3,
+               "name": "FREE TRADE",
+               "desc": "Nothing of note.",
+               "t": 67,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13172
+      },
+      {
+         "regions": {
+            "GREATER STOROUSE": {
+               "index": 0,
+               "name": "GREATER STOROUSE",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "NEW STOROUSE": {
+               "index": 1,
+               "name": "NEW STOROUSE",
+               "desc": "Nothing of note.",
+               "t": 19,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "SHED": {
+               "index": 2,
+               "name": "SHED",
+               "desc": "Nothing of note.",
+               "t": 64,
+               "r": 0.5555556,
+               "hp": 200000
+            },
+            "FREE TRADE": {
+               "index": 3,
+               "name": "FREE TRADE",
+               "desc": "Nothing of note.",
+               "t": 67,
+               "r": 1.6666666,
+               "hp": 600000
+            }
+         },
+         "eind": 13174
+      },
+      {
+         "pl": "<10",
+         "eind": 13175
+      },
+      {
+         "pl": 100,
+         "eind": 13185
+      },
+      {
+         "pl": "<10",
+         "eind": 13186
+      },
+      {
+         "pl": 100,
+         "eind": 13193
+      },
+      {
+         "desc": [],
+         "eind": 13200
+      },
+      {
+         "pl": "<10",
+         "eind": 13204
       }
    ],
    "139": [
@@ -1218604,6 +1223123,28 @@
       {
          "r": 4.1666665,
          "eind": 13122
+      },
+      {
+         "adiv": "TerrorTeam",
+         "desc": [
+            {
+               "name": "VOTE SNATCHERS",
+               "desc": "The Illuminate have unleashed the next wave of their democratically voided thralls on this planet. Expect violent voter suppression tactics."
+            }
+         ],
+         "eind": 13201
+      },
+      {
+         "pl": 100,
+         "eind": 13204
+      },
+      {
+         "pl": "<10",
+         "eind": 13206
+      },
+      {
+         "pl": 100,
+         "eind": 13209
       }
    ],
    "177": [
@@ -1237764,6 +1242305,11 @@
             }
          ],
          "eind": 13116
+      },
+      {
+         "adiv": "",
+         "desc": [],
+         "eind": 13201
       }
    ],
    "231": [
